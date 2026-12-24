@@ -1,0 +1,4650 @@
+{
+  "status": "post-hoc",
+  "seed": 2026122502,
+  "cases": {
+    "2": {
+      "schedules": 384,
+      "phase_expected_short_recall": 0.2829301075268817,
+      "phase_expected_all_recall": 0.6469714964370546,
+      "short_recall_min": 0.23521505376344087,
+      "short_recall_median": 0.28225806451612906,
+      "short_recall_max": 0.3293010752688172,
+      "candidate_short_recall": 0.28763440860215056,
+      "candidate_exceeds_phase_count": 241,
+      "rows": [
+        {
+          "permutation": 0,
+          "phase": 0,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 0,
+          "phase": 1,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6502375296912114
+        },
+        {
+          "permutation": 0,
+          "phase": 2,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 0,
+          "phase": 3,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6448931116389549
+        },
+        {
+          "permutation": 0,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 0,
+          "phase": 5,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 1,
+          "phase": 0,
+          "short_recall": 0.26881720430107525,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 1,
+          "phase": 1,
+          "short_recall": 0.30376344086021506,
+          "all_recall": 0.6567695961995249
+        },
+        {
+          "permutation": 1,
+          "phase": 2,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6401425178147269
+        },
+        {
+          "permutation": 1,
+          "phase": 3,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 1,
+          "phase": 4,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6448931116389549
+        },
+        {
+          "permutation": 1,
+          "phase": 5,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 2,
+          "phase": 0,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 2,
+          "phase": 1,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 2,
+          "phase": 2,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6502375296912114
+        },
+        {
+          "permutation": 2,
+          "phase": 3,
+          "short_recall": 0.3024193548387097,
+          "all_recall": 0.6543942992874109
+        },
+        {
+          "permutation": 2,
+          "phase": 4,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6484560570071259
+        },
+        {
+          "permutation": 2,
+          "phase": 5,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 3,
+          "phase": 0,
+          "short_recall": 0.271505376344086,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 3,
+          "phase": 1,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 3,
+          "phase": 2,
+          "short_recall": 0.3172043010752688,
+          "all_recall": 0.661520190023753
+        },
+        {
+          "permutation": 3,
+          "phase": 3,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6502375296912114
+        },
+        {
+          "permutation": 3,
+          "phase": 4,
+          "short_recall": 0.2674731182795699,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 3,
+          "phase": 5,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 4,
+          "phase": 0,
+          "short_recall": 0.3172043010752688,
+          "all_recall": 0.6609263657957245
+        },
+        {
+          "permutation": 4,
+          "phase": 1,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 4,
+          "phase": 2,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 4,
+          "phase": 3,
+          "short_recall": 0.2647849462365591,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 4,
+          "phase": 4,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 4,
+          "phase": 5,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 5,
+          "phase": 0,
+          "short_recall": 0.3064516129032258,
+          "all_recall": 0.6543942992874109
+        },
+        {
+          "permutation": 5,
+          "phase": 1,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6543942992874109
+        },
+        {
+          "permutation": 5,
+          "phase": 2,
+          "short_recall": 0.2513440860215054,
+          "all_recall": 0.6330166270783848
+        },
+        {
+          "permutation": 5,
+          "phase": 3,
+          "short_recall": 0.260752688172043,
+          "all_recall": 0.6359857482185273
+        },
+        {
+          "permutation": 5,
+          "phase": 4,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 5,
+          "phase": 5,
+          "short_recall": 0.3024193548387097,
+          "all_recall": 0.6573634204275535
+        },
+        {
+          "permutation": 6,
+          "phase": 0,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6484560570071259
+        },
+        {
+          "permutation": 6,
+          "phase": 1,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 6,
+          "phase": 2,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 6,
+          "phase": 3,
+          "short_recall": 0.2553763440860215,
+          "all_recall": 0.6294536817102138
+        },
+        {
+          "permutation": 6,
+          "phase": 4,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 6,
+          "phase": 5,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6585510688836105
+        },
+        {
+          "permutation": 7,
+          "phase": 0,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 7,
+          "phase": 1,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 7,
+          "phase": 2,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 7,
+          "phase": 3,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 7,
+          "phase": 4,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 7,
+          "phase": 5,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 8,
+          "phase": 0,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 8,
+          "phase": 1,
+          "short_recall": 0.30510752688172044,
+          "all_recall": 0.6603325415676959
+        },
+        {
+          "permutation": 8,
+          "phase": 2,
+          "short_recall": 0.2553763440860215,
+          "all_recall": 0.6324228028503563
+        },
+        {
+          "permutation": 8,
+          "phase": 3,
+          "short_recall": 0.26344086021505375,
+          "all_recall": 0.6377672209026128
+        },
+        {
+          "permutation": 8,
+          "phase": 4,
+          "short_recall": 0.2674731182795699,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 8,
+          "phase": 5,
+          "short_recall": 0.3064516129032258,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 9,
+          "phase": 0,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 9,
+          "phase": 1,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 9,
+          "phase": 2,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 9,
+          "phase": 3,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6573634204275535
+        },
+        {
+          "permutation": 9,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 9,
+          "phase": 5,
+          "short_recall": 0.26344086021505375,
+          "all_recall": 0.6365795724465558
+        },
+        {
+          "permutation": 10,
+          "phase": 0,
+          "short_recall": 0.26344086021505375,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 10,
+          "phase": 1,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 10,
+          "phase": 2,
+          "short_recall": 0.2594086021505376,
+          "all_recall": 0.6330166270783848
+        },
+        {
+          "permutation": 10,
+          "phase": 3,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6567695961995249
+        },
+        {
+          "permutation": 10,
+          "phase": 4,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 10,
+          "phase": 5,
+          "short_recall": 0.3010752688172043,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 11,
+          "phase": 0,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 11,
+          "phase": 1,
+          "short_recall": 0.2956989247311828,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 11,
+          "phase": 2,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 11,
+          "phase": 3,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 11,
+          "phase": 4,
+          "short_recall": 0.2674731182795699,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 11,
+          "phase": 5,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 12,
+          "phase": 0,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 12,
+          "phase": 1,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 12,
+          "phase": 2,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 12,
+          "phase": 3,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 12,
+          "phase": 4,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 12,
+          "phase": 5,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6448931116389549
+        },
+        {
+          "permutation": 13,
+          "phase": 0,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 13,
+          "phase": 1,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 13,
+          "phase": 2,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 13,
+          "phase": 3,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6549881235154394
+        },
+        {
+          "permutation": 13,
+          "phase": 4,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 13,
+          "phase": 5,
+          "short_recall": 0.2594086021505376,
+          "all_recall": 0.6383610451306413
+        },
+        {
+          "permutation": 14,
+          "phase": 0,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 14,
+          "phase": 1,
+          "short_recall": 0.31586021505376344,
+          "all_recall": 0.6633016627078385
+        },
+        {
+          "permutation": 14,
+          "phase": 2,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6448931116389549
+        },
+        {
+          "permutation": 14,
+          "phase": 3,
+          "short_recall": 0.24596774193548387,
+          "all_recall": 0.6300475059382423
+        },
+        {
+          "permutation": 14,
+          "phase": 4,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 14,
+          "phase": 5,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 15,
+          "phase": 0,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6383610451306413
+        },
+        {
+          "permutation": 15,
+          "phase": 1,
+          "short_recall": 0.271505376344086,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 15,
+          "phase": 2,
+          "short_recall": 0.2553763440860215,
+          "all_recall": 0.6365795724465558
+        },
+        {
+          "permutation": 15,
+          "phase": 3,
+          "short_recall": 0.3010752688172043,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 15,
+          "phase": 4,
+          "short_recall": 0.30376344086021506,
+          "all_recall": 0.6567695961995249
+        },
+        {
+          "permutation": 15,
+          "phase": 5,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 16,
+          "phase": 0,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 16,
+          "phase": 1,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 16,
+          "phase": 2,
+          "short_recall": 0.2647849462365591,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 16,
+          "phase": 3,
+          "short_recall": 0.2594086021505376,
+          "all_recall": 0.6401425178147269
+        },
+        {
+          "permutation": 16,
+          "phase": 4,
+          "short_recall": 0.31451612903225806,
+          "all_recall": 0.6579572446555819
+        },
+        {
+          "permutation": 16,
+          "phase": 5,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 17,
+          "phase": 0,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 17,
+          "phase": 1,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 17,
+          "phase": 2,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 17,
+          "phase": 3,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 17,
+          "phase": 4,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 17,
+          "phase": 5,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 18,
+          "phase": 0,
+          "short_recall": 0.2674731182795699,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 18,
+          "phase": 1,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6591448931116389
+        },
+        {
+          "permutation": 18,
+          "phase": 2,
+          "short_recall": 0.3024193548387097,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 18,
+          "phase": 3,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 18,
+          "phase": 4,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 18,
+          "phase": 5,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6336104513064132
+        },
+        {
+          "permutation": 19,
+          "phase": 0,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 19,
+          "phase": 1,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 19,
+          "phase": 2,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 19,
+          "phase": 3,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 19,
+          "phase": 4,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 19,
+          "phase": 5,
+          "short_recall": 0.30510752688172044,
+          "all_recall": 0.6567695961995249
+        },
+        {
+          "permutation": 20,
+          "phase": 0,
+          "short_recall": 0.3293010752688172,
+          "all_recall": 0.6704275534441805
+        },
+        {
+          "permutation": 20,
+          "phase": 1,
+          "short_recall": 0.3024193548387097,
+          "all_recall": 0.6484560570071259
+        },
+        {
+          "permutation": 20,
+          "phase": 2,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 20,
+          "phase": 3,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 20,
+          "phase": 4,
+          "short_recall": 0.25268817204301075,
+          "all_recall": 0.6270783847980997
+        },
+        {
+          "permutation": 20,
+          "phase": 5,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 21,
+          "phase": 0,
+          "short_recall": 0.2647849462365591,
+          "all_recall": 0.6359857482185273
+        },
+        {
+          "permutation": 21,
+          "phase": 1,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6389548693586699
+        },
+        {
+          "permutation": 21,
+          "phase": 2,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6567695961995249
+        },
+        {
+          "permutation": 21,
+          "phase": 3,
+          "short_recall": 0.30510752688172044,
+          "all_recall": 0.6621140142517815
+        },
+        {
+          "permutation": 21,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 21,
+          "phase": 5,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6413301662707839
+        },
+        {
+          "permutation": 22,
+          "phase": 0,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 22,
+          "phase": 1,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 22,
+          "phase": 2,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 22,
+          "phase": 3,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 22,
+          "phase": 4,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 22,
+          "phase": 5,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 23,
+          "phase": 0,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6484560570071259
+        },
+        {
+          "permutation": 23,
+          "phase": 1,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 23,
+          "phase": 2,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 23,
+          "phase": 3,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6389548693586699
+        },
+        {
+          "permutation": 23,
+          "phase": 4,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 23,
+          "phase": 5,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 24,
+          "phase": 0,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6532066508313539
+        },
+        {
+          "permutation": 24,
+          "phase": 1,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 24,
+          "phase": 2,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6532066508313539
+        },
+        {
+          "permutation": 24,
+          "phase": 3,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 24,
+          "phase": 4,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6413301662707839
+        },
+        {
+          "permutation": 24,
+          "phase": 5,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 25,
+          "phase": 0,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 25,
+          "phase": 1,
+          "short_recall": 0.3010752688172043,
+          "all_recall": 0.6561757719714965
+        },
+        {
+          "permutation": 25,
+          "phase": 2,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 25,
+          "phase": 3,
+          "short_recall": 0.26881720430107525,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 25,
+          "phase": 4,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 25,
+          "phase": 5,
+          "short_recall": 0.28763440860215056,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 26,
+          "phase": 0,
+          "short_recall": 0.2553763440860215,
+          "all_recall": 0.6365795724465558
+        },
+        {
+          "permutation": 26,
+          "phase": 1,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 26,
+          "phase": 2,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 26,
+          "phase": 3,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 26,
+          "phase": 4,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6555819477434679
+        },
+        {
+          "permutation": 26,
+          "phase": 5,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 27,
+          "phase": 0,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 27,
+          "phase": 1,
+          "short_recall": 0.3077956989247312,
+          "all_recall": 0.6573634204275535
+        },
+        {
+          "permutation": 27,
+          "phase": 2,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 27,
+          "phase": 3,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 27,
+          "phase": 4,
+          "short_recall": 0.271505376344086,
+          "all_recall": 0.6413301662707839
+        },
+        {
+          "permutation": 27,
+          "phase": 5,
+          "short_recall": 0.2553763440860215,
+          "all_recall": 0.6353919239904988
+        },
+        {
+          "permutation": 28,
+          "phase": 0,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 28,
+          "phase": 1,
+          "short_recall": 0.2513440860215054,
+          "all_recall": 0.6282660332541568
+        },
+        {
+          "permutation": 28,
+          "phase": 2,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 28,
+          "phase": 3,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 28,
+          "phase": 4,
+          "short_recall": 0.31451612903225806,
+          "all_recall": 0.6579572446555819
+        },
+        {
+          "permutation": 28,
+          "phase": 5,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 29,
+          "phase": 0,
+          "short_recall": 0.271505376344086,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 29,
+          "phase": 1,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 29,
+          "phase": 2,
+          "short_recall": 0.3024193548387097,
+          "all_recall": 0.6549881235154394
+        },
+        {
+          "permutation": 29,
+          "phase": 3,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 29,
+          "phase": 4,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 29,
+          "phase": 5,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 30,
+          "phase": 0,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 30,
+          "phase": 1,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 30,
+          "phase": 2,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 30,
+          "phase": 3,
+          "short_recall": 0.28763440860215056,
+          "all_recall": 0.6532066508313539
+        },
+        {
+          "permutation": 30,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 30,
+          "phase": 5,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6377672209026128
+        },
+        {
+          "permutation": 31,
+          "phase": 0,
+          "short_recall": 0.260752688172043,
+          "all_recall": 0.6330166270783848
+        },
+        {
+          "permutation": 31,
+          "phase": 1,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6377672209026128
+        },
+        {
+          "permutation": 31,
+          "phase": 2,
+          "short_recall": 0.271505376344086,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 31,
+          "phase": 3,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 31,
+          "phase": 4,
+          "short_recall": 0.31586021505376344,
+          "all_recall": 0.6603325415676959
+        },
+        {
+          "permutation": 31,
+          "phase": 5,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6573634204275535
+        },
+        {
+          "permutation": 32,
+          "phase": 0,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 32,
+          "phase": 1,
+          "short_recall": 0.2956989247311828,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 32,
+          "phase": 2,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 32,
+          "phase": 3,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 32,
+          "phase": 4,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6371733966745843
+        },
+        {
+          "permutation": 32,
+          "phase": 5,
+          "short_recall": 0.2594086021505376,
+          "all_recall": 0.6383610451306413
+        },
+        {
+          "permutation": 33,
+          "phase": 0,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 33,
+          "phase": 1,
+          "short_recall": 0.2647849462365591,
+          "all_recall": 0.6365795724465558
+        },
+        {
+          "permutation": 33,
+          "phase": 2,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 33,
+          "phase": 3,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 33,
+          "phase": 4,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 33,
+          "phase": 5,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 34,
+          "phase": 0,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 34,
+          "phase": 1,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 34,
+          "phase": 2,
+          "short_recall": 0.3024193548387097,
+          "all_recall": 0.6555819477434679
+        },
+        {
+          "permutation": 34,
+          "phase": 3,
+          "short_recall": 0.30510752688172044,
+          "all_recall": 0.6609263657957245
+        },
+        {
+          "permutation": 34,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 34,
+          "phase": 5,
+          "short_recall": 0.23521505376344087,
+          "all_recall": 0.6282660332541568
+        },
+        {
+          "permutation": 35,
+          "phase": 0,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 35,
+          "phase": 1,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 35,
+          "phase": 2,
+          "short_recall": 0.30913978494623656,
+          "all_recall": 0.6585510688836105
+        },
+        {
+          "permutation": 35,
+          "phase": 3,
+          "short_recall": 0.30510752688172044,
+          "all_recall": 0.6555819477434679
+        },
+        {
+          "permutation": 35,
+          "phase": 4,
+          "short_recall": 0.2674731182795699,
+          "all_recall": 0.6359857482185273
+        },
+        {
+          "permutation": 35,
+          "phase": 5,
+          "short_recall": 0.25806451612903225,
+          "all_recall": 0.6371733966745843
+        },
+        {
+          "permutation": 36,
+          "phase": 0,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 36,
+          "phase": 1,
+          "short_recall": 0.2956989247311828,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 36,
+          "phase": 2,
+          "short_recall": 0.3064516129032258,
+          "all_recall": 0.6585510688836105
+        },
+        {
+          "permutation": 36,
+          "phase": 3,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 36,
+          "phase": 4,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6377672209026128
+        },
+        {
+          "permutation": 36,
+          "phase": 5,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 37,
+          "phase": 0,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 37,
+          "phase": 1,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6383610451306413
+        },
+        {
+          "permutation": 37,
+          "phase": 2,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 37,
+          "phase": 3,
+          "short_recall": 0.3131720430107527,
+          "all_recall": 0.6621140142517815
+        },
+        {
+          "permutation": 37,
+          "phase": 4,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 37,
+          "phase": 5,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6413301662707839
+        },
+        {
+          "permutation": 38,
+          "phase": 0,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 38,
+          "phase": 1,
+          "short_recall": 0.3010752688172043,
+          "all_recall": 0.6549881235154394
+        },
+        {
+          "permutation": 38,
+          "phase": 2,
+          "short_recall": 0.31989247311827956,
+          "all_recall": 0.6591448931116389
+        },
+        {
+          "permutation": 38,
+          "phase": 3,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 38,
+          "phase": 4,
+          "short_recall": 0.2540322580645161,
+          "all_recall": 0.6347980997624703
+        },
+        {
+          "permutation": 38,
+          "phase": 5,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 39,
+          "phase": 0,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 39,
+          "phase": 1,
+          "short_recall": 0.25268817204301075,
+          "all_recall": 0.6371733966745843
+        },
+        {
+          "permutation": 39,
+          "phase": 2,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 39,
+          "phase": 3,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 39,
+          "phase": 4,
+          "short_recall": 0.30376344086021506,
+          "all_recall": 0.66270783847981
+        },
+        {
+          "permutation": 39,
+          "phase": 5,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 40,
+          "phase": 0,
+          "short_recall": 0.260752688172043,
+          "all_recall": 0.6347980997624703
+        },
+        {
+          "permutation": 40,
+          "phase": 1,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6561757719714965
+        },
+        {
+          "permutation": 40,
+          "phase": 2,
+          "short_recall": 0.3131720430107527,
+          "all_recall": 0.66270783847981
+        },
+        {
+          "permutation": 40,
+          "phase": 3,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6413301662707839
+        },
+        {
+          "permutation": 40,
+          "phase": 4,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 40,
+          "phase": 5,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 41,
+          "phase": 0,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 41,
+          "phase": 1,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 41,
+          "phase": 2,
+          "short_recall": 0.260752688172043,
+          "all_recall": 0.6413301662707839
+        },
+        {
+          "permutation": 41,
+          "phase": 3,
+          "short_recall": 0.271505376344086,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 41,
+          "phase": 4,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6502375296912114
+        },
+        {
+          "permutation": 41,
+          "phase": 5,
+          "short_recall": 0.3010752688172043,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 42,
+          "phase": 0,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 42,
+          "phase": 1,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 42,
+          "phase": 2,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 42,
+          "phase": 3,
+          "short_recall": 0.2647849462365591,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 42,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 42,
+          "phase": 5,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 43,
+          "phase": 0,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 43,
+          "phase": 1,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 43,
+          "phase": 2,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 43,
+          "phase": 3,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 43,
+          "phase": 4,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 43,
+          "phase": 5,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 44,
+          "phase": 0,
+          "short_recall": 0.30510752688172044,
+          "all_recall": 0.6549881235154394
+        },
+        {
+          "permutation": 44,
+          "phase": 1,
+          "short_recall": 0.3077956989247312,
+          "all_recall": 0.6585510688836105
+        },
+        {
+          "permutation": 44,
+          "phase": 2,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6484560570071259
+        },
+        {
+          "permutation": 44,
+          "phase": 3,
+          "short_recall": 0.24327956989247312,
+          "all_recall": 0.6330166270783848
+        },
+        {
+          "permutation": 44,
+          "phase": 4,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6377672209026128
+        },
+        {
+          "permutation": 44,
+          "phase": 5,
+          "short_recall": 0.28225806451612906,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 45,
+          "phase": 0,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 45,
+          "phase": 1,
+          "short_recall": 0.28763440860215056,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 45,
+          "phase": 2,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 45,
+          "phase": 3,
+          "short_recall": 0.3010752688172043,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 45,
+          "phase": 4,
+          "short_recall": 0.271505376344086,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 45,
+          "phase": 5,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6502375296912114
+        },
+        {
+          "permutation": 46,
+          "phase": 0,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 46,
+          "phase": 1,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6526128266033254
+        },
+        {
+          "permutation": 46,
+          "phase": 2,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 46,
+          "phase": 3,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 46,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 46,
+          "phase": 5,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6401425178147269
+        },
+        {
+          "permutation": 47,
+          "phase": 0,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 47,
+          "phase": 1,
+          "short_recall": 0.28763440860215056,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 47,
+          "phase": 2,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 47,
+          "phase": 3,
+          "short_recall": 0.2956989247311828,
+          "all_recall": 0.6543942992874109
+        },
+        {
+          "permutation": 47,
+          "phase": 4,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 47,
+          "phase": 5,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 48,
+          "phase": 0,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 48,
+          "phase": 1,
+          "short_recall": 0.30376344086021506,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 48,
+          "phase": 2,
+          "short_recall": 0.26344086021505375,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 48,
+          "phase": 3,
+          "short_recall": 0.26881720430107525,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 48,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 48,
+          "phase": 5,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 49,
+          "phase": 0,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 49,
+          "phase": 1,
+          "short_recall": 0.2674731182795699,
+          "all_recall": 0.6353919239904988
+        },
+        {
+          "permutation": 49,
+          "phase": 2,
+          "short_recall": 0.26881720430107525,
+          "all_recall": 0.6448931116389549
+        },
+        {
+          "permutation": 49,
+          "phase": 3,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6561757719714965
+        },
+        {
+          "permutation": 49,
+          "phase": 4,
+          "short_recall": 0.28763440860215056,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 49,
+          "phase": 5,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 50,
+          "phase": 0,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6484560570071259
+        },
+        {
+          "permutation": 50,
+          "phase": 1,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6413301662707839
+        },
+        {
+          "permutation": 50,
+          "phase": 2,
+          "short_recall": 0.2701612903225806,
+          "all_recall": 0.6389548693586699
+        },
+        {
+          "permutation": 50,
+          "phase": 3,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 50,
+          "phase": 4,
+          "short_recall": 0.3064516129032258,
+          "all_recall": 0.6585510688836105
+        },
+        {
+          "permutation": 50,
+          "phase": 5,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 51,
+          "phase": 0,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 51,
+          "phase": 1,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 51,
+          "phase": 2,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6365795724465558
+        },
+        {
+          "permutation": 51,
+          "phase": 3,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6543942992874109
+        },
+        {
+          "permutation": 51,
+          "phase": 4,
+          "short_recall": 0.30376344086021506,
+          "all_recall": 0.6597387173396675
+        },
+        {
+          "permutation": 51,
+          "phase": 5,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 52,
+          "phase": 0,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 52,
+          "phase": 1,
+          "short_recall": 0.2916666666666667,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 52,
+          "phase": 2,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6549881235154394
+        },
+        {
+          "permutation": 52,
+          "phase": 3,
+          "short_recall": 0.26344086021505375,
+          "all_recall": 0.6383610451306413
+        },
+        {
+          "permutation": 52,
+          "phase": 4,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 52,
+          "phase": 5,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 53,
+          "phase": 0,
+          "short_recall": 0.29973118279569894,
+          "all_recall": 0.6585510688836105
+        },
+        {
+          "permutation": 53,
+          "phase": 1,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 53,
+          "phase": 2,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 53,
+          "phase": 3,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 53,
+          "phase": 4,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6365795724465558
+        },
+        {
+          "permutation": 53,
+          "phase": 5,
+          "short_recall": 0.26344086021505375,
+          "all_recall": 0.6401425178147269
+        },
+        {
+          "permutation": 54,
+          "phase": 0,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 54,
+          "phase": 1,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.6543942992874109
+        },
+        {
+          "permutation": 54,
+          "phase": 2,
+          "short_recall": 0.26344086021505375,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 54,
+          "phase": 3,
+          "short_recall": 0.260752688172043,
+          "all_recall": 0.6401425178147269
+        },
+        {
+          "permutation": 54,
+          "phase": 4,
+          "short_recall": 0.3010752688172043,
+          "all_recall": 0.6597387173396675
+        },
+        {
+          "permutation": 54,
+          "phase": 5,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6383610451306413
+        },
+        {
+          "permutation": 55,
+          "phase": 0,
+          "short_recall": 0.29301075268817206,
+          "all_recall": 0.649643705463183
+        },
+        {
+          "permutation": 55,
+          "phase": 1,
+          "short_recall": 0.32123655913978494,
+          "all_recall": 0.6621140142517815
+        },
+        {
+          "permutation": 55,
+          "phase": 2,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 55,
+          "phase": 3,
+          "short_recall": 0.2540322580645161,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 55,
+          "phase": 4,
+          "short_recall": 0.260752688172043,
+          "all_recall": 0.6377672209026128
+        },
+        {
+          "permutation": 55,
+          "phase": 5,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 56,
+          "phase": 0,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 56,
+          "phase": 1,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6508313539192399
+        },
+        {
+          "permutation": 56,
+          "phase": 2,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 56,
+          "phase": 3,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 56,
+          "phase": 4,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 56,
+          "phase": 5,
+          "short_recall": 0.27419354838709675,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 57,
+          "phase": 0,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 57,
+          "phase": 1,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6555819477434679
+        },
+        {
+          "permutation": 57,
+          "phase": 2,
+          "short_recall": 0.2647849462365591,
+          "all_recall": 0.6377672209026128
+        },
+        {
+          "permutation": 57,
+          "phase": 3,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6383610451306413
+        },
+        {
+          "permutation": 57,
+          "phase": 4,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6466745843230404
+        },
+        {
+          "permutation": 57,
+          "phase": 5,
+          "short_recall": 0.29435483870967744,
+          "all_recall": 0.6555819477434679
+        },
+        {
+          "permutation": 58,
+          "phase": 0,
+          "short_recall": 0.24731182795698925,
+          "all_recall": 0.6342042755344418
+        },
+        {
+          "permutation": 58,
+          "phase": 1,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 58,
+          "phase": 2,
+          "short_recall": 0.2728494623655914,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 58,
+          "phase": 3,
+          "short_recall": 0.2970430107526882,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 58,
+          "phase": 4,
+          "short_recall": 0.32123655913978494,
+          "all_recall": 0.666270783847981
+        },
+        {
+          "permutation": 58,
+          "phase": 5,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 59,
+          "phase": 0,
+          "short_recall": 0.28897849462365593,
+          "all_recall": 0.6520190023752969
+        },
+        {
+          "permutation": 59,
+          "phase": 1,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 59,
+          "phase": 2,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6437054631828979
+        },
+        {
+          "permutation": 59,
+          "phase": 3,
+          "short_recall": 0.2862903225806452,
+          "all_recall": 0.6538004750593824
+        },
+        {
+          "permutation": 59,
+          "phase": 4,
+          "short_recall": 0.27553763440860213,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 59,
+          "phase": 5,
+          "short_recall": 0.2849462365591398,
+          "all_recall": 0.6442992874109263
+        },
+        {
+          "permutation": 60,
+          "phase": 0,
+          "short_recall": 0.26881720430107525,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 60,
+          "phase": 1,
+          "short_recall": 0.2782258064516129,
+          "all_recall": 0.6460807600950119
+        },
+        {
+          "permutation": 60,
+          "phase": 2,
+          "short_recall": 0.28763440860215056,
+          "all_recall": 0.6472684085510689
+        },
+        {
+          "permutation": 60,
+          "phase": 3,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6478622327790974
+        },
+        {
+          "permutation": 60,
+          "phase": 4,
+          "short_recall": 0.2956989247311828,
+          "all_recall": 0.6549881235154394
+        },
+        {
+          "permutation": 60,
+          "phase": 5,
+          "short_recall": 0.2768817204301075,
+          "all_recall": 0.6431116389548693
+        },
+        {
+          "permutation": 61,
+          "phase": 0,
+          "short_recall": 0.30510752688172044,
+          "all_recall": 0.6603325415676959
+        },
+        {
+          "permutation": 61,
+          "phase": 1,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6502375296912114
+        },
+        {
+          "permutation": 61,
+          "phase": 2,
+          "short_recall": 0.26881720430107525,
+          "all_recall": 0.6407363420427553
+        },
+        {
+          "permutation": 61,
+          "phase": 3,
+          "short_recall": 0.26881720430107525,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 61,
+          "phase": 4,
+          "short_recall": 0.2903225806451613,
+          "all_recall": 0.6484560570071259
+        },
+        {
+          "permutation": 61,
+          "phase": 5,
+          "short_recall": 0.28360215053763443,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 62,
+          "phase": 0,
+          "short_recall": 0.3131720430107527,
+          "all_recall": 0.66270783847981
+        },
+        {
+          "permutation": 62,
+          "phase": 1,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6425178147268409
+        },
+        {
+          "permutation": 62,
+          "phase": 2,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6365795724465558
+        },
+        {
+          "permutation": 62,
+          "phase": 3,
+          "short_recall": 0.2594086021505376,
+          "all_recall": 0.6395486935866983
+        },
+        {
+          "permutation": 62,
+          "phase": 4,
+          "short_recall": 0.27956989247311825,
+          "all_recall": 0.6490498812351544
+        },
+        {
+          "permutation": 62,
+          "phase": 5,
+          "short_recall": 0.30376344086021506,
+          "all_recall": 0.6514251781472684
+        },
+        {
+          "permutation": 63,
+          "phase": 0,
+          "short_recall": 0.29838709677419356,
+          "all_recall": 0.6555819477434679
+        },
+        {
+          "permutation": 63,
+          "phase": 1,
+          "short_recall": 0.30913978494623656,
+          "all_recall": 0.6591448931116389
+        },
+        {
+          "permutation": 63,
+          "phase": 2,
+          "short_recall": 0.2661290322580645,
+          "all_recall": 0.6419239904988123
+        },
+        {
+          "permutation": 63,
+          "phase": 3,
+          "short_recall": 0.2620967741935484,
+          "all_recall": 0.6389548693586699
+        },
+        {
+          "permutation": 63,
+          "phase": 4,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6454869358669834
+        },
+        {
+          "permutation": 63,
+          "phase": 5,
+          "short_recall": 0.28091397849462363,
+          "all_recall": 0.6407363420427553
+        }
+      ]
+    },
+    "3": {
+      "schedules": 256,
+      "phase_expected_short_recall": 0.42439516129032256,
+      "phase_expected_all_recall": 0.7456947743467933,
+      "short_recall_min": 0.3709677419354839,
+      "short_recall_median": 0.4254032258064516,
+      "short_recall_max": 0.47580645161290325,
+      "candidate_short_recall": 0.396505376344086,
+      "candidate_exceeds_phase_count": 18,
+      "rows": [
+        {
+          "permutation": 0,
+          "phase": 0,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 0,
+          "phase": 1,
+          "short_recall": 0.4543010752688172,
+          "all_recall": 0.7589073634204275
+        },
+        {
+          "permutation": 0,
+          "phase": 2,
+          "short_recall": 0.4220430107526882,
+          "all_recall": 0.7446555819477435
+        },
+        {
+          "permutation": 0,
+          "phase": 3,
+          "short_recall": 0.3924731182795699,
+          "all_recall": 0.7315914489311164
+        },
+        {
+          "permutation": 1,
+          "phase": 0,
+          "short_recall": 0.4529569892473118,
+          "all_recall": 0.7583135391923991
+        },
+        {
+          "permutation": 1,
+          "phase": 1,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 1,
+          "phase": 2,
+          "short_recall": 0.3870967741935484,
+          "all_recall": 0.7292161520190024
+        },
+        {
+          "permutation": 1,
+          "phase": 3,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 2,
+          "phase": 0,
+          "short_recall": 0.3911290322580645,
+          "all_recall": 0.7309976247030879
+        },
+        {
+          "permutation": 2,
+          "phase": 1,
+          "short_recall": 0.39381720430107525,
+          "all_recall": 0.732185273159145
+        },
+        {
+          "permutation": 2,
+          "phase": 2,
+          "short_recall": 0.4650537634408602,
+          "all_recall": 0.7636579572446556
+        },
+        {
+          "permutation": 2,
+          "phase": 3,
+          "short_recall": 0.4475806451612903,
+          "all_recall": 0.755938242280285
+        },
+        {
+          "permutation": 3,
+          "phase": 0,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 3,
+          "phase": 1,
+          "short_recall": 0.4489247311827957,
+          "all_recall": 0.7565320665083135
+        },
+        {
+          "permutation": 3,
+          "phase": 2,
+          "short_recall": 0.4099462365591398,
+          "all_recall": 0.7393111638954869
+        },
+        {
+          "permutation": 3,
+          "phase": 3,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 4,
+          "phase": 0,
+          "short_recall": 0.4422043010752688,
+          "all_recall": 0.753562945368171
+        },
+        {
+          "permutation": 4,
+          "phase": 1,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 4,
+          "phase": 2,
+          "short_recall": 0.40725806451612906,
+          "all_recall": 0.7381235154394299
+        },
+        {
+          "permutation": 4,
+          "phase": 3,
+          "short_recall": 0.41935483870967744,
+          "all_recall": 0.7434679334916865
+        },
+        {
+          "permutation": 5,
+          "phase": 0,
+          "short_recall": 0.44623655913978494,
+          "all_recall": 0.7553444180522565
+        },
+        {
+          "permutation": 5,
+          "phase": 1,
+          "short_recall": 0.3978494623655914,
+          "all_recall": 0.7339667458432304
+        },
+        {
+          "permutation": 5,
+          "phase": 2,
+          "short_recall": 0.4220430107526882,
+          "all_recall": 0.7446555819477435
+        },
+        {
+          "permutation": 5,
+          "phase": 3,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 6,
+          "phase": 0,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 6,
+          "phase": 1,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 6,
+          "phase": 2,
+          "short_recall": 0.4099462365591398,
+          "all_recall": 0.7393111638954869
+        },
+        {
+          "permutation": 6,
+          "phase": 3,
+          "short_recall": 0.41935483870967744,
+          "all_recall": 0.7434679334916865
+        },
+        {
+          "permutation": 7,
+          "phase": 0,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 7,
+          "phase": 1,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 7,
+          "phase": 2,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 7,
+          "phase": 3,
+          "short_recall": 0.4032258064516129,
+          "all_recall": 0.7363420427553444
+        },
+        {
+          "permutation": 8,
+          "phase": 0,
+          "short_recall": 0.4220430107526882,
+          "all_recall": 0.7446555819477435
+        },
+        {
+          "permutation": 8,
+          "phase": 1,
+          "short_recall": 0.4018817204301075,
+          "all_recall": 0.7357482185273159
+        },
+        {
+          "permutation": 8,
+          "phase": 2,
+          "short_recall": 0.43010752688172044,
+          "all_recall": 0.7482185273159145
+        },
+        {
+          "permutation": 8,
+          "phase": 3,
+          "short_recall": 0.4435483870967742,
+          "all_recall": 0.7541567695961995
+        },
+        {
+          "permutation": 9,
+          "phase": 0,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 9,
+          "phase": 1,
+          "short_recall": 0.41801075268817206,
+          "all_recall": 0.7428741092636579
+        },
+        {
+          "permutation": 9,
+          "phase": 2,
+          "short_recall": 0.4381720430107527,
+          "all_recall": 0.7517814726840855
+        },
+        {
+          "permutation": 9,
+          "phase": 3,
+          "short_recall": 0.42473118279569894,
+          "all_recall": 0.7458432304038005
+        },
+        {
+          "permutation": 10,
+          "phase": 0,
+          "short_recall": 0.4596774193548387,
+          "all_recall": 0.7612826603325415
+        },
+        {
+          "permutation": 10,
+          "phase": 1,
+          "short_recall": 0.396505376344086,
+          "all_recall": 0.7333729216152018
+        },
+        {
+          "permutation": 10,
+          "phase": 2,
+          "short_recall": 0.396505376344086,
+          "all_recall": 0.7333729216152018
+        },
+        {
+          "permutation": 10,
+          "phase": 3,
+          "short_recall": 0.44489247311827956,
+          "all_recall": 0.754750593824228
+        },
+        {
+          "permutation": 11,
+          "phase": 0,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 11,
+          "phase": 1,
+          "short_recall": 0.44086021505376344,
+          "all_recall": 0.7529691211401425
+        },
+        {
+          "permutation": 11,
+          "phase": 2,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 11,
+          "phase": 3,
+          "short_recall": 0.40591397849462363,
+          "all_recall": 0.7375296912114014
+        },
+        {
+          "permutation": 12,
+          "phase": 0,
+          "short_recall": 0.40053763440860213,
+          "all_recall": 0.7351543942992874
+        },
+        {
+          "permutation": 12,
+          "phase": 1,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 12,
+          "phase": 2,
+          "short_recall": 0.4435483870967742,
+          "all_recall": 0.7541567695961995
+        },
+        {
+          "permutation": 12,
+          "phase": 3,
+          "short_recall": 0.4274193548387097,
+          "all_recall": 0.7470308788598575
+        },
+        {
+          "permutation": 13,
+          "phase": 0,
+          "short_recall": 0.4368279569892473,
+          "all_recall": 0.751187648456057
+        },
+        {
+          "permutation": 13,
+          "phase": 1,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 13,
+          "phase": 2,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 13,
+          "phase": 3,
+          "short_recall": 0.4032258064516129,
+          "all_recall": 0.7363420427553444
+        },
+        {
+          "permutation": 14,
+          "phase": 0,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 14,
+          "phase": 1,
+          "short_recall": 0.43548387096774194,
+          "all_recall": 0.7505938242280285
+        },
+        {
+          "permutation": 14,
+          "phase": 2,
+          "short_recall": 0.41801075268817206,
+          "all_recall": 0.7428741092636579
+        },
+        {
+          "permutation": 14,
+          "phase": 3,
+          "short_recall": 0.41801075268817206,
+          "all_recall": 0.7428741092636579
+        },
+        {
+          "permutation": 15,
+          "phase": 0,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 15,
+          "phase": 1,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 15,
+          "phase": 2,
+          "short_recall": 0.4422043010752688,
+          "all_recall": 0.753562945368171
+        },
+        {
+          "permutation": 15,
+          "phase": 3,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 16,
+          "phase": 0,
+          "short_recall": 0.4381720430107527,
+          "all_recall": 0.7517814726840855
+        },
+        {
+          "permutation": 16,
+          "phase": 1,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 16,
+          "phase": 2,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 16,
+          "phase": 3,
+          "short_recall": 0.41397849462365593,
+          "all_recall": 0.7410926365795725
+        },
+        {
+          "permutation": 17,
+          "phase": 0,
+          "short_recall": 0.4099462365591398,
+          "all_recall": 0.7393111638954869
+        },
+        {
+          "permutation": 17,
+          "phase": 1,
+          "short_recall": 0.4583333333333333,
+          "all_recall": 0.7606888361045131
+        },
+        {
+          "permutation": 17,
+          "phase": 2,
+          "short_recall": 0.42338709677419356,
+          "all_recall": 0.745249406175772
+        },
+        {
+          "permutation": 17,
+          "phase": 3,
+          "short_recall": 0.40591397849462363,
+          "all_recall": 0.7375296912114014
+        },
+        {
+          "permutation": 18,
+          "phase": 0,
+          "short_recall": 0.40053763440860213,
+          "all_recall": 0.7351543942992874
+        },
+        {
+          "permutation": 18,
+          "phase": 1,
+          "short_recall": 0.4274193548387097,
+          "all_recall": 0.7470308788598575
+        },
+        {
+          "permutation": 18,
+          "phase": 2,
+          "short_recall": 0.44623655913978494,
+          "all_recall": 0.7553444180522565
+        },
+        {
+          "permutation": 18,
+          "phase": 3,
+          "short_recall": 0.42338709677419356,
+          "all_recall": 0.745249406175772
+        },
+        {
+          "permutation": 19,
+          "phase": 0,
+          "short_recall": 0.4032258064516129,
+          "all_recall": 0.7363420427553444
+        },
+        {
+          "permutation": 19,
+          "phase": 1,
+          "short_recall": 0.45161290322580644,
+          "all_recall": 0.7577197149643705
+        },
+        {
+          "permutation": 19,
+          "phase": 2,
+          "short_recall": 0.43951612903225806,
+          "all_recall": 0.752375296912114
+        },
+        {
+          "permutation": 19,
+          "phase": 3,
+          "short_recall": 0.4032258064516129,
+          "all_recall": 0.7363420427553444
+        },
+        {
+          "permutation": 20,
+          "phase": 0,
+          "short_recall": 0.45564516129032256,
+          "all_recall": 0.7595011876484561
+        },
+        {
+          "permutation": 20,
+          "phase": 1,
+          "short_recall": 0.44086021505376344,
+          "all_recall": 0.7529691211401425
+        },
+        {
+          "permutation": 20,
+          "phase": 2,
+          "short_recall": 0.39919354838709675,
+          "all_recall": 0.7345605700712589
+        },
+        {
+          "permutation": 20,
+          "phase": 3,
+          "short_recall": 0.4018817204301075,
+          "all_recall": 0.7357482185273159
+        },
+        {
+          "permutation": 21,
+          "phase": 0,
+          "short_recall": 0.42473118279569894,
+          "all_recall": 0.7458432304038005
+        },
+        {
+          "permutation": 21,
+          "phase": 1,
+          "short_recall": 0.4489247311827957,
+          "all_recall": 0.7565320665083135
+        },
+        {
+          "permutation": 21,
+          "phase": 2,
+          "short_recall": 0.4220430107526882,
+          "all_recall": 0.7446555819477435
+        },
+        {
+          "permutation": 21,
+          "phase": 3,
+          "short_recall": 0.4018817204301075,
+          "all_recall": 0.7357482185273159
+        },
+        {
+          "permutation": 22,
+          "phase": 0,
+          "short_recall": 0.40456989247311825,
+          "all_recall": 0.7369358669833729
+        },
+        {
+          "permutation": 22,
+          "phase": 1,
+          "short_recall": 0.40456989247311825,
+          "all_recall": 0.7369358669833729
+        },
+        {
+          "permutation": 22,
+          "phase": 2,
+          "short_recall": 0.4435483870967742,
+          "all_recall": 0.7541567695961995
+        },
+        {
+          "permutation": 22,
+          "phase": 3,
+          "short_recall": 0.44489247311827956,
+          "all_recall": 0.754750593824228
+        },
+        {
+          "permutation": 23,
+          "phase": 0,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 23,
+          "phase": 1,
+          "short_recall": 0.42338709677419356,
+          "all_recall": 0.745249406175772
+        },
+        {
+          "permutation": 23,
+          "phase": 2,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 23,
+          "phase": 3,
+          "short_recall": 0.44489247311827956,
+          "all_recall": 0.754750593824228
+        },
+        {
+          "permutation": 24,
+          "phase": 0,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 24,
+          "phase": 1,
+          "short_recall": 0.43951612903225806,
+          "all_recall": 0.752375296912114
+        },
+        {
+          "permutation": 24,
+          "phase": 2,
+          "short_recall": 0.43951612903225806,
+          "all_recall": 0.752375296912114
+        },
+        {
+          "permutation": 24,
+          "phase": 3,
+          "short_recall": 0.3870967741935484,
+          "all_recall": 0.7292161520190024
+        },
+        {
+          "permutation": 25,
+          "phase": 0,
+          "short_recall": 0.4153225806451613,
+          "all_recall": 0.7416864608076009
+        },
+        {
+          "permutation": 25,
+          "phase": 1,
+          "short_recall": 0.4206989247311828,
+          "all_recall": 0.744061757719715
+        },
+        {
+          "permutation": 25,
+          "phase": 2,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 25,
+          "phase": 3,
+          "short_recall": 0.4327956989247312,
+          "all_recall": 0.7494061757719715
+        },
+        {
+          "permutation": 26,
+          "phase": 0,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 26,
+          "phase": 1,
+          "short_recall": 0.45698924731182794,
+          "all_recall": 0.7600950118764845
+        },
+        {
+          "permutation": 26,
+          "phase": 2,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 26,
+          "phase": 3,
+          "short_recall": 0.4018817204301075,
+          "all_recall": 0.7357482185273159
+        },
+        {
+          "permutation": 27,
+          "phase": 0,
+          "short_recall": 0.4206989247311828,
+          "all_recall": 0.744061757719715
+        },
+        {
+          "permutation": 27,
+          "phase": 1,
+          "short_recall": 0.46102150537634407,
+          "all_recall": 0.7618764845605701
+        },
+        {
+          "permutation": 27,
+          "phase": 2,
+          "short_recall": 0.4206989247311828,
+          "all_recall": 0.744061757719715
+        },
+        {
+          "permutation": 27,
+          "phase": 3,
+          "short_recall": 0.3951612903225806,
+          "all_recall": 0.7327790973871734
+        },
+        {
+          "permutation": 28,
+          "phase": 0,
+          "short_recall": 0.40591397849462363,
+          "all_recall": 0.7375296912114014
+        },
+        {
+          "permutation": 28,
+          "phase": 1,
+          "short_recall": 0.3736559139784946,
+          "all_recall": 0.7232779097387173
+        },
+        {
+          "permutation": 28,
+          "phase": 2,
+          "short_recall": 0.4422043010752688,
+          "all_recall": 0.753562945368171
+        },
+        {
+          "permutation": 28,
+          "phase": 3,
+          "short_recall": 0.47580645161290325,
+          "all_recall": 0.7684085510688836
+        },
+        {
+          "permutation": 29,
+          "phase": 0,
+          "short_recall": 0.41935483870967744,
+          "all_recall": 0.7434679334916865
+        },
+        {
+          "permutation": 29,
+          "phase": 1,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 29,
+          "phase": 2,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 29,
+          "phase": 3,
+          "short_recall": 0.4153225806451613,
+          "all_recall": 0.7416864608076009
+        },
+        {
+          "permutation": 30,
+          "phase": 0,
+          "short_recall": 0.41397849462365593,
+          "all_recall": 0.7410926365795725
+        },
+        {
+          "permutation": 30,
+          "phase": 1,
+          "short_recall": 0.4422043010752688,
+          "all_recall": 0.753562945368171
+        },
+        {
+          "permutation": 30,
+          "phase": 2,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 30,
+          "phase": 3,
+          "short_recall": 0.40725806451612906,
+          "all_recall": 0.7381235154394299
+        },
+        {
+          "permutation": 31,
+          "phase": 0,
+          "short_recall": 0.4018817204301075,
+          "all_recall": 0.7357482185273159
+        },
+        {
+          "permutation": 31,
+          "phase": 1,
+          "short_recall": 0.3897849462365591,
+          "all_recall": 0.7304038004750594
+        },
+        {
+          "permutation": 31,
+          "phase": 2,
+          "short_recall": 0.4435483870967742,
+          "all_recall": 0.7541567695961995
+        },
+        {
+          "permutation": 31,
+          "phase": 3,
+          "short_recall": 0.46236559139784944,
+          "all_recall": 0.7624703087885986
+        },
+        {
+          "permutation": 32,
+          "phase": 0,
+          "short_recall": 0.46908602150537637,
+          "all_recall": 0.7654394299287411
+        },
+        {
+          "permutation": 32,
+          "phase": 1,
+          "short_recall": 0.44623655913978494,
+          "all_recall": 0.7553444180522565
+        },
+        {
+          "permutation": 32,
+          "phase": 2,
+          "short_recall": 0.3709677419354839,
+          "all_recall": 0.7220902612826603
+        },
+        {
+          "permutation": 32,
+          "phase": 3,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 33,
+          "phase": 0,
+          "short_recall": 0.44489247311827956,
+          "all_recall": 0.754750593824228
+        },
+        {
+          "permutation": 33,
+          "phase": 1,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 33,
+          "phase": 2,
+          "short_recall": 0.40725806451612906,
+          "all_recall": 0.7381235154394299
+        },
+        {
+          "permutation": 33,
+          "phase": 3,
+          "short_recall": 0.4327956989247312,
+          "all_recall": 0.7494061757719715
+        },
+        {
+          "permutation": 34,
+          "phase": 0,
+          "short_recall": 0.44489247311827956,
+          "all_recall": 0.754750593824228
+        },
+        {
+          "permutation": 34,
+          "phase": 1,
+          "short_recall": 0.40591397849462363,
+          "all_recall": 0.7375296912114014
+        },
+        {
+          "permutation": 34,
+          "phase": 2,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 34,
+          "phase": 3,
+          "short_recall": 0.4206989247311828,
+          "all_recall": 0.744061757719715
+        },
+        {
+          "permutation": 35,
+          "phase": 0,
+          "short_recall": 0.385752688172043,
+          "all_recall": 0.7286223277909739
+        },
+        {
+          "permutation": 35,
+          "phase": 1,
+          "short_recall": 0.4153225806451613,
+          "all_recall": 0.7416864608076009
+        },
+        {
+          "permutation": 35,
+          "phase": 2,
+          "short_recall": 0.45161290322580644,
+          "all_recall": 0.7577197149643705
+        },
+        {
+          "permutation": 35,
+          "phase": 3,
+          "short_recall": 0.44489247311827956,
+          "all_recall": 0.754750593824228
+        },
+        {
+          "permutation": 36,
+          "phase": 0,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 36,
+          "phase": 1,
+          "short_recall": 0.4475806451612903,
+          "all_recall": 0.755938242280285
+        },
+        {
+          "permutation": 36,
+          "phase": 2,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 36,
+          "phase": 3,
+          "short_recall": 0.3897849462365591,
+          "all_recall": 0.7304038004750594
+        },
+        {
+          "permutation": 37,
+          "phase": 0,
+          "short_recall": 0.4435483870967742,
+          "all_recall": 0.7541567695961995
+        },
+        {
+          "permutation": 37,
+          "phase": 1,
+          "short_recall": 0.39381720430107525,
+          "all_recall": 0.732185273159145
+        },
+        {
+          "permutation": 37,
+          "phase": 2,
+          "short_recall": 0.41397849462365593,
+          "all_recall": 0.7410926365795725
+        },
+        {
+          "permutation": 37,
+          "phase": 3,
+          "short_recall": 0.44623655913978494,
+          "all_recall": 0.7553444180522565
+        },
+        {
+          "permutation": 38,
+          "phase": 0,
+          "short_recall": 0.41935483870967744,
+          "all_recall": 0.7434679334916865
+        },
+        {
+          "permutation": 38,
+          "phase": 1,
+          "short_recall": 0.4596774193548387,
+          "all_recall": 0.7612826603325415
+        },
+        {
+          "permutation": 38,
+          "phase": 2,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 38,
+          "phase": 3,
+          "short_recall": 0.40591397849462363,
+          "all_recall": 0.7375296912114014
+        },
+        {
+          "permutation": 39,
+          "phase": 0,
+          "short_recall": 0.4327956989247312,
+          "all_recall": 0.7494061757719715
+        },
+        {
+          "permutation": 39,
+          "phase": 1,
+          "short_recall": 0.40456989247311825,
+          "all_recall": 0.7369358669833729
+        },
+        {
+          "permutation": 39,
+          "phase": 2,
+          "short_recall": 0.41397849462365593,
+          "all_recall": 0.7410926365795725
+        },
+        {
+          "permutation": 39,
+          "phase": 3,
+          "short_recall": 0.44623655913978494,
+          "all_recall": 0.7553444180522565
+        },
+        {
+          "permutation": 40,
+          "phase": 0,
+          "short_recall": 0.4153225806451613,
+          "all_recall": 0.7416864608076009
+        },
+        {
+          "permutation": 40,
+          "phase": 1,
+          "short_recall": 0.4435483870967742,
+          "all_recall": 0.7541567695961995
+        },
+        {
+          "permutation": 40,
+          "phase": 2,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 40,
+          "phase": 3,
+          "short_recall": 0.4274193548387097,
+          "all_recall": 0.7470308788598575
+        },
+        {
+          "permutation": 41,
+          "phase": 0,
+          "short_recall": 0.4435483870967742,
+          "all_recall": 0.7541567695961995
+        },
+        {
+          "permutation": 41,
+          "phase": 1,
+          "short_recall": 0.42473118279569894,
+          "all_recall": 0.7458432304038005
+        },
+        {
+          "permutation": 41,
+          "phase": 2,
+          "short_recall": 0.39381720430107525,
+          "all_recall": 0.732185273159145
+        },
+        {
+          "permutation": 41,
+          "phase": 3,
+          "short_recall": 0.43548387096774194,
+          "all_recall": 0.7505938242280285
+        },
+        {
+          "permutation": 42,
+          "phase": 0,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 42,
+          "phase": 1,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 42,
+          "phase": 2,
+          "short_recall": 0.41801075268817206,
+          "all_recall": 0.7428741092636579
+        },
+        {
+          "permutation": 42,
+          "phase": 3,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 43,
+          "phase": 0,
+          "short_recall": 0.4099462365591398,
+          "all_recall": 0.7393111638954869
+        },
+        {
+          "permutation": 43,
+          "phase": 1,
+          "short_recall": 0.38306451612903225,
+          "all_recall": 0.7274346793349169
+        },
+        {
+          "permutation": 43,
+          "phase": 2,
+          "short_recall": 0.43548387096774194,
+          "all_recall": 0.7505938242280285
+        },
+        {
+          "permutation": 43,
+          "phase": 3,
+          "short_recall": 0.46908602150537637,
+          "all_recall": 0.7654394299287411
+        },
+        {
+          "permutation": 44,
+          "phase": 0,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 44,
+          "phase": 1,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 44,
+          "phase": 2,
+          "short_recall": 0.41935483870967744,
+          "all_recall": 0.7434679334916865
+        },
+        {
+          "permutation": 44,
+          "phase": 3,
+          "short_recall": 0.4327956989247312,
+          "all_recall": 0.7494061757719715
+        },
+        {
+          "permutation": 45,
+          "phase": 0,
+          "short_recall": 0.4220430107526882,
+          "all_recall": 0.7446555819477435
+        },
+        {
+          "permutation": 45,
+          "phase": 1,
+          "short_recall": 0.4422043010752688,
+          "all_recall": 0.753562945368171
+        },
+        {
+          "permutation": 45,
+          "phase": 2,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 45,
+          "phase": 3,
+          "short_recall": 0.40725806451612906,
+          "all_recall": 0.7381235154394299
+        },
+        {
+          "permutation": 46,
+          "phase": 0,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 46,
+          "phase": 1,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 46,
+          "phase": 2,
+          "short_recall": 0.4274193548387097,
+          "all_recall": 0.7470308788598575
+        },
+        {
+          "permutation": 46,
+          "phase": 3,
+          "short_recall": 0.44623655913978494,
+          "all_recall": 0.7553444180522565
+        },
+        {
+          "permutation": 47,
+          "phase": 0,
+          "short_recall": 0.40860215053763443,
+          "all_recall": 0.7387173396674585
+        },
+        {
+          "permutation": 47,
+          "phase": 1,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 47,
+          "phase": 2,
+          "short_recall": 0.43010752688172044,
+          "all_recall": 0.7482185273159145
+        },
+        {
+          "permutation": 47,
+          "phase": 3,
+          "short_recall": 0.4422043010752688,
+          "all_recall": 0.753562945368171
+        },
+        {
+          "permutation": 48,
+          "phase": 0,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 48,
+          "phase": 1,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 48,
+          "phase": 2,
+          "short_recall": 0.4206989247311828,
+          "all_recall": 0.744061757719715
+        },
+        {
+          "permutation": 48,
+          "phase": 3,
+          "short_recall": 0.42473118279569894,
+          "all_recall": 0.7458432304038005
+        },
+        {
+          "permutation": 49,
+          "phase": 0,
+          "short_recall": 0.4099462365591398,
+          "all_recall": 0.7393111638954869
+        },
+        {
+          "permutation": 49,
+          "phase": 1,
+          "short_recall": 0.4018817204301075,
+          "all_recall": 0.7357482185273159
+        },
+        {
+          "permutation": 49,
+          "phase": 2,
+          "short_recall": 0.4381720430107527,
+          "all_recall": 0.7517814726840855
+        },
+        {
+          "permutation": 49,
+          "phase": 3,
+          "short_recall": 0.4475806451612903,
+          "all_recall": 0.755938242280285
+        },
+        {
+          "permutation": 50,
+          "phase": 0,
+          "short_recall": 0.4260752688172043,
+          "all_recall": 0.746437054631829
+        },
+        {
+          "permutation": 50,
+          "phase": 1,
+          "short_recall": 0.3763440860215054,
+          "all_recall": 0.7244655581947743
+        },
+        {
+          "permutation": 50,
+          "phase": 2,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 50,
+          "phase": 3,
+          "short_recall": 0.46102150537634407,
+          "all_recall": 0.7618764845605701
+        },
+        {
+          "permutation": 51,
+          "phase": 0,
+          "short_recall": 0.40860215053763443,
+          "all_recall": 0.7387173396674585
+        },
+        {
+          "permutation": 51,
+          "phase": 1,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 51,
+          "phase": 2,
+          "short_recall": 0.44086021505376344,
+          "all_recall": 0.7529691211401425
+        },
+        {
+          "permutation": 51,
+          "phase": 3,
+          "short_recall": 0.4368279569892473,
+          "all_recall": 0.751187648456057
+        },
+        {
+          "permutation": 52,
+          "phase": 0,
+          "short_recall": 0.4368279569892473,
+          "all_recall": 0.751187648456057
+        },
+        {
+          "permutation": 52,
+          "phase": 1,
+          "short_recall": 0.42338709677419356,
+          "all_recall": 0.745249406175772
+        },
+        {
+          "permutation": 52,
+          "phase": 2,
+          "short_recall": 0.4032258064516129,
+          "all_recall": 0.7363420427553444
+        },
+        {
+          "permutation": 52,
+          "phase": 3,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 53,
+          "phase": 0,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 53,
+          "phase": 1,
+          "short_recall": 0.44623655913978494,
+          "all_recall": 0.7553444180522565
+        },
+        {
+          "permutation": 53,
+          "phase": 2,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 53,
+          "phase": 3,
+          "short_recall": 0.40591397849462363,
+          "all_recall": 0.7375296912114014
+        },
+        {
+          "permutation": 54,
+          "phase": 0,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 54,
+          "phase": 1,
+          "short_recall": 0.4112903225806452,
+          "all_recall": 0.7399049881235155
+        },
+        {
+          "permutation": 54,
+          "phase": 2,
+          "short_recall": 0.4032258064516129,
+          "all_recall": 0.7363420427553444
+        },
+        {
+          "permutation": 54,
+          "phase": 3,
+          "short_recall": 0.45161290322580644,
+          "all_recall": 0.7577197149643705
+        },
+        {
+          "permutation": 55,
+          "phase": 0,
+          "short_recall": 0.4475806451612903,
+          "all_recall": 0.755938242280285
+        },
+        {
+          "permutation": 55,
+          "phase": 1,
+          "short_recall": 0.4422043010752688,
+          "all_recall": 0.753562945368171
+        },
+        {
+          "permutation": 55,
+          "phase": 2,
+          "short_recall": 0.3924731182795699,
+          "all_recall": 0.7315914489311164
+        },
+        {
+          "permutation": 55,
+          "phase": 3,
+          "short_recall": 0.4153225806451613,
+          "all_recall": 0.7416864608076009
+        },
+        {
+          "permutation": 56,
+          "phase": 0,
+          "short_recall": 0.40456989247311825,
+          "all_recall": 0.7369358669833729
+        },
+        {
+          "permutation": 56,
+          "phase": 1,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 56,
+          "phase": 2,
+          "short_recall": 0.4153225806451613,
+          "all_recall": 0.7416864608076009
+        },
+        {
+          "permutation": 56,
+          "phase": 3,
+          "short_recall": 0.46102150537634407,
+          "all_recall": 0.7618764845605701
+        },
+        {
+          "permutation": 57,
+          "phase": 0,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 57,
+          "phase": 1,
+          "short_recall": 0.43413978494623656,
+          "all_recall": 0.75
+        },
+        {
+          "permutation": 57,
+          "phase": 2,
+          "short_recall": 0.41801075268817206,
+          "all_recall": 0.7428741092636579
+        },
+        {
+          "permutation": 57,
+          "phase": 3,
+          "short_recall": 0.41397849462365593,
+          "all_recall": 0.7410926365795725
+        },
+        {
+          "permutation": 58,
+          "phase": 0,
+          "short_recall": 0.40591397849462363,
+          "all_recall": 0.7375296912114014
+        },
+        {
+          "permutation": 58,
+          "phase": 1,
+          "short_recall": 0.42473118279569894,
+          "all_recall": 0.7458432304038005
+        },
+        {
+          "permutation": 58,
+          "phase": 2,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 58,
+          "phase": 3,
+          "short_recall": 0.4381720430107527,
+          "all_recall": 0.7517814726840855
+        },
+        {
+          "permutation": 59,
+          "phase": 0,
+          "short_recall": 0.4166666666666667,
+          "all_recall": 0.7422802850356295
+        },
+        {
+          "permutation": 59,
+          "phase": 1,
+          "short_recall": 0.40456989247311825,
+          "all_recall": 0.7369358669833729
+        },
+        {
+          "permutation": 59,
+          "phase": 2,
+          "short_recall": 0.44489247311827956,
+          "all_recall": 0.754750593824228
+        },
+        {
+          "permutation": 59,
+          "phase": 3,
+          "short_recall": 0.4314516129032258,
+          "all_recall": 0.748812351543943
+        },
+        {
+          "permutation": 60,
+          "phase": 0,
+          "short_recall": 0.39381720430107525,
+          "all_recall": 0.732185273159145
+        },
+        {
+          "permutation": 60,
+          "phase": 1,
+          "short_recall": 0.40725806451612906,
+          "all_recall": 0.7381235154394299
+        },
+        {
+          "permutation": 60,
+          "phase": 2,
+          "short_recall": 0.4475806451612903,
+          "all_recall": 0.755938242280285
+        },
+        {
+          "permutation": 60,
+          "phase": 3,
+          "short_recall": 0.4489247311827957,
+          "all_recall": 0.7565320665083135
+        },
+        {
+          "permutation": 61,
+          "phase": 0,
+          "short_recall": 0.4381720430107527,
+          "all_recall": 0.7517814726840855
+        },
+        {
+          "permutation": 61,
+          "phase": 1,
+          "short_recall": 0.42876344086021506,
+          "all_recall": 0.747624703087886
+        },
+        {
+          "permutation": 61,
+          "phase": 2,
+          "short_recall": 0.41801075268817206,
+          "all_recall": 0.7428741092636579
+        },
+        {
+          "permutation": 61,
+          "phase": 3,
+          "short_recall": 0.41263440860215056,
+          "all_recall": 0.7404988123515439
+        },
+        {
+          "permutation": 62,
+          "phase": 0,
+          "short_recall": 0.45698924731182794,
+          "all_recall": 0.7600950118764845
+        },
+        {
+          "permutation": 62,
+          "phase": 1,
+          "short_recall": 0.4220430107526882,
+          "all_recall": 0.7446555819477435
+        },
+        {
+          "permutation": 62,
+          "phase": 2,
+          "short_recall": 0.396505376344086,
+          "all_recall": 0.7333729216152018
+        },
+        {
+          "permutation": 62,
+          "phase": 3,
+          "short_recall": 0.4220430107526882,
+          "all_recall": 0.7446555819477435
+        },
+        {
+          "permutation": 63,
+          "phase": 0,
+          "short_recall": 0.4368279569892473,
+          "all_recall": 0.751187648456057
+        },
+        {
+          "permutation": 63,
+          "phase": 1,
+          "short_recall": 0.4368279569892473,
+          "all_recall": 0.751187648456057
+        },
+        {
+          "permutation": 63,
+          "phase": 2,
+          "short_recall": 0.39381720430107525,
+          "all_recall": 0.732185273159145
+        },
+        {
+          "permutation": 63,
+          "phase": 3,
+          "short_recall": 0.43010752688172044,
+          "all_recall": 0.7482185273159145
+        }
+      ]
+    },
+    "6": {
+      "schedules": 128,
+      "phase_expected_short_recall": 0.7459677419354839,
+      "phase_expected_all_recall": 0.8877672209026128,
+      "short_recall_min": 0.7231182795698925,
+      "short_recall_median": 0.7459677419354839,
+      "short_recall_max": 0.7688172043010753,
+      "candidate_short_recall": 0.7446236559139785,
+      "candidate_exceeds_phase_count": 51,
+      "rows": [
+        {
+          "permutation": 0,
+          "phase": 0,
+          "short_recall": 0.7580645161290323,
+          "all_recall": 0.8931116389548693
+        },
+        {
+          "permutation": 0,
+          "phase": 1,
+          "short_recall": 0.7338709677419355,
+          "all_recall": 0.8824228028503563
+        },
+        {
+          "permutation": 1,
+          "phase": 0,
+          "short_recall": 0.7432795698924731,
+          "all_recall": 0.8865795724465558
+        },
+        {
+          "permutation": 1,
+          "phase": 1,
+          "short_recall": 0.7486559139784946,
+          "all_recall": 0.8889548693586699
+        },
+        {
+          "permutation": 2,
+          "phase": 0,
+          "short_recall": 0.7311827956989247,
+          "all_recall": 0.8812351543942993
+        },
+        {
+          "permutation": 2,
+          "phase": 1,
+          "short_recall": 0.760752688172043,
+          "all_recall": 0.8942992874109263
+        },
+        {
+          "permutation": 3,
+          "phase": 0,
+          "short_recall": 0.7567204301075269,
+          "all_recall": 0.8925178147268409
+        },
+        {
+          "permutation": 3,
+          "phase": 1,
+          "short_recall": 0.7352150537634409,
+          "all_recall": 0.8830166270783848
+        },
+        {
+          "permutation": 4,
+          "phase": 0,
+          "short_recall": 0.7473118279569892,
+          "all_recall": 0.8883610451306413
+        },
+        {
+          "permutation": 4,
+          "phase": 1,
+          "short_recall": 0.7446236559139785,
+          "all_recall": 0.8871733966745843
+        },
+        {
+          "permutation": 5,
+          "phase": 0,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 5,
+          "phase": 1,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 6,
+          "phase": 0,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 6,
+          "phase": 1,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 7,
+          "phase": 0,
+          "short_recall": 0.7526881720430108,
+          "all_recall": 0.8907363420427553
+        },
+        {
+          "permutation": 7,
+          "phase": 1,
+          "short_recall": 0.739247311827957,
+          "all_recall": 0.8847980997624703
+        },
+        {
+          "permutation": 8,
+          "phase": 0,
+          "short_recall": 0.7486559139784946,
+          "all_recall": 0.8889548693586699
+        },
+        {
+          "permutation": 8,
+          "phase": 1,
+          "short_recall": 0.7432795698924731,
+          "all_recall": 0.8865795724465558
+        },
+        {
+          "permutation": 9,
+          "phase": 0,
+          "short_recall": 0.7352150537634409,
+          "all_recall": 0.8830166270783848
+        },
+        {
+          "permutation": 9,
+          "phase": 1,
+          "short_recall": 0.7567204301075269,
+          "all_recall": 0.8925178147268409
+        },
+        {
+          "permutation": 10,
+          "phase": 0,
+          "short_recall": 0.7271505376344086,
+          "all_recall": 0.8794536817102138
+        },
+        {
+          "permutation": 10,
+          "phase": 1,
+          "short_recall": 0.7647849462365591,
+          "all_recall": 0.8960807600950119
+        },
+        {
+          "permutation": 11,
+          "phase": 0,
+          "short_recall": 0.7365591397849462,
+          "all_recall": 0.8836104513064132
+        },
+        {
+          "permutation": 11,
+          "phase": 1,
+          "short_recall": 0.7553763440860215,
+          "all_recall": 0.8919239904988123
+        },
+        {
+          "permutation": 12,
+          "phase": 0,
+          "short_recall": 0.7580645161290323,
+          "all_recall": 0.8931116389548693
+        },
+        {
+          "permutation": 12,
+          "phase": 1,
+          "short_recall": 0.7338709677419355,
+          "all_recall": 0.8824228028503563
+        },
+        {
+          "permutation": 13,
+          "phase": 0,
+          "short_recall": 0.7647849462365591,
+          "all_recall": 0.8960807600950119
+        },
+        {
+          "permutation": 13,
+          "phase": 1,
+          "short_recall": 0.7271505376344086,
+          "all_recall": 0.8794536817102138
+        },
+        {
+          "permutation": 14,
+          "phase": 0,
+          "short_recall": 0.7446236559139785,
+          "all_recall": 0.8871733966745843
+        },
+        {
+          "permutation": 14,
+          "phase": 1,
+          "short_recall": 0.7473118279569892,
+          "all_recall": 0.8883610451306413
+        },
+        {
+          "permutation": 15,
+          "phase": 0,
+          "short_recall": 0.7446236559139785,
+          "all_recall": 0.8871733966745843
+        },
+        {
+          "permutation": 15,
+          "phase": 1,
+          "short_recall": 0.7473118279569892,
+          "all_recall": 0.8883610451306413
+        },
+        {
+          "permutation": 16,
+          "phase": 0,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 16,
+          "phase": 1,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 17,
+          "phase": 0,
+          "short_recall": 0.7419354838709677,
+          "all_recall": 0.8859857482185273
+        },
+        {
+          "permutation": 17,
+          "phase": 1,
+          "short_recall": 0.75,
+          "all_recall": 0.8895486935866983
+        },
+        {
+          "permutation": 18,
+          "phase": 0,
+          "short_recall": 0.7419354838709677,
+          "all_recall": 0.8859857482185273
+        },
+        {
+          "permutation": 18,
+          "phase": 1,
+          "short_recall": 0.75,
+          "all_recall": 0.8895486935866983
+        },
+        {
+          "permutation": 19,
+          "phase": 0,
+          "short_recall": 0.7473118279569892,
+          "all_recall": 0.8883610451306413
+        },
+        {
+          "permutation": 19,
+          "phase": 1,
+          "short_recall": 0.7446236559139785,
+          "all_recall": 0.8871733966745843
+        },
+        {
+          "permutation": 20,
+          "phase": 0,
+          "short_recall": 0.7688172043010753,
+          "all_recall": 0.8978622327790974
+        },
+        {
+          "permutation": 20,
+          "phase": 1,
+          "short_recall": 0.7231182795698925,
+          "all_recall": 0.8776722090261283
+        },
+        {
+          "permutation": 21,
+          "phase": 0,
+          "short_recall": 0.7540322580645161,
+          "all_recall": 0.8913301662707839
+        },
+        {
+          "permutation": 21,
+          "phase": 1,
+          "short_recall": 0.7379032258064516,
+          "all_recall": 0.8842042755344418
+        },
+        {
+          "permutation": 22,
+          "phase": 0,
+          "short_recall": 0.7325268817204301,
+          "all_recall": 0.8818289786223278
+        },
+        {
+          "permutation": 22,
+          "phase": 1,
+          "short_recall": 0.7594086021505376,
+          "all_recall": 0.8937054631828979
+        },
+        {
+          "permutation": 23,
+          "phase": 0,
+          "short_recall": 0.7298387096774194,
+          "all_recall": 0.8806413301662708
+        },
+        {
+          "permutation": 23,
+          "phase": 1,
+          "short_recall": 0.7620967741935484,
+          "all_recall": 0.8948931116389549
+        },
+        {
+          "permutation": 24,
+          "phase": 0,
+          "short_recall": 0.7553763440860215,
+          "all_recall": 0.8919239904988123
+        },
+        {
+          "permutation": 24,
+          "phase": 1,
+          "short_recall": 0.7365591397849462,
+          "all_recall": 0.8836104513064132
+        },
+        {
+          "permutation": 25,
+          "phase": 0,
+          "short_recall": 0.760752688172043,
+          "all_recall": 0.8942992874109263
+        },
+        {
+          "permutation": 25,
+          "phase": 1,
+          "short_recall": 0.7311827956989247,
+          "all_recall": 0.8812351543942993
+        },
+        {
+          "permutation": 26,
+          "phase": 0,
+          "short_recall": 0.7325268817204301,
+          "all_recall": 0.8818289786223278
+        },
+        {
+          "permutation": 26,
+          "phase": 1,
+          "short_recall": 0.7594086021505376,
+          "all_recall": 0.8937054631828979
+        },
+        {
+          "permutation": 27,
+          "phase": 0,
+          "short_recall": 0.7567204301075269,
+          "all_recall": 0.8925178147268409
+        },
+        {
+          "permutation": 27,
+          "phase": 1,
+          "short_recall": 0.7352150537634409,
+          "all_recall": 0.8830166270783848
+        },
+        {
+          "permutation": 28,
+          "phase": 0,
+          "short_recall": 0.7405913978494624,
+          "all_recall": 0.8853919239904988
+        },
+        {
+          "permutation": 28,
+          "phase": 1,
+          "short_recall": 0.7513440860215054,
+          "all_recall": 0.8901425178147269
+        },
+        {
+          "permutation": 29,
+          "phase": 0,
+          "short_recall": 0.7486559139784946,
+          "all_recall": 0.8889548693586699
+        },
+        {
+          "permutation": 29,
+          "phase": 1,
+          "short_recall": 0.7432795698924731,
+          "all_recall": 0.8865795724465558
+        },
+        {
+          "permutation": 30,
+          "phase": 0,
+          "short_recall": 0.7446236559139785,
+          "all_recall": 0.8871733966745843
+        },
+        {
+          "permutation": 30,
+          "phase": 1,
+          "short_recall": 0.7473118279569892,
+          "all_recall": 0.8883610451306413
+        },
+        {
+          "permutation": 31,
+          "phase": 0,
+          "short_recall": 0.7338709677419355,
+          "all_recall": 0.8824228028503563
+        },
+        {
+          "permutation": 31,
+          "phase": 1,
+          "short_recall": 0.7580645161290323,
+          "all_recall": 0.8931116389548693
+        },
+        {
+          "permutation": 32,
+          "phase": 0,
+          "short_recall": 0.7553763440860215,
+          "all_recall": 0.8919239904988123
+        },
+        {
+          "permutation": 32,
+          "phase": 1,
+          "short_recall": 0.7365591397849462,
+          "all_recall": 0.8836104513064132
+        },
+        {
+          "permutation": 33,
+          "phase": 0,
+          "short_recall": 0.7620967741935484,
+          "all_recall": 0.8948931116389549
+        },
+        {
+          "permutation": 33,
+          "phase": 1,
+          "short_recall": 0.7298387096774194,
+          "all_recall": 0.8806413301662708
+        },
+        {
+          "permutation": 34,
+          "phase": 0,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 34,
+          "phase": 1,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 35,
+          "phase": 0,
+          "short_recall": 0.7298387096774194,
+          "all_recall": 0.8806413301662708
+        },
+        {
+          "permutation": 35,
+          "phase": 1,
+          "short_recall": 0.7620967741935484,
+          "all_recall": 0.8948931116389549
+        },
+        {
+          "permutation": 36,
+          "phase": 0,
+          "short_recall": 0.7580645161290323,
+          "all_recall": 0.8931116389548693
+        },
+        {
+          "permutation": 36,
+          "phase": 1,
+          "short_recall": 0.7338709677419355,
+          "all_recall": 0.8824228028503563
+        },
+        {
+          "permutation": 37,
+          "phase": 0,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 37,
+          "phase": 1,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 38,
+          "phase": 0,
+          "short_recall": 0.7567204301075269,
+          "all_recall": 0.8925178147268409
+        },
+        {
+          "permutation": 38,
+          "phase": 1,
+          "short_recall": 0.7352150537634409,
+          "all_recall": 0.8830166270783848
+        },
+        {
+          "permutation": 39,
+          "phase": 0,
+          "short_recall": 0.7298387096774194,
+          "all_recall": 0.8806413301662708
+        },
+        {
+          "permutation": 39,
+          "phase": 1,
+          "short_recall": 0.7620967741935484,
+          "all_recall": 0.8948931116389549
+        },
+        {
+          "permutation": 40,
+          "phase": 0,
+          "short_recall": 0.75,
+          "all_recall": 0.8895486935866983
+        },
+        {
+          "permutation": 40,
+          "phase": 1,
+          "short_recall": 0.7419354838709677,
+          "all_recall": 0.8859857482185273
+        },
+        {
+          "permutation": 41,
+          "phase": 0,
+          "short_recall": 0.7647849462365591,
+          "all_recall": 0.8960807600950119
+        },
+        {
+          "permutation": 41,
+          "phase": 1,
+          "short_recall": 0.7271505376344086,
+          "all_recall": 0.8794536817102138
+        },
+        {
+          "permutation": 42,
+          "phase": 0,
+          "short_recall": 0.7526881720430108,
+          "all_recall": 0.8907363420427553
+        },
+        {
+          "permutation": 42,
+          "phase": 1,
+          "short_recall": 0.739247311827957,
+          "all_recall": 0.8847980997624703
+        },
+        {
+          "permutation": 43,
+          "phase": 0,
+          "short_recall": 0.7298387096774194,
+          "all_recall": 0.8806413301662708
+        },
+        {
+          "permutation": 43,
+          "phase": 1,
+          "short_recall": 0.7620967741935484,
+          "all_recall": 0.8948931116389549
+        },
+        {
+          "permutation": 44,
+          "phase": 0,
+          "short_recall": 0.7513440860215054,
+          "all_recall": 0.8901425178147269
+        },
+        {
+          "permutation": 44,
+          "phase": 1,
+          "short_recall": 0.7405913978494624,
+          "all_recall": 0.8853919239904988
+        },
+        {
+          "permutation": 45,
+          "phase": 0,
+          "short_recall": 0.7338709677419355,
+          "all_recall": 0.8824228028503563
+        },
+        {
+          "permutation": 45,
+          "phase": 1,
+          "short_recall": 0.7580645161290323,
+          "all_recall": 0.8931116389548693
+        },
+        {
+          "permutation": 46,
+          "phase": 0,
+          "short_recall": 0.739247311827957,
+          "all_recall": 0.8847980997624703
+        },
+        {
+          "permutation": 46,
+          "phase": 1,
+          "short_recall": 0.7526881720430108,
+          "all_recall": 0.8907363420427553
+        },
+        {
+          "permutation": 47,
+          "phase": 0,
+          "short_recall": 0.739247311827957,
+          "all_recall": 0.8847980997624703
+        },
+        {
+          "permutation": 47,
+          "phase": 1,
+          "short_recall": 0.7526881720430108,
+          "all_recall": 0.8907363420427553
+        },
+        {
+          "permutation": 48,
+          "phase": 0,
+          "short_recall": 0.7661290322580645,
+          "all_recall": 0.8966745843230404
+        },
+        {
+          "permutation": 48,
+          "phase": 1,
+          "short_recall": 0.7258064516129032,
+          "all_recall": 0.8788598574821853
+        },
+        {
+          "permutation": 49,
+          "phase": 0,
+          "short_recall": 0.7567204301075269,
+          "all_recall": 0.8925178147268409
+        },
+        {
+          "permutation": 49,
+          "phase": 1,
+          "short_recall": 0.7352150537634409,
+          "all_recall": 0.8830166270783848
+        },
+        {
+          "permutation": 50,
+          "phase": 0,
+          "short_recall": 0.7258064516129032,
+          "all_recall": 0.8788598574821853
+        },
+        {
+          "permutation": 50,
+          "phase": 1,
+          "short_recall": 0.7661290322580645,
+          "all_recall": 0.8966745843230404
+        },
+        {
+          "permutation": 51,
+          "phase": 0,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 51,
+          "phase": 1,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 52,
+          "phase": 0,
+          "short_recall": 0.7594086021505376,
+          "all_recall": 0.8937054631828979
+        },
+        {
+          "permutation": 52,
+          "phase": 1,
+          "short_recall": 0.7325268817204301,
+          "all_recall": 0.8818289786223278
+        },
+        {
+          "permutation": 53,
+          "phase": 0,
+          "short_recall": 0.75,
+          "all_recall": 0.8895486935866983
+        },
+        {
+          "permutation": 53,
+          "phase": 1,
+          "short_recall": 0.7419354838709677,
+          "all_recall": 0.8859857482185273
+        },
+        {
+          "permutation": 54,
+          "phase": 0,
+          "short_recall": 0.7432795698924731,
+          "all_recall": 0.8865795724465558
+        },
+        {
+          "permutation": 54,
+          "phase": 1,
+          "short_recall": 0.7486559139784946,
+          "all_recall": 0.8889548693586699
+        },
+        {
+          "permutation": 55,
+          "phase": 0,
+          "short_recall": 0.7540322580645161,
+          "all_recall": 0.8913301662707839
+        },
+        {
+          "permutation": 55,
+          "phase": 1,
+          "short_recall": 0.7379032258064516,
+          "all_recall": 0.8842042755344418
+        },
+        {
+          "permutation": 56,
+          "phase": 0,
+          "short_recall": 0.7486559139784946,
+          "all_recall": 0.8889548693586699
+        },
+        {
+          "permutation": 56,
+          "phase": 1,
+          "short_recall": 0.7432795698924731,
+          "all_recall": 0.8865795724465558
+        },
+        {
+          "permutation": 57,
+          "phase": 0,
+          "short_recall": 0.7526881720430108,
+          "all_recall": 0.8907363420427553
+        },
+        {
+          "permutation": 57,
+          "phase": 1,
+          "short_recall": 0.739247311827957,
+          "all_recall": 0.8847980997624703
+        },
+        {
+          "permutation": 58,
+          "phase": 0,
+          "short_recall": 0.7365591397849462,
+          "all_recall": 0.8836104513064132
+        },
+        {
+          "permutation": 58,
+          "phase": 1,
+          "short_recall": 0.7553763440860215,
+          "all_recall": 0.8919239904988123
+        },
+        {
+          "permutation": 59,
+          "phase": 0,
+          "short_recall": 0.7419354838709677,
+          "all_recall": 0.8859857482185273
+        },
+        {
+          "permutation": 59,
+          "phase": 1,
+          "short_recall": 0.75,
+          "all_recall": 0.8895486935866983
+        },
+        {
+          "permutation": 60,
+          "phase": 0,
+          "short_recall": 0.7311827956989247,
+          "all_recall": 0.8812351543942993
+        },
+        {
+          "permutation": 60,
+          "phase": 1,
+          "short_recall": 0.760752688172043,
+          "all_recall": 0.8942992874109263
+        },
+        {
+          "permutation": 61,
+          "phase": 0,
+          "short_recall": 0.7473118279569892,
+          "all_recall": 0.8883610451306413
+        },
+        {
+          "permutation": 61,
+          "phase": 1,
+          "short_recall": 0.7446236559139785,
+          "all_recall": 0.8871733966745843
+        },
+        {
+          "permutation": 62,
+          "phase": 0,
+          "short_recall": 0.7620967741935484,
+          "all_recall": 0.8948931116389549
+        },
+        {
+          "permutation": 62,
+          "phase": 1,
+          "short_recall": 0.7298387096774194,
+          "all_recall": 0.8806413301662708
+        },
+        {
+          "permutation": 63,
+          "phase": 0,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        },
+        {
+          "permutation": 63,
+          "phase": 1,
+          "short_recall": 0.7459677419354839,
+          "all_recall": 0.8877672209026128
+        }
+      ]
+    }
+  }
+}

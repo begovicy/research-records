@@ -1,0 +1,1424 @@
+{
+  "sha256": "d1b9261c54132f04c374f762f1e5e512af19f95c95fd6bfa1e8ac7e927e3b0b8",
+  "numpy": "2.4.6",
+  "stations": [
+    "Aotizhongxin",
+    "Changping",
+    "Dingling",
+    "Dongsi",
+    "Guanyuan",
+    "Gucheng",
+    "Huairou",
+    "Nongzhanguan",
+    "Shunyi",
+    "Tiantan",
+    "Wanliu",
+    "Wanshouxigong"
+  ],
+  "raw_station_hours": 420768,
+  "missing_pm25": 8739,
+  "train_hours": 17520,
+  "test_hours": 17544,
+  "thresholds": [
+    191.0,
+    184.0,
+    172.0,
+    203.0,
+    189.0,
+    191.0,
+    172.89999999999964,
+    200.0,
+    189.0,
+    194.0,
+    200.0,
+    197.0
+  ],
+  "train_episodes": 2341,
+  "test_episodes": 1684,
+  "test_short_episodes": 744,
+  "test_short_episodes_by_year": [
+    358,
+    386
+  ],
+  "results": {
+    "2": {
+      "round_robin": {
+        "mean": {
+          "short_recall": 0.32661290322580644,
+          "all_recall": 0.6656769596199525,
+          "short_detected": 243.0,
+          "all_detected": 1121.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.3463687150837989,
+            0.3082901554404145
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.4090909090909091,
+            "Changping": 0.3880597014925373,
+            "Dingling": 0.32786885245901637,
+            "Dongsi": 0.32926829268292684,
+            "Guanyuan": 0.3181818181818182,
+            "Gucheng": 0.1702127659574468,
+            "Huairou": 0.26,
+            "Nongzhanguan": 0.2641509433962264,
+            "Shunyi": 0.3026315789473684,
+            "Tiantan": 0.3835616438356164,
+            "Wanliu": 0.391304347826087,
+            "Wanshouxigong": 0.3157894736842105
+          },
+          "attempts": 35088.0,
+          "valid_observations": 34347.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.32661290322580644,
+            "all_recall": 0.6656769596199525,
+            "short_detected": 243,
+            "all_detected": 1121,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.3463687150837989,
+              0.3082901554404145
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.4090909090909091,
+              "Changping": 0.3880597014925373,
+              "Dingling": 0.32786885245901637,
+              "Dongsi": 0.32926829268292684,
+              "Guanyuan": 0.3181818181818182,
+              "Gucheng": 0.1702127659574468,
+              "Huairou": 0.26,
+              "Nongzhanguan": 0.2641509433962264,
+              "Shunyi": 0.3026315789473684,
+              "Tiantan": 0.3835616438356164,
+              "Wanliu": 0.391304347826087,
+              "Wanshouxigong": 0.3157894736842105
+            },
+            "attempts": 35088,
+            "valid_observations": 34347
+          }
+        ]
+      },
+      "random": {
+        "mean": {
+          "short_recall": 0.24838709677419354,
+          "all_recall": 0.5532066508313539,
+          "short_detected": 184.8,
+          "all_detected": 931.6,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.2441340782122905,
+            0.2523316062176166
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.2878787878787879,
+            "Changping": 0.2626865671641791,
+            "Dingling": 0.20655737704918034,
+            "Dongsi": 0.24878048780487805,
+            "Guanyuan": 0.2787878787878788,
+            "Gucheng": 0.2936170212765957,
+            "Huairou": 0.184,
+            "Nongzhanguan": 0.2188679245283019,
+            "Shunyi": 0.2,
+            "Tiantan": 0.2602739726027397,
+            "Wanliu": 0.3,
+            "Wanshouxigong": 0.24912280701754383
+          },
+          "attempts": 35088.0,
+          "valid_observations": 34332.2
+        },
+        "runs": [
+          {
+            "short_recall": 0.2513440860215054,
+            "all_recall": 0.5647268408551069,
+            "short_detected": 187,
+            "all_detected": 951,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.24860335195530725,
+              0.2538860103626943
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.30303030303030304,
+              "Changping": 0.3283582089552239,
+              "Dingling": 0.22950819672131148,
+              "Dongsi": 0.1951219512195122,
+              "Guanyuan": 0.21212121212121213,
+              "Gucheng": 0.3404255319148936,
+              "Huairou": 0.2,
+              "Nongzhanguan": 0.20754716981132076,
+              "Shunyi": 0.21052631578947367,
+              "Tiantan": 0.3150684931506849,
+              "Wanliu": 0.2391304347826087,
+              "Wanshouxigong": 0.24561403508771928
+            },
+            "attempts": 35088,
+            "valid_observations": 34292
+          },
+          {
+            "short_recall": 0.25806451612903225,
+            "all_recall": 0.5593824228028503,
+            "short_detected": 192,
+            "all_detected": 942,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.2346368715083799,
+              0.27979274611398963
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.2878787878787879,
+              "Changping": 0.22388059701492538,
+              "Dingling": 0.21311475409836064,
+              "Dongsi": 0.25609756097560976,
+              "Guanyuan": 0.3787878787878788,
+              "Gucheng": 0.3404255319148936,
+              "Huairou": 0.2,
+              "Nongzhanguan": 0.20754716981132076,
+              "Shunyi": 0.19736842105263158,
+              "Tiantan": 0.3150684931506849,
+              "Wanliu": 0.2826086956521739,
+              "Wanshouxigong": 0.19298245614035087
+            },
+            "attempts": 35088,
+            "valid_observations": 34373
+          },
+          {
+            "short_recall": 0.2446236559139785,
+            "all_recall": 0.5587885985748219,
+            "short_detected": 182,
+            "all_detected": 941,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.22625698324022347,
+              0.2616580310880829
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.3333333333333333,
+              "Changping": 0.13432835820895522,
+              "Dingling": 0.19672131147540983,
+              "Dongsi": 0.25609756097560976,
+              "Guanyuan": 0.2878787878787879,
+              "Gucheng": 0.2978723404255319,
+              "Huairou": 0.16,
+              "Nongzhanguan": 0.22641509433962265,
+              "Shunyi": 0.2236842105263158,
+              "Tiantan": 0.3013698630136986,
+              "Wanliu": 0.2826086956521739,
+              "Wanshouxigong": 0.22807017543859648
+            },
+            "attempts": 35088,
+            "valid_observations": 34351
+          },
+          {
+            "short_recall": 0.22580645161290322,
+            "all_recall": 0.5356294536817102,
+            "short_detected": 168,
+            "all_detected": 902,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.2346368715083799,
+              0.21761658031088082
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.21212121212121213,
+              "Changping": 0.29850746268656714,
+              "Dingling": 0.19672131147540983,
+              "Dongsi": 0.23170731707317074,
+              "Guanyuan": 0.19696969696969696,
+              "Gucheng": 0.2765957446808511,
+              "Huairou": 0.2,
+              "Nongzhanguan": 0.20754716981132076,
+              "Shunyi": 0.19736842105263158,
+              "Tiantan": 0.1506849315068493,
+              "Wanliu": 0.30434782608695654,
+              "Wanshouxigong": 0.2807017543859649
+            },
+            "attempts": 35088,
+            "valid_observations": 34315
+          },
+          {
+            "short_recall": 0.2620967741935484,
+            "all_recall": 0.5475059382422803,
+            "short_detected": 195,
+            "all_detected": 922,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.276536312849162,
+              0.24870466321243523
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.30303030303030304,
+              "Changping": 0.3283582089552239,
+              "Dingling": 0.19672131147540983,
+              "Dongsi": 0.3048780487804878,
+              "Guanyuan": 0.3181818181818182,
+              "Gucheng": 0.2127659574468085,
+              "Huairou": 0.16,
+              "Nongzhanguan": 0.24528301886792453,
+              "Shunyi": 0.17105263157894737,
+              "Tiantan": 0.2191780821917808,
+              "Wanliu": 0.391304347826087,
+              "Wanshouxigong": 0.2982456140350877
+            },
+            "attempts": 35088,
+            "valid_observations": 34330
+          }
+        ]
+      },
+      "occupancy": {
+        "mean": {
+          "short_recall": 0.13709677419354838,
+          "all_recall": 0.2173396674584323,
+          "short_detected": 102.0,
+          "all_detected": 366.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.1452513966480447,
+            0.12953367875647667
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.19696969696969696,
+            "Changping": 0.13432835820895522,
+            "Dingling": 0.13114754098360656,
+            "Dongsi": 0.10975609756097561,
+            "Guanyuan": 0.10606060606060606,
+            "Gucheng": 0.10638297872340426,
+            "Huairou": 0.1,
+            "Nongzhanguan": 0.09433962264150944,
+            "Shunyi": 0.18421052631578946,
+            "Tiantan": 0.1780821917808219,
+            "Wanliu": 0.10869565217391304,
+            "Wanshouxigong": 0.15789473684210525
+          },
+          "attempts": 35088.0,
+          "valid_observations": 33269.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.13709677419354838,
+            "all_recall": 0.2173396674584323,
+            "short_detected": 102,
+            "all_detected": 366,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.1452513966480447,
+              0.12953367875647667
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.19696969696969696,
+              "Changping": 0.13432835820895522,
+              "Dingling": 0.13114754098360656,
+              "Dongsi": 0.10975609756097561,
+              "Guanyuan": 0.10606060606060606,
+              "Gucheng": 0.10638297872340426,
+              "Huairou": 0.1,
+              "Nongzhanguan": 0.09433962264150944,
+              "Shunyi": 0.18421052631578946,
+              "Tiantan": 0.1780821917808219,
+              "Wanliu": 0.10869565217391304,
+              "Wanshouxigong": 0.15789473684210525
+            },
+            "attempts": 35088,
+            "valid_observations": 33269
+          }
+        ]
+      },
+      "occupancy_age": {
+        "mean": {
+          "short_recall": 0.1303763440860215,
+          "all_recall": 0.20546318289786222,
+          "short_detected": 97.0,
+          "all_detected": 346.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.13966480446927373,
+            0.12176165803108809
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.06060606060606061,
+            "Changping": 0.13432835820895522,
+            "Dingling": 0.11475409836065574,
+            "Dongsi": 0.07317073170731707,
+            "Guanyuan": 0.21212121212121213,
+            "Gucheng": 0.2127659574468085,
+            "Huairou": 0.12,
+            "Nongzhanguan": 0.1320754716981132,
+            "Shunyi": 0.13157894736842105,
+            "Tiantan": 0.2054794520547945,
+            "Wanliu": 0.08695652173913043,
+            "Wanshouxigong": 0.08771929824561403
+          },
+          "attempts": 35088.0,
+          "valid_observations": 33154.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.1303763440860215,
+            "all_recall": 0.20546318289786222,
+            "short_detected": 97,
+            "all_detected": 346,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.13966480446927373,
+              0.12176165803108809
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.06060606060606061,
+              "Changping": 0.13432835820895522,
+              "Dingling": 0.11475409836065574,
+              "Dongsi": 0.07317073170731707,
+              "Guanyuan": 0.21212121212121213,
+              "Gucheng": 0.2127659574468085,
+              "Huairou": 0.12,
+              "Nongzhanguan": 0.1320754716981132,
+              "Shunyi": 0.13157894736842105,
+              "Tiantan": 0.2054794520547945,
+              "Wanliu": 0.08695652173913043,
+              "Wanshouxigong": 0.08771929824561403
+            },
+            "attempts": 35088,
+            "valid_observations": 33154
+          }
+        ]
+      },
+      "new_episode": {
+        "mean": {
+          "short_recall": 0.2540322580645161,
+          "all_recall": 0.58729216152019,
+          "short_detected": 189.0,
+          "all_detected": 989.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.24860335195530725,
+            0.25906735751295334
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.3333333333333333,
+            "Changping": 0.2537313432835821,
+            "Dingling": 0.19672131147540983,
+            "Dongsi": 0.3048780487804878,
+            "Guanyuan": 0.22727272727272727,
+            "Gucheng": 0.1276595744680851,
+            "Huairou": 0.16,
+            "Nongzhanguan": 0.24528301886792453,
+            "Shunyi": 0.2236842105263158,
+            "Tiantan": 0.3013698630136986,
+            "Wanliu": 0.2826086956521739,
+            "Wanshouxigong": 0.3333333333333333
+          },
+          "attempts": 35088.0,
+          "valid_observations": 33264.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.2540322580645161,
+            "all_recall": 0.58729216152019,
+            "short_detected": 189,
+            "all_detected": 989,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.24860335195530725,
+              0.25906735751295334
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.3333333333333333,
+              "Changping": 0.2537313432835821,
+              "Dingling": 0.19672131147540983,
+              "Dongsi": 0.3048780487804878,
+              "Guanyuan": 0.22727272727272727,
+              "Gucheng": 0.1276595744680851,
+              "Huairou": 0.16,
+              "Nongzhanguan": 0.24528301886792453,
+              "Shunyi": 0.2236842105263158,
+              "Tiantan": 0.3013698630136986,
+              "Wanliu": 0.2826086956521739,
+              "Wanshouxigong": 0.3333333333333333
+            },
+            "attempts": 35088,
+            "valid_observations": 33264
+          }
+        ]
+      },
+      "new_short": {
+        "mean": {
+          "short_recall": 0.28763440860215056,
+          "all_recall": 0.5142517814726841,
+          "short_detected": 214.0,
+          "all_detected": 866.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.2737430167597765,
+            0.3005181347150259
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.2878787878787879,
+            "Changping": 0.3880597014925373,
+            "Dingling": 0.18032786885245902,
+            "Dongsi": 0.5365853658536586,
+            "Guanyuan": 0.19696969696969696,
+            "Gucheng": 0.14893617021276595,
+            "Huairou": 0.16,
+            "Nongzhanguan": 0.20754716981132076,
+            "Shunyi": 0.42105263157894735,
+            "Tiantan": 0.2876712328767123,
+            "Wanliu": 0.2391304347826087,
+            "Wanshouxigong": 0.19298245614035087
+          },
+          "attempts": 35088.0,
+          "valid_observations": 33956.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.28763440860215056,
+            "all_recall": 0.5142517814726841,
+            "short_detected": 214,
+            "all_detected": 866,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.2737430167597765,
+              0.3005181347150259
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.2878787878787879,
+              "Changping": 0.3880597014925373,
+              "Dingling": 0.18032786885245902,
+              "Dongsi": 0.5365853658536586,
+              "Guanyuan": 0.19696969696969696,
+              "Gucheng": 0.14893617021276595,
+              "Huairou": 0.16,
+              "Nongzhanguan": 0.20754716981132076,
+              "Shunyi": 0.42105263157894735,
+              "Tiantan": 0.2876712328767123,
+              "Wanliu": 0.2391304347826087,
+              "Wanshouxigong": 0.19298245614035087
+            },
+            "attempts": 35088,
+            "valid_observations": 33956
+          }
+        ]
+      }
+    },
+    "3": {
+      "round_robin": {
+        "mean": {
+          "short_recall": 0.45026881720430106,
+          "all_recall": 0.7571258907363421,
+          "short_detected": 335.0,
+          "all_detected": 1275.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.4664804469273743,
+            0.43523316062176165
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.5,
+            "Changping": 0.5522388059701493,
+            "Dingling": 0.4262295081967213,
+            "Dongsi": 0.3780487804878049,
+            "Guanyuan": 0.5,
+            "Gucheng": 0.46808510638297873,
+            "Huairou": 0.38,
+            "Nongzhanguan": 0.3018867924528302,
+            "Shunyi": 0.40789473684210525,
+            "Tiantan": 0.5205479452054794,
+            "Wanliu": 0.5,
+            "Wanshouxigong": 0.45614035087719296
+          },
+          "attempts": 52632.0,
+          "valid_observations": 51526.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.45026881720430106,
+            "all_recall": 0.7571258907363421,
+            "short_detected": 335,
+            "all_detected": 1275,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.4664804469273743,
+              0.43523316062176165
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.5,
+              "Changping": 0.5522388059701493,
+              "Dingling": 0.4262295081967213,
+              "Dongsi": 0.3780487804878049,
+              "Guanyuan": 0.5,
+              "Gucheng": 0.46808510638297873,
+              "Huairou": 0.38,
+              "Nongzhanguan": 0.3018867924528302,
+              "Shunyi": 0.40789473684210525,
+              "Tiantan": 0.5205479452054794,
+              "Wanliu": 0.5,
+              "Wanshouxigong": 0.45614035087719296
+            },
+            "attempts": 52632,
+            "valid_observations": 51526
+          }
+        ]
+      },
+      "random": {
+        "mean": {
+          "short_recall": 0.3717741935483871,
+          "all_recall": 0.66270783847981,
+          "short_detected": 276.6,
+          "all_detected": 1116.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.3748603351955307,
+            0.36891191709844556
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.403030303030303,
+            "Changping": 0.36716417910447763,
+            "Dingling": 0.32131147540983607,
+            "Dongsi": 0.3853658536585366,
+            "Guanyuan": 0.3515151515151515,
+            "Gucheng": 0.34893617021276596,
+            "Huairou": 0.348,
+            "Nongzhanguan": 0.369811320754717,
+            "Shunyi": 0.3368421052631579,
+            "Tiantan": 0.4082191780821917,
+            "Wanliu": 0.4391304347826087,
+            "Wanshouxigong": 0.38596491228070173
+          },
+          "attempts": 52632.0,
+          "valid_observations": 51505.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.3696236559139785,
+            "all_recall": 0.661520190023753,
+            "short_detected": 275,
+            "all_detected": 1114,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.38268156424581007,
+              0.35751295336787564
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.48484848484848486,
+              "Changping": 0.34328358208955223,
+              "Dingling": 0.29508196721311475,
+              "Dongsi": 0.4268292682926829,
+              "Guanyuan": 0.30303030303030304,
+              "Gucheng": 0.3191489361702128,
+              "Huairou": 0.26,
+              "Nongzhanguan": 0.32075471698113206,
+              "Shunyi": 0.27631578947368424,
+              "Tiantan": 0.4383561643835616,
+              "Wanliu": 0.5,
+              "Wanshouxigong": 0.45614035087719296
+            },
+            "attempts": 52632,
+            "valid_observations": 51536
+          },
+          {
+            "short_recall": 0.38306451612903225,
+            "all_recall": 0.671021377672209,
+            "short_detected": 285,
+            "all_detected": 1130,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.4106145251396648,
+              0.35751295336787564
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.4393939393939394,
+              "Changping": 0.417910447761194,
+              "Dingling": 0.29508196721311475,
+              "Dongsi": 0.36585365853658536,
+              "Guanyuan": 0.3787878787878788,
+              "Gucheng": 0.48936170212765956,
+              "Huairou": 0.46,
+              "Nongzhanguan": 0.41509433962264153,
+              "Shunyi": 0.3157894736842105,
+              "Tiantan": 0.3698630136986301,
+              "Wanliu": 0.41304347826086957,
+              "Wanshouxigong": 0.2982456140350877
+            },
+            "attempts": 52632,
+            "valid_observations": 51497
+          },
+          {
+            "short_recall": 0.353494623655914,
+            "all_recall": 0.6644893111638955,
+            "short_detected": 263,
+            "all_detected": 1119,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.33798882681564246,
+              0.36787564766839376
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.4393939393939394,
+              "Changping": 0.44776119402985076,
+              "Dingling": 0.3114754098360656,
+              "Dongsi": 0.34146341463414637,
+              "Guanyuan": 0.36363636363636365,
+              "Gucheng": 0.2765957446808511,
+              "Huairou": 0.3,
+              "Nongzhanguan": 0.41509433962264153,
+              "Shunyi": 0.3026315789473684,
+              "Tiantan": 0.3424657534246575,
+              "Wanliu": 0.3695652173913043,
+              "Wanshouxigong": 0.3157894736842105
+            },
+            "attempts": 52632,
+            "valid_observations": 51487
+          },
+          {
+            "short_recall": 0.364247311827957,
+            "all_recall": 0.6538004750593824,
+            "short_detected": 271,
+            "all_detected": 1101,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.35195530726256985,
+              0.3756476683937824
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.3333333333333333,
+              "Changping": 0.26865671641791045,
+              "Dingling": 0.3442622950819672,
+              "Dongsi": 0.36585365853658536,
+              "Guanyuan": 0.3787878787878788,
+              "Gucheng": 0.3829787234042553,
+              "Huairou": 0.3,
+              "Nongzhanguan": 0.39622641509433965,
+              "Shunyi": 0.3815789473684211,
+              "Tiantan": 0.3561643835616438,
+              "Wanliu": 0.43478260869565216,
+              "Wanshouxigong": 0.45614035087719296
+            },
+            "attempts": 52632,
+            "valid_observations": 51489
+          },
+          {
+            "short_recall": 0.38844086021505375,
+            "all_recall": 0.66270783847981,
+            "short_detected": 289,
+            "all_detected": 1116,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.39106145251396646,
+              0.3860103626943005
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.3181818181818182,
+              "Changping": 0.3582089552238806,
+              "Dingling": 0.36065573770491804,
+              "Dongsi": 0.4268292682926829,
+              "Guanyuan": 0.3333333333333333,
+              "Gucheng": 0.2765957446808511,
+              "Huairou": 0.42,
+              "Nongzhanguan": 0.3018867924528302,
+              "Shunyi": 0.40789473684210525,
+              "Tiantan": 0.5342465753424658,
+              "Wanliu": 0.4782608695652174,
+              "Wanshouxigong": 0.40350877192982454
+            },
+            "attempts": 52632,
+            "valid_observations": 51516
+          }
+        ]
+      },
+      "occupancy": {
+        "mean": {
+          "short_recall": 0.1922043010752688,
+          "all_recall": 0.31353919239904987,
+          "short_detected": 143.0,
+          "all_detected": 528.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.19273743016759776,
+            0.19170984455958548
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.2727272727272727,
+            "Changping": 0.16417910447761194,
+            "Dingling": 0.18032786885245902,
+            "Dongsi": 0.21951219512195122,
+            "Guanyuan": 0.21212121212121213,
+            "Gucheng": 0.1702127659574468,
+            "Huairou": 0.08,
+            "Nongzhanguan": 0.16981132075471697,
+            "Shunyi": 0.2631578947368421,
+            "Tiantan": 0.1506849315068493,
+            "Wanliu": 0.17391304347826086,
+            "Wanshouxigong": 0.19298245614035087
+          },
+          "attempts": 52632.0,
+          "valid_observations": 50337.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.1922043010752688,
+            "all_recall": 0.31353919239904987,
+            "short_detected": 143,
+            "all_detected": 528,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.19273743016759776,
+              0.19170984455958548
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.2727272727272727,
+              "Changping": 0.16417910447761194,
+              "Dingling": 0.18032786885245902,
+              "Dongsi": 0.21951219512195122,
+              "Guanyuan": 0.21212121212121213,
+              "Gucheng": 0.1702127659574468,
+              "Huairou": 0.08,
+              "Nongzhanguan": 0.16981132075471697,
+              "Shunyi": 0.2631578947368421,
+              "Tiantan": 0.1506849315068493,
+              "Wanliu": 0.17391304347826086,
+              "Wanshouxigong": 0.19298245614035087
+            },
+            "attempts": 52632,
+            "valid_observations": 50337
+          }
+        ]
+      },
+      "occupancy_age": {
+        "mean": {
+          "short_recall": 0.21236559139784947,
+          "all_recall": 0.32066508313539194,
+          "short_detected": 158.0,
+          "all_detected": 540.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.21508379888268156,
+            0.20984455958549222
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.21212121212121213,
+            "Changping": 0.14925373134328357,
+            "Dingling": 0.21311475409836064,
+            "Dongsi": 0.1951219512195122,
+            "Guanyuan": 0.3181818181818182,
+            "Gucheng": 0.23404255319148937,
+            "Huairou": 0.12,
+            "Nongzhanguan": 0.22641509433962265,
+            "Shunyi": 0.27631578947368424,
+            "Tiantan": 0.2328767123287671,
+            "Wanliu": 0.08695652173913043,
+            "Wanshouxigong": 0.22807017543859648
+          },
+          "attempts": 52632.0,
+          "valid_observations": 50221.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.21236559139784947,
+            "all_recall": 0.32066508313539194,
+            "short_detected": 158,
+            "all_detected": 540,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.21508379888268156,
+              0.20984455958549222
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.21212121212121213,
+              "Changping": 0.14925373134328357,
+              "Dingling": 0.21311475409836064,
+              "Dongsi": 0.1951219512195122,
+              "Guanyuan": 0.3181818181818182,
+              "Gucheng": 0.23404255319148937,
+              "Huairou": 0.12,
+              "Nongzhanguan": 0.22641509433962265,
+              "Shunyi": 0.27631578947368424,
+              "Tiantan": 0.2328767123287671,
+              "Wanliu": 0.08695652173913043,
+              "Wanshouxigong": 0.22807017543859648
+            },
+            "attempts": 52632,
+            "valid_observations": 50221
+          }
+        ]
+      },
+      "new_episode": {
+        "mean": {
+          "short_recall": 0.38306451612903225,
+          "all_recall": 0.7102137767220903,
+          "short_detected": 285.0,
+          "all_detected": 1196.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.3743016759776536,
+            0.3911917098445596
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.45454545454545453,
+            "Changping": 0.40298507462686567,
+            "Dingling": 0.2459016393442623,
+            "Dongsi": 0.45121951219512196,
+            "Guanyuan": 0.3484848484848485,
+            "Gucheng": 0.3617021276595745,
+            "Huairou": 0.2,
+            "Nongzhanguan": 0.37735849056603776,
+            "Shunyi": 0.4473684210526316,
+            "Tiantan": 0.4794520547945205,
+            "Wanliu": 0.30434782608695654,
+            "Wanshouxigong": 0.40350877192982454
+          },
+          "attempts": 52632.0,
+          "valid_observations": 50266.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.38306451612903225,
+            "all_recall": 0.7102137767220903,
+            "short_detected": 285,
+            "all_detected": 1196,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.3743016759776536,
+              0.3911917098445596
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.45454545454545453,
+              "Changping": 0.40298507462686567,
+              "Dingling": 0.2459016393442623,
+              "Dongsi": 0.45121951219512196,
+              "Guanyuan": 0.3484848484848485,
+              "Gucheng": 0.3617021276595745,
+              "Huairou": 0.2,
+              "Nongzhanguan": 0.37735849056603776,
+              "Shunyi": 0.4473684210526316,
+              "Tiantan": 0.4794520547945205,
+              "Wanliu": 0.30434782608695654,
+              "Wanshouxigong": 0.40350877192982454
+            },
+            "attempts": 52632,
+            "valid_observations": 50266
+          }
+        ]
+      },
+      "new_short": {
+        "mean": {
+          "short_recall": 0.396505376344086,
+          "all_recall": 0.667458432304038,
+          "short_detected": 295.0,
+          "all_detected": 1124.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.388268156424581,
+            0.40414507772020725
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.2878787878787879,
+            "Changping": 0.5074626865671642,
+            "Dingling": 0.2786885245901639,
+            "Dongsi": 0.6463414634146342,
+            "Guanyuan": 0.3333333333333333,
+            "Gucheng": 0.3191489361702128,
+            "Huairou": 0.34,
+            "Nongzhanguan": 0.22641509433962265,
+            "Shunyi": 0.47368421052631576,
+            "Tiantan": 0.4383561643835616,
+            "Wanliu": 0.43478260869565216,
+            "Wanshouxigong": 0.3157894736842105
+          },
+          "attempts": 52632.0,
+          "valid_observations": 51064.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.396505376344086,
+            "all_recall": 0.667458432304038,
+            "short_detected": 295,
+            "all_detected": 1124,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.388268156424581,
+              0.40414507772020725
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.2878787878787879,
+              "Changping": 0.5074626865671642,
+              "Dingling": 0.2786885245901639,
+              "Dongsi": 0.6463414634146342,
+              "Guanyuan": 0.3333333333333333,
+              "Gucheng": 0.3191489361702128,
+              "Huairou": 0.34,
+              "Nongzhanguan": 0.22641509433962265,
+              "Shunyi": 0.47368421052631576,
+              "Tiantan": 0.4383561643835616,
+              "Wanliu": 0.43478260869565216,
+              "Wanshouxigong": 0.3157894736842105
+            },
+            "attempts": 52632,
+            "valid_observations": 51064
+          }
+        ]
+      }
+    },
+    "6": {
+      "round_robin": {
+        "mean": {
+          "short_recall": 0.7647849462365591,
+          "all_recall": 0.8960807600950119,
+          "short_detected": 569.0,
+          "all_detected": 1509.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.7262569832402235,
+            0.8005181347150259
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.7727272727272727,
+            "Changping": 0.7761194029850746,
+            "Dingling": 0.7540983606557377,
+            "Dongsi": 0.7195121951219512,
+            "Guanyuan": 0.7878787878787878,
+            "Gucheng": 0.7021276595744681,
+            "Huairou": 0.8,
+            "Nongzhanguan": 0.7924528301886793,
+            "Shunyi": 0.7631578947368421,
+            "Tiantan": 0.7534246575342466,
+            "Wanliu": 0.8478260869565217,
+            "Wanshouxigong": 0.7368421052631579
+          },
+          "attempts": 105264.0,
+          "valid_observations": 103024.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.7647849462365591,
+            "all_recall": 0.8960807600950119,
+            "short_detected": 569,
+            "all_detected": 1509,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.7262569832402235,
+              0.8005181347150259
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.7727272727272727,
+              "Changping": 0.7761194029850746,
+              "Dingling": 0.7540983606557377,
+              "Dongsi": 0.7195121951219512,
+              "Guanyuan": 0.7878787878787878,
+              "Gucheng": 0.7021276595744681,
+              "Huairou": 0.8,
+              "Nongzhanguan": 0.7924528301886793,
+              "Shunyi": 0.7631578947368421,
+              "Tiantan": 0.7534246575342466,
+              "Wanliu": 0.8478260869565217,
+              "Wanshouxigong": 0.7368421052631579
+            },
+            "attempts": 105264,
+            "valid_observations": 103024
+          }
+        ]
+      },
+      "random": {
+        "mean": {
+          "short_recall": 0.6505376344086021,
+          "all_recall": 0.8366983372921615,
+          "short_detected": 484.0,
+          "all_detected": 1409.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.6385474860335195,
+            0.661658031088083
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.7151515151515152,
+            "Changping": 0.6298507462686567,
+            "Dingling": 0.6131147540983607,
+            "Dongsi": 0.675609756097561,
+            "Guanyuan": 0.6727272727272727,
+            "Gucheng": 0.6042553191489362,
+            "Huairou": 0.664,
+            "Nongzhanguan": 0.6,
+            "Shunyi": 0.6552631578947368,
+            "Tiantan": 0.6493150684931506,
+            "Wanliu": 0.6782608695652174,
+            "Wanshouxigong": 0.6245614035087719
+          },
+          "attempts": 105264.0,
+          "valid_observations": 103029.4
+        },
+        "runs": [
+          {
+            "short_recall": 0.6370967741935484,
+            "all_recall": 0.8319477434679335,
+            "short_detected": 474,
+            "all_detected": 1401,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.6340782122905028,
+              0.6398963730569949
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.6818181818181818,
+              "Changping": 0.6417910447761194,
+              "Dingling": 0.6885245901639344,
+              "Dongsi": 0.7073170731707317,
+              "Guanyuan": 0.6363636363636364,
+              "Gucheng": 0.5957446808510638,
+              "Huairou": 0.72,
+              "Nongzhanguan": 0.5283018867924528,
+              "Shunyi": 0.5657894736842105,
+              "Tiantan": 0.6986301369863014,
+              "Wanliu": 0.5,
+              "Wanshouxigong": 0.6140350877192983
+            },
+            "attempts": 105264,
+            "valid_observations": 103008
+          },
+          {
+            "short_recall": 0.6478494623655914,
+            "all_recall": 0.8343230403800475,
+            "short_detected": 482,
+            "all_detected": 1405,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.6368715083798883,
+              0.6580310880829016
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.6818181818181818,
+              "Changping": 0.582089552238806,
+              "Dingling": 0.5901639344262295,
+              "Dongsi": 0.6829268292682927,
+              "Guanyuan": 0.696969696969697,
+              "Gucheng": 0.6595744680851063,
+              "Huairou": 0.6,
+              "Nongzhanguan": 0.5471698113207547,
+              "Shunyi": 0.7236842105263158,
+              "Tiantan": 0.6301369863013698,
+              "Wanliu": 0.6956521739130435,
+              "Wanshouxigong": 0.6491228070175439
+            },
+            "attempts": 105264,
+            "valid_observations": 103072
+          },
+          {
+            "short_recall": 0.6814516129032258,
+            "all_recall": 0.8509501187648456,
+            "short_detected": 507,
+            "all_detected": 1433,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.6703910614525139,
+              0.6917098445595855
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.7575757575757576,
+              "Changping": 0.6865671641791045,
+              "Dingling": 0.7049180327868853,
+              "Dongsi": 0.6585365853658537,
+              "Guanyuan": 0.7121212121212122,
+              "Gucheng": 0.6170212765957447,
+              "Huairou": 0.72,
+              "Nongzhanguan": 0.5660377358490566,
+              "Shunyi": 0.6842105263157895,
+              "Tiantan": 0.6712328767123288,
+              "Wanliu": 0.782608695652174,
+              "Wanshouxigong": 0.6140350877192983
+            },
+            "attempts": 105264,
+            "valid_observations": 103010
+          },
+          {
+            "short_recall": 0.6344086021505376,
+            "all_recall": 0.8283847980997625,
+            "short_detected": 472,
+            "all_detected": 1395,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.6229050279329609,
+              0.6450777202072538
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.7575757575757576,
+              "Changping": 0.5970149253731343,
+              "Dingling": 0.5245901639344263,
+              "Dongsi": 0.7195121951219512,
+              "Guanyuan": 0.6363636363636364,
+              "Gucheng": 0.5106382978723404,
+              "Huairou": 0.68,
+              "Nongzhanguan": 0.6981132075471698,
+              "Shunyi": 0.618421052631579,
+              "Tiantan": 0.6027397260273972,
+              "Wanliu": 0.6739130434782609,
+              "Wanshouxigong": 0.5614035087719298
+            },
+            "attempts": 105264,
+            "valid_observations": 103035
+          },
+          {
+            "short_recall": 0.6518817204301075,
+            "all_recall": 0.8378859857482185,
+            "short_detected": 485,
+            "all_detected": 1411,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.6284916201117319,
+              0.6735751295336787
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.696969696969697,
+              "Changping": 0.6417910447761194,
+              "Dingling": 0.5573770491803278,
+              "Dongsi": 0.6097560975609756,
+              "Guanyuan": 0.6818181818181818,
+              "Gucheng": 0.6382978723404256,
+              "Huairou": 0.6,
+              "Nongzhanguan": 0.660377358490566,
+              "Shunyi": 0.6842105263157895,
+              "Tiantan": 0.6438356164383562,
+              "Wanliu": 0.7391304347826086,
+              "Wanshouxigong": 0.6842105263157895
+            },
+            "attempts": 105264,
+            "valid_observations": 103022
+          }
+        ]
+      },
+      "occupancy": {
+        "mean": {
+          "short_recall": 0.48655913978494625,
+          "all_recall": 0.6140142517814727,
+          "short_detected": 362.0,
+          "all_detected": 1034.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.4720670391061452,
+            0.5
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.5151515151515151,
+            "Changping": 0.373134328358209,
+            "Dingling": 0.4098360655737705,
+            "Dongsi": 0.5365853658536586,
+            "Guanyuan": 0.7121212121212122,
+            "Gucheng": 0.44680851063829785,
+            "Huairou": 0.34,
+            "Nongzhanguan": 0.41509433962264153,
+            "Shunyi": 0.5394736842105263,
+            "Tiantan": 0.4794520547945205,
+            "Wanliu": 0.43478260869565216,
+            "Wanshouxigong": 0.543859649122807
+          },
+          "attempts": 105264.0,
+          "valid_observations": 102028.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.48655913978494625,
+            "all_recall": 0.6140142517814727,
+            "short_detected": 362,
+            "all_detected": 1034,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.4720670391061452,
+              0.5
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.5151515151515151,
+              "Changping": 0.373134328358209,
+              "Dingling": 0.4098360655737705,
+              "Dongsi": 0.5365853658536586,
+              "Guanyuan": 0.7121212121212122,
+              "Gucheng": 0.44680851063829785,
+              "Huairou": 0.34,
+              "Nongzhanguan": 0.41509433962264153,
+              "Shunyi": 0.5394736842105263,
+              "Tiantan": 0.4794520547945205,
+              "Wanliu": 0.43478260869565216,
+              "Wanshouxigong": 0.543859649122807
+            },
+            "attempts": 105264,
+            "valid_observations": 102028
+          }
+        ]
+      },
+      "occupancy_age": {
+        "mean": {
+          "short_recall": 0.5174731182795699,
+          "all_recall": 0.6223277909738717,
+          "short_detected": 385.0,
+          "all_detected": 1048.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.505586592178771,
+            0.5284974093264249
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.5303030303030303,
+            "Changping": 0.44776119402985076,
+            "Dingling": 0.4426229508196721,
+            "Dongsi": 0.6341463414634146,
+            "Guanyuan": 0.6818181818181818,
+            "Gucheng": 0.574468085106383,
+            "Huairou": 0.52,
+            "Nongzhanguan": 0.4716981132075472,
+            "Shunyi": 0.5526315789473685,
+            "Tiantan": 0.3972602739726027,
+            "Wanliu": 0.43478260869565216,
+            "Wanshouxigong": 0.47368421052631576
+          },
+          "attempts": 105264.0,
+          "valid_observations": 101993.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.5174731182795699,
+            "all_recall": 0.6223277909738717,
+            "short_detected": 385,
+            "all_detected": 1048,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.505586592178771,
+              0.5284974093264249
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.5303030303030303,
+              "Changping": 0.44776119402985076,
+              "Dingling": 0.4426229508196721,
+              "Dongsi": 0.6341463414634146,
+              "Guanyuan": 0.6818181818181818,
+              "Gucheng": 0.574468085106383,
+              "Huairou": 0.52,
+              "Nongzhanguan": 0.4716981132075472,
+              "Shunyi": 0.5526315789473685,
+              "Tiantan": 0.3972602739726027,
+              "Wanliu": 0.43478260869565216,
+              "Wanshouxigong": 0.47368421052631576
+            },
+            "attempts": 105264,
+            "valid_observations": 101993
+          }
+        ]
+      },
+      "new_episode": {
+        "mean": {
+          "short_recall": 0.7782258064516129,
+          "all_recall": 0.9020190023752969,
+          "short_detected": 579.0,
+          "all_detected": 1519.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.7541899441340782,
+            0.8005181347150259
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.8484848484848485,
+            "Changping": 0.7910447761194029,
+            "Dingling": 0.5901639344262295,
+            "Dongsi": 0.7439024390243902,
+            "Guanyuan": 0.8484848484848485,
+            "Gucheng": 0.8297872340425532,
+            "Huairou": 0.62,
+            "Nongzhanguan": 0.7547169811320755,
+            "Shunyi": 0.8552631578947368,
+            "Tiantan": 0.8356164383561644,
+            "Wanliu": 0.7608695652173914,
+            "Wanshouxigong": 0.8070175438596491
+          },
+          "attempts": 105264.0,
+          "valid_observations": 101975.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.7782258064516129,
+            "all_recall": 0.9020190023752969,
+            "short_detected": 579,
+            "all_detected": 1519,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.7541899441340782,
+              0.8005181347150259
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.8484848484848485,
+              "Changping": 0.7910447761194029,
+              "Dingling": 0.5901639344262295,
+              "Dongsi": 0.7439024390243902,
+              "Guanyuan": 0.8484848484848485,
+              "Gucheng": 0.8297872340425532,
+              "Huairou": 0.62,
+              "Nongzhanguan": 0.7547169811320755,
+              "Shunyi": 0.8552631578947368,
+              "Tiantan": 0.8356164383561644,
+              "Wanliu": 0.7608695652173914,
+              "Wanshouxigong": 0.8070175438596491
+            },
+            "attempts": 105264,
+            "valid_observations": 101975
+          }
+        ]
+      },
+      "new_short": {
+        "mean": {
+          "short_recall": 0.7446236559139785,
+          "all_recall": 0.8824228028503563,
+          "short_detected": 554.0,
+          "all_detected": 1486.0,
+          "short_median_delay": 0.0,
+          "short_recall_by_year": [
+            0.7262569832402235,
+            0.7616580310880829
+          ],
+          "short_recall_by_station": {
+            "Aotizhongxin": 0.5606060606060606,
+            "Changping": 0.8059701492537313,
+            "Dingling": 0.5081967213114754,
+            "Dongsi": 0.8780487804878049,
+            "Guanyuan": 0.8636363636363636,
+            "Gucheng": 0.574468085106383,
+            "Huairou": 0.6,
+            "Nongzhanguan": 0.7358490566037735,
+            "Shunyi": 0.8947368421052632,
+            "Tiantan": 0.7671232876712328,
+            "Wanliu": 0.8043478260869565,
+            "Wanshouxigong": 0.8070175438596491
+          },
+          "attempts": 105264.0,
+          "valid_observations": 102507.0
+        },
+        "runs": [
+          {
+            "short_recall": 0.7446236559139785,
+            "all_recall": 0.8824228028503563,
+            "short_detected": 554,
+            "all_detected": 1486,
+            "short_median_delay": 0.0,
+            "short_recall_by_year": [
+              0.7262569832402235,
+              0.7616580310880829
+            ],
+            "short_recall_by_station": {
+              "Aotizhongxin": 0.5606060606060606,
+              "Changping": 0.8059701492537313,
+              "Dingling": 0.5081967213114754,
+              "Dongsi": 0.8780487804878049,
+              "Guanyuan": 0.8636363636363636,
+              "Gucheng": 0.574468085106383,
+              "Huairou": 0.6,
+              "Nongzhanguan": 0.7358490566037735,
+              "Shunyi": 0.8947368421052632,
+              "Tiantan": 0.7671232876712328,
+              "Wanliu": 0.8043478260869565,
+              "Wanshouxigong": 0.8070175438596491
+            },
+            "attempts": 105264,
+            "valid_observations": 102507
+          }
+        ]
+      }
+    }
+  },
+  "primary_baseline": "round_robin",
+  "relative_short_improvement": -0.11940298507462688,
+  "all_recall_difference": -0.08966745843230406,
+  "year_pass": false,
+  "gate_pass": false
+}
