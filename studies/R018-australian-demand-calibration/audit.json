@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "half_hour_envelopes_checked": 2022048,
+  "method_day_checks": 42126,
+  "negative_source_counts": {
+    "NSW": 0,
+    "VIC": 0,
+    "QUN": 0,
+    "SA": 0,
+    "TAS": 22
+  },
+  "envelopes_sha256": "e416576e7cfe33803dcae1b5376e7445c2c56533207fd38d819bf6304f141c8d",
+  "scope": "independent parsing, lagged point reconstruction, prefix-sum dynamic scales, sorted score ranks, feedback states and metrics; not field validation or novelty proof"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://zenodo.org/records/4659727/files/australian_electricity_demand_dataset.zip?download=1",
+  "record": "https://zenodo.org/records/4659727",
+  "sha256": "b1439c28a631766bd05ee327f1f430a887b9f53b38a8cd5c0769ded1fd4aaf5a",
+  "md5": "c9ec3ee8e81cd78d9edd2a29a7a2640b",
+  "bytes": 5770526,
+  "member": "australian_electricity_demand_dataset.tsf",
+  "attribution": "Monash Time Series Forecasting Archive; Australian electricity demand derived from tsibbledata."
+}

@@ -26,12 +26,12 @@ Open scientific and engineering experiments, with reproducible code, explicit ev
 
 | Area | Studies |
 | :--- | :--- |
-| Energy & infrastructure | R011?R017 |
+| Energy & infrastructure | R011?R018 |
 | Environmental monitoring & forecasting | R002, R009 |
 | Numerical computing & verification | R001, R003?R007 |
 | Retrieval & AI reliability | R008, R008b, R010 |
 
-Explore all 18 study records in the **[research catalogue](studies/README.md)**. Each entry links to its protocol, decision and available evidence. Negative results remain part of the record.
+Explore all 19 study records in the **[research catalogue](studies/README.md)**. Each entry links to its protocol, decision and available evidence. Negative results remain part of the record.
 
 ## Quick start
 

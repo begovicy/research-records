@@ -157,6 +157,14 @@ Six CoSSMic grid-import series, 1,019 holdout days, 6,114 forecast envelopes, 14
 
 [GIF](r017-envelope.gif) ? [MP4](r017-envelope.mp4)
 
+## R018 ? Australian regional demand calibration
+
+Five independent regional demand histories relative to R017, 6,018 held-out state-days, seven methods and 2,022,048 audited half-hour bounds. Dynamic-scale feedback passed reliability eligibility but had a 17.13% larger upper margin than the best eligible fixed-scale feedback reference; HOLD. Twenty-two negative training measurements in Tasmania were retained under a documented source-eligibility amendment. No physical dispatch, novelty or cost-saving claim. [Protocol](../studies/R018-australian-demand-calibration/protocol.md) ? [Amendment](../studies/R018-australian-demand-calibration/amendment.md) ? [Decision](../studies/R018-australian-demand-calibration/decision.md) ? [Results](../studies/R018-australian-demand-calibration/results.json) ? [Audit](../studies/R018-australian-demand-calibration/audit.json).
+
+![Measured joint coverage and normalized margins](r018-calibration.png)
+
+[GIF](r018-calibration.gif) ? [MP4](r018-calibration.mp4)
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at studies/R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.

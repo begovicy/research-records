@@ -37,3 +37,7 @@ All study directories now live directly under studies/. Keep sibling study paths
 
 ## R017 empirical envelope validation
 R017 is complete and independently audited. None of the six methods met all preregistered coverage/adequacy criteria; HOLD. Do not repeat tuning on these holdout dates or imply actual controller feasibility from retrospective cap adequacy. Use studies/R017-day-ahead-envelope for the archived evidence. Next: distinct high-impact hypothesis or independent dataset and predeclared calibration strategy.
+
+
+## R018 independent regional calibration
+R018 complete / HOLD. Five Australian regional demand series, 6,018 test days and 2,022,048 independently audited half-hour bounds. Candidate meets coverage eligibility, but normalized margin 17.13% larger than best eligible fixed-scale feedback. Preserve eligibility amendment and initial failed run; no new algorithm or operational claim. Avoid further tuning on this holdout. Check actual private work queue and current files before new work.
