@@ -9,3 +9,7 @@ Use peer-reviewed research, preprints, public patent records, open-source implem
 Current archive: R001?R009 and R008b; advancement gates were not met or source acquisition/eligibility failed. R010 local-model arithmetic-verification feasibility pilot is being prepared; no results are established.
 
 Each subsequent study must update its own records and the README; incomplete work must be marked explicitly. Publication is limited to checked research records. This archive does not assert a new discovery or production readiness.
+
+
+## Research continuation
+R011 finished with a negative result; see its protocol, decision, results, and audit. R010 source acquisition is incomplete as an experiment; no result claimed. Keep third-party raw data out of releases. Review all future changes, retain negative evidence, and distinguish local experimental evidence from validated inventions.
