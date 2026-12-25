@@ -89,6 +89,16 @@ Six CoSSMic household grid-import time series; 1,631 held-out days, 9,786 policy
 
 Download the source specified in R012-peak-reserve/sources.json, then run python R012-peak-reserve/experiment.py and python R012-peak-reserve/audit.py. Source and per-hour trajectory files are not tracked.
 
+## R013 ? Missing-load-channel thermal forecast diagnostic
+
+Two real ETT sites, four site/horizon cases, 64 artificial availability patterns and six methods. An affine coefficient representation stores 427 values compared with a 2,368-value mask-specific bank and attains comparable bank accuracy. It is nevertheless worse than the strongest simple baseline in all four cases; the advancement gate failed. This is an empirical coefficient-count tradeoff, not a new adaptive regression algorithm, actual memory measurement, or operational electrical safety result. [Protocol](R013-missing-load-forecast/protocol.md) ? [Decision](R013-missing-load-forecast/decision.md) ? [Raw metrics](R013-missing-load-forecast/results.json) ? [Audit](R013-missing-load-forecast/audit.json).
+
+![R013 measured forecast errors and coefficient counts](docs/r013-masks.png)
+
+[GIF](docs/r013-masks.gif) ? [MP4](docs/r013-masks.mp4)
+
+Use the ETT source files described in R011-delayed-thermal-forecast/sources.json. Run R013-missing-load-forecast/experiment.py, audit.py, then tools_render_r013.py. Regenerate local prediction arrays; source data are not redistributed.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.

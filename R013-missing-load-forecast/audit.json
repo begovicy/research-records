@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "predictions_checked": 9039360,
+  "case_count": 4,
+  "gate_pass": false,
+  "scope": "Independent source hashes, chronological target alignment, all saved prediction metrics, counts and advancement gate; not independent training reimplementation.",
+  "predictions_sha256": "2beaa1e734bf4110531efb15f732f7c3d4393e10990bb8be68565a89a2a2f4b2"
+}
