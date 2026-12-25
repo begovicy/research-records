@@ -1,0 +1,2874 @@
+{
+  "seed": 2026122504,
+  "cases": 72,
+  "stream_roundtrips": 432,
+  "exact_replays": 72,
+  "numpy": "2.4.6",
+  "stats": {
+    "smooth": {
+      "signed_greedy": {
+        "median": 0.004949024067414156,
+        "p90": 0.009653009386196653,
+        "payload": 26900,
+        "median_zlib_bytes": 13844.5
+      },
+      "sensitivity_norm": {
+        "median": 0.005613779204664827,
+        "p90": 0.009896744199407543,
+        "payload": 26900,
+        "median_zlib_bytes": 13509.5
+      },
+      "uniform_mixed": {
+        "median": 0.00614547391964078,
+        "p90": 0.01218044385633485,
+        "payload": 26880,
+        "median_zlib_bytes": 14103.0
+      },
+      "uniform10": {
+        "median": 0.0009842679747835638,
+        "p90": 0.0020924874476012717,
+        "payload": 26880,
+        "median_zlib_bytes": 10014.0
+      },
+      "predict_copy": {
+        "median": 8.352305864117847e-06,
+        "p90": 9.925867302261699e-06,
+        "payload": 26880,
+        "median_zlib_bytes": 24138.5
+      },
+      "predict_physics": {
+        "median": 5.9951160692013365e-06,
+        "p90": 8.724017737973027e-06,
+        "payload": 26880,
+        "median_zlib_bytes": 26752.5
+      },
+      "best_median_baseline": "predict_physics",
+      "best_tail_baseline": "predict_physics",
+      "median_reduction": -824.5092996178571,
+      "p90_ratio": 1106.4866757640812
+    },
+    "localized": {
+      "signed_greedy": {
+        "median": 0.00465462812932425,
+        "p90": 0.009867609787595802,
+        "payload": 26900,
+        "median_zlib_bytes": 14266.0
+      },
+      "sensitivity_norm": {
+        "median": 0.005740426760242922,
+        "p90": 0.011095151717158795,
+        "payload": 26900,
+        "median_zlib_bytes": 13876.0
+      },
+      "uniform_mixed": {
+        "median": 0.006577336780201279,
+        "p90": 0.014346791420529163,
+        "payload": 26880,
+        "median_zlib_bytes": 14382.5
+      },
+      "uniform10": {
+        "median": 0.001387150939518522,
+        "p90": 0.002933774317323455,
+        "payload": 26880,
+        "median_zlib_bytes": 11556.5
+      },
+      "predict_copy": {
+        "median": 1.4866973044761278e-05,
+        "p90": 1.970909522954712e-05,
+        "payload": 26880,
+        "median_zlib_bytes": 21107.5
+      },
+      "predict_physics": {
+        "median": 9.040909567167869e-06,
+        "p90": 1.2570239463622695e-05,
+        "payload": 26880,
+        "median_zlib_bytes": 26373.0
+      },
+      "best_median_baseline": "predict_physics",
+      "best_tail_baseline": "predict_physics",
+      "median_reduction": -513.8406910547549,
+      "p90_ratio": 784.9977572942747
+    },
+    "multiscale": {
+      "signed_greedy": {
+        "median": 0.0018961425743689658,
+        "p90": 0.0036975707845360384,
+        "payload": 26900,
+        "median_zlib_bytes": 18285.5
+      },
+      "sensitivity_norm": {
+        "median": 0.002792512729727908,
+        "p90": 0.0049270205925892995,
+        "payload": 26900,
+        "median_zlib_bytes": 17972.0
+      },
+      "uniform_mixed": {
+        "median": 0.003101135916496236,
+        "p90": 0.00567605370141635,
+        "payload": 26880,
+        "median_zlib_bytes": 18105.0
+      },
+      "uniform10": {
+        "median": 0.0006079475567137326,
+        "p90": 0.00106330998362115,
+        "payload": 26880,
+        "median_zlib_bytes": 18308.5
+      },
+      "predict_copy": {
+        "median": 2.2129569563498576e-05,
+        "p90": 3.535231378573819e-05,
+        "payload": 26880,
+        "median_zlib_bytes": 25078.5
+      },
+      "predict_physics": {
+        "median": 5.5011363500421565e-06,
+        "p90": 7.686663807888818e-06,
+        "payload": 26880,
+        "median_zlib_bytes": 26867.0
+      },
+      "best_median_baseline": "predict_physics",
+      "best_tail_baseline": "predict_physics",
+      "median_reduction": -343.6819809064422,
+      "p90_ratio": 481.0371413331781
+    }
+  },
+  "gate_pass": false,
+  "rows": [
+    {
+      "family": "smooth",
+      "case": 0,
+      "signed_greedy": {
+        "error": 0.006234857846226255,
+        "bytes": 26900,
+        "zlib_bytes": 13644
+      },
+      "sensitivity_norm": {
+        "error": 0.007174617716135831,
+        "bytes": 26900,
+        "zlib_bytes": 13611
+      },
+      "uniform_mixed": {
+        "error": 0.007671565709809214,
+        "bytes": 26880,
+        "zlib_bytes": 14080
+      },
+      "uniform10": {
+        "error": 0.0009810623588577773,
+        "bytes": 26880,
+        "zlib_bytes": 9827
+      },
+      "predict_copy": {
+        "error": 1.0699114794848969e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24296
+      },
+      "predict_physics": {
+        "error": 9.395628179658475e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26801
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 1,
+      "signed_greedy": {
+        "error": 0.006243204914727181,
+        "bytes": 26900,
+        "zlib_bytes": 14592
+      },
+      "sensitivity_norm": {
+        "error": 0.007570138328114501,
+        "bytes": 26900,
+        "zlib_bytes": 14009
+      },
+      "uniform_mixed": {
+        "error": 0.006967253498616268,
+        "bytes": 26880,
+        "zlib_bytes": 14619
+      },
+      "uniform10": {
+        "error": 0.0010553226658898452,
+        "bytes": 26880,
+        "zlib_bytes": 11531
+      },
+      "predict_copy": {
+        "error": 1.0041464563026226e-05,
+        "bytes": 26880,
+        "zlib_bytes": 23575
+      },
+      "predict_physics": {
+        "error": 7.0087309591867e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26751
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 2,
+      "signed_greedy": {
+        "error": 0.004008605176897806,
+        "bytes": 26900,
+        "zlib_bytes": 13901
+      },
+      "sensitivity_norm": {
+        "error": 0.005476615062229334,
+        "bytes": 26900,
+        "zlib_bytes": 13368
+      },
+      "uniform_mixed": {
+        "error": 0.004882467444690668,
+        "bytes": 26880,
+        "zlib_bytes": 14126
+      },
+      "uniform10": {
+        "error": 0.0012027813278395359,
+        "bytes": 26880,
+        "zlib_bytes": 10201
+      },
+      "predict_copy": {
+        "error": 7.1102988815799524e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23134
+      },
+      "predict_physics": {
+        "error": 4.754623808353938e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26707
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 3,
+      "signed_greedy": {
+        "error": 0.002011091036020903,
+        "bytes": 26900,
+        "zlib_bytes": 14503
+      },
+      "sensitivity_norm": {
+        "error": 0.0028242392457590434,
+        "bytes": 26900,
+        "zlib_bytes": 13994
+      },
+      "uniform_mixed": {
+        "error": 0.0030346035248631194,
+        "bytes": 26880,
+        "zlib_bytes": 14600
+      },
+      "uniform10": {
+        "error": 0.0005313495934182868,
+        "bytes": 26880,
+        "zlib_bytes": 11108
+      },
+      "predict_copy": {
+        "error": 5.293099986866029e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23871
+      },
+      "predict_physics": {
+        "error": 3.129892553728346e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26822
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 4,
+      "signed_greedy": {
+        "error": 0.003358345844876655,
+        "bytes": 26900,
+        "zlib_bytes": 14214
+      },
+      "sensitivity_norm": {
+        "error": 0.0036899397270906556,
+        "bytes": 26900,
+        "zlib_bytes": 13599
+      },
+      "uniform_mixed": {
+        "error": 0.004774049590881485,
+        "bytes": 26880,
+        "zlib_bytes": 14480
+      },
+      "uniform10": {
+        "error": 0.0008831632110886768,
+        "bytes": 26880,
+        "zlib_bytes": 10330
+      },
+      "predict_copy": {
+        "error": 5.4325892108022875e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24054
+      },
+      "predict_physics": {
+        "error": 3.960322225074986e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26775
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 5,
+      "signed_greedy": {
+        "error": 0.0060929771100103934,
+        "bytes": 26900,
+        "zlib_bytes": 13598
+      },
+      "sensitivity_norm": {
+        "error": 0.006664904684130092,
+        "bytes": 26900,
+        "zlib_bytes": 13420
+      },
+      "uniform_mixed": {
+        "error": 0.0073749549693497155,
+        "bytes": 26880,
+        "zlib_bytes": 13822
+      },
+      "uniform10": {
+        "error": 0.0011596657112190325,
+        "bytes": 26880,
+        "zlib_bytes": 9017
+      },
+      "predict_copy": {
+        "error": 7.653561807169517e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23726
+      },
+      "predict_physics": {
+        "error": 5.437956693042602e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26728
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 6,
+      "signed_greedy": {
+        "error": 0.006084467909355952,
+        "bytes": 26900,
+        "zlib_bytes": 13713
+      },
+      "sensitivity_norm": {
+        "error": 0.007217363811257023,
+        "bytes": 26900,
+        "zlib_bytes": 13183
+      },
+      "uniform_mixed": {
+        "error": 0.006545573825595161,
+        "bytes": 26880,
+        "zlib_bytes": 13839
+      },
+      "uniform10": {
+        "error": 0.0008902491699168503,
+        "bytes": 26880,
+        "zlib_bytes": 9228
+      },
+      "predict_copy": {
+        "error": 7.79560428927372e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23545
+      },
+      "predict_physics": {
+        "error": 5.985889433415622e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26688
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 7,
+      "signed_greedy": {
+        "error": 0.0027757761676697086,
+        "bytes": 26900,
+        "zlib_bytes": 14312
+      },
+      "sensitivity_norm": {
+        "error": 0.003529422460708268,
+        "bytes": 26900,
+        "zlib_bytes": 13737
+      },
+      "uniform_mixed": {
+        "error": 0.003245058806007163,
+        "bytes": 26880,
+        "zlib_bytes": 14421
+      },
+      "uniform10": {
+        "error": 0.0008436511244186504,
+        "bytes": 26880,
+        "zlib_bytes": 10636
+      },
+      "predict_copy": {
+        "error": 6.069053273553458e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23837
+      },
+      "predict_physics": {
+        "error": 3.8286178616848e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26741
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 8,
+      "signed_greedy": {
+        "error": 0.002439824114667217,
+        "bytes": 26900,
+        "zlib_bytes": 14452
+      },
+      "sensitivity_norm": {
+        "error": 0.003380931059026922,
+        "bytes": 26900,
+        "zlib_bytes": 14052
+      },
+      "uniform_mixed": {
+        "error": 0.0033974063712652,
+        "bytes": 26880,
+        "zlib_bytes": 14485
+      },
+      "uniform10": {
+        "error": 0.0006545479419652578,
+        "bytes": 26880,
+        "zlib_bytes": 10940
+      },
+      "predict_copy": {
+        "error": 9.08557875851357e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24172
+      },
+      "predict_physics": {
+        "error": 7.25190928495692e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26742
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 9,
+      "signed_greedy": {
+        "error": 0.01576548515403984,
+        "bytes": 26900,
+        "zlib_bytes": 12078
+      },
+      "sensitivity_norm": {
+        "error": 0.017643929444863173,
+        "bytes": 26900,
+        "zlib_bytes": 11567
+      },
+      "uniform_mixed": {
+        "error": 0.017478466834661872,
+        "bytes": 26880,
+        "zlib_bytes": 12721
+      },
+      "uniform10": {
+        "error": 0.0024824798309313403,
+        "bytes": 26880,
+        "zlib_bytes": 5955
+      },
+      "predict_copy": {
+        "error": 9.196958752637492e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24321
+      },
+      "predict_physics": {
+        "error": 8.803877007987669e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26619
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 10,
+      "signed_greedy": {
+        "error": 0.010092927007039683,
+        "bytes": 26900,
+        "zlib_bytes": 12732
+      },
+      "sensitivity_norm": {
+        "error": 0.010311154846699224,
+        "bytes": 26900,
+        "zlib_bytes": 12329
+      },
+      "uniform_mixed": {
+        "error": 0.01270327717057105,
+        "bytes": 26880,
+        "zlib_bytes": 13064
+      },
+      "uniform10": {
+        "error": 0.0022014980400301555,
+        "bytes": 26880,
+        "zlib_bytes": 6525
+      },
+      "predict_copy": {
+        "error": 8.661885930024949e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24955
+      },
+      "predict_physics": {
+        "error": 8.537679441272194e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26760
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 11,
+      "signed_greedy": {
+        "error": 0.00649606823770964,
+        "bytes": 26900,
+        "zlib_bytes": 13788
+      },
+      "sensitivity_norm": {
+        "error": 0.007439690780312507,
+        "bytes": 26900,
+        "zlib_bytes": 13340
+      },
+      "uniform_mixed": {
+        "error": 0.008615201966495732,
+        "bytes": 26880,
+        "zlib_bytes": 14029
+      },
+      "uniform10": {
+        "error": 0.0013635222603098562,
+        "bytes": 26880,
+        "zlib_bytes": 9682
+      },
+      "predict_copy": {
+        "error": 1.0691894091488576e-05,
+        "bytes": 26880,
+        "zlib_bytes": 23781
+      },
+      "predict_physics": {
+        "error": 8.145795294828593e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26716
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 12,
+      "signed_greedy": {
+        "error": 0.004372455854461859,
+        "bytes": 26900,
+        "zlib_bytes": 14775
+      },
+      "sensitivity_norm": {
+        "error": 0.004900313914436604,
+        "bytes": 26900,
+        "zlib_bytes": 14306
+      },
+      "uniform_mixed": {
+        "error": 0.0057453740136863985,
+        "bytes": 26880,
+        "zlib_bytes": 15097
+      },
+      "uniform10": {
+        "error": 0.0009176247272286557,
+        "bytes": 26880,
+        "zlib_bytes": 12511
+      },
+      "predict_copy": {
+        "error": 6.829392945434764e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24366
+      },
+      "predict_physics": {
+        "error": 4.920458901800454e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26759
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 13,
+      "signed_greedy": {
+        "error": 0.0027855326776118077,
+        "bytes": 26900,
+        "zlib_bytes": 14590
+      },
+      "sensitivity_norm": {
+        "error": 0.003306917286796182,
+        "bytes": 26900,
+        "zlib_bytes": 14090
+      },
+      "uniform_mixed": {
+        "error": 0.003966695012297621,
+        "bytes": 26880,
+        "zlib_bytes": 14663
+      },
+      "uniform10": {
+        "error": 0.0009647222194812542,
+        "bytes": 26880,
+        "zlib_bytes": 11409
+      },
+      "predict_copy": {
+        "error": 6.689317297830366e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24121
+      },
+      "predict_physics": {
+        "error": 5.332938466812711e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26803
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 14,
+      "signed_greedy": {
+        "error": 0.004165674557558638,
+        "bytes": 26900,
+        "zlib_bytes": 14747
+      },
+      "sensitivity_norm": {
+        "error": 0.004372954769166348,
+        "bytes": 26900,
+        "zlib_bytes": 14208
+      },
+      "uniform_mixed": {
+        "error": 0.004885105190905327,
+        "bytes": 26880,
+        "zlib_bytes": 14792
+      },
+      "uniform10": {
+        "error": 0.0009874735907093501,
+        "bytes": 26880,
+        "zlib_bytes": 11969
+      },
+      "predict_copy": {
+        "error": 8.328671574824447e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24238
+      },
+      "predict_physics": {
+        "error": 5.74927318674597e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26797
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 15,
+      "signed_greedy": {
+        "error": 0.0033956153117932508,
+        "bytes": 26900,
+        "zlib_bytes": 14748
+      },
+      "sensitivity_norm": {
+        "error": 0.004241572338331089,
+        "bytes": 26900,
+        "zlib_bytes": 14245
+      },
+      "uniform_mixed": {
+        "error": 0.004891075734431721,
+        "bytes": 26880,
+        "zlib_bytes": 14712
+      },
+      "uniform10": {
+        "error": 0.0007304881817823623,
+        "bytes": 26880,
+        "zlib_bytes": 11434
+      },
+      "predict_copy": {
+        "error": 9.558690523660274e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24562
+      },
+      "predict_physics": {
+        "error": 7.050138048854724e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26829
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 16,
+      "signed_greedy": {
+        "error": 0.0035730186712482374,
+        "bytes": 26900,
+        "zlib_bytes": 13513
+      },
+      "sensitivity_norm": {
+        "error": 0.003932084573346389,
+        "bytes": 26900,
+        "zlib_bytes": 13007
+      },
+      "uniform_mixed": {
+        "error": 0.005558574792397481,
+        "bytes": 26880,
+        "zlib_bytes": 13948
+      },
+      "uniform10": {
+        "error": 0.0009899250018900036,
+        "bytes": 26880,
+        "zlib_bytes": 9059
+      },
+      "predict_copy": {
+        "error": 7.142229574200322e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24468
+      },
+      "predict_physics": {
+        "error": 5.68205555480225e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26754
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 17,
+      "signed_greedy": {
+        "error": 0.005525592280366452,
+        "bytes": 26900,
+        "zlib_bytes": 13153
+      },
+      "sensitivity_norm": {
+        "error": 0.0057509433471003195,
+        "bytes": 26900,
+        "zlib_bytes": 12789
+      },
+      "uniform_mixed": {
+        "error": 0.007869679695455439,
+        "bytes": 26880,
+        "zlib_bytes": 13424
+      },
+      "uniform10": {
+        "error": 0.0011158164478312057,
+        "bytes": 26880,
+        "zlib_bytes": 7574
+      },
+      "predict_copy": {
+        "error": 8.286667021216674e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23844
+      },
+      "predict_physics": {
+        "error": 6.408380928730804e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26747
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 18,
+      "signed_greedy": {
+        "error": 0.0064201463471700235,
+        "bytes": 26900,
+        "zlib_bytes": 13442
+      },
+      "sensitivity_norm": {
+        "error": 0.00731322445613944,
+        "bytes": 26900,
+        "zlib_bytes": 13069
+      },
+      "uniform_mixed": {
+        "error": 0.008952321027424496,
+        "bytes": 26880,
+        "zlib_bytes": 13740
+      },
+      "uniform10": {
+        "error": 0.0014757548812571047,
+        "bytes": 26880,
+        "zlib_bytes": 9222
+      },
+      "predict_copy": {
+        "error": 9.486379754684577e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23710
+      },
+      "predict_physics": {
+        "error": 6.362538744460698e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26695
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 19,
+      "signed_greedy": {
+        "error": 0.002955960164551712,
+        "bytes": 26900,
+        "zlib_bytes": 14524
+      },
+      "sensitivity_norm": {
+        "error": 0.0030802248075532967,
+        "bytes": 26900,
+        "zlib_bytes": 14227
+      },
+      "uniform_mixed": {
+        "error": 0.004603467314297609,
+        "bytes": 26880,
+        "zlib_bytes": 14555
+      },
+      "uniform10": {
+        "error": 0.0006207913795602325,
+        "bytes": 26880,
+        "zlib_bytes": 10933
+      },
+      "predict_copy": {
+        "error": 8.37594015341125e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24055
+      },
+      "predict_physics": {
+        "error": 3.948806282052626e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26804
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 20,
+      "signed_greedy": {
+        "error": 0.013875607339089454,
+        "bytes": 26900,
+        "zlib_bytes": 12877
+      },
+      "sensitivity_norm": {
+        "error": 0.015508587248724674,
+        "bytes": 26900,
+        "zlib_bytes": 12280
+      },
+      "uniform_mixed": {
+        "error": 0.015488892612304486,
+        "bytes": 26880,
+        "zlib_bytes": 13170
+      },
+      "uniform10": {
+        "error": 0.002167761098792895,
+        "bytes": 26880,
+        "zlib_bytes": 7319
+      },
+      "predict_copy": {
+        "error": 9.656140360477803e-06,
+        "bytes": 26880,
+        "zlib_bytes": 25126
+      },
+      "predict_physics": {
+        "error": 9.051966514273595e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26641
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 21,
+      "signed_greedy": {
+        "error": 0.008626534937562923,
+        "bytes": 26900,
+        "zlib_bytes": 13619
+      },
+      "sensitivity_norm": {
+        "error": 0.008929786022393624,
+        "bytes": 26900,
+        "zlib_bytes": 13282
+      },
+      "uniform_mixed": {
+        "error": 0.009672267806786677,
+        "bytes": 26880,
+        "zlib_bytes": 13960
+      },
+      "uniform10": {
+        "error": 0.0008269474892658757,
+        "bytes": 26880,
+        "zlib_bytes": 9418
+      },
+      "predict_copy": {
+        "error": 8.436129500822499e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24833
+      },
+      "predict_physics": {
+        "error": 6.00434270498705e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26796
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 22,
+      "signed_greedy": {
+        "error": 0.00806926759515694,
+        "bytes": 26900,
+        "zlib_bytes": 12931
+      },
+      "sensitivity_norm": {
+        "error": 0.008497344759126588,
+        "bytes": 26900,
+        "zlib_bytes": 12376
+      },
+      "uniform_mixed": {
+        "error": 0.010960499456450385,
+        "bytes": 26880,
+        "zlib_bytes": 13348
+      },
+      "uniform10": {
+        "error": 0.0019168489281541506,
+        "bytes": 26880,
+        "zlib_bytes": 7553
+      },
+      "predict_copy": {
+        "error": 8.548372006268413e-06,
+        "bytes": 26880,
+        "zlib_bytes": 25018
+      },
+      "predict_physics": {
+        "error": 7.230212888589085e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26740
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "smooth",
+      "case": 23,
+      "signed_greedy": {
+        "error": 0.002999476987296722,
+        "bytes": 26900,
+        "zlib_bytes": 15473
+      },
+      "sensitivity_norm": {
+        "error": 0.0035817615924427456,
+        "bytes": 26900,
+        "zlib_bytes": 14954
+      },
+      "uniform_mixed": {
+        "error": 0.0035049990324970966,
+        "bytes": 26880,
+        "zlib_bytes": 15506
+      },
+      "uniform10": {
+        "error": 0.000580578447975479,
+        "bytes": 26880,
+        "zlib_bytes": 13703
+      },
+      "predict_copy": {
+        "error": 5.475318378360599e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24156
+      },
+      "predict_physics": {
+        "error": 4.383774314569451e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26817
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 0,
+      "signed_greedy": {
+        "error": 0.0038810528136122733,
+        "bytes": 26900,
+        "zlib_bytes": 16022
+      },
+      "sensitivity_norm": {
+        "error": 0.004286827665850799,
+        "bytes": 26900,
+        "zlib_bytes": 15532
+      },
+      "uniform_mixed": {
+        "error": 0.005136719064743838,
+        "bytes": 26880,
+        "zlib_bytes": 16219
+      },
+      "uniform10": {
+        "error": 0.001747292670285568,
+        "bytes": 26880,
+        "zlib_bytes": 15396
+      },
+      "predict_copy": {
+        "error": 1.4475573297121243e-05,
+        "bytes": 26880,
+        "zlib_bytes": 20374
+      },
+      "predict_physics": {
+        "error": 6.261480322009354e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26642
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 1,
+      "signed_greedy": {
+        "error": 0.004577058324087101,
+        "bytes": 26900,
+        "zlib_bytes": 14577
+      },
+      "sensitivity_norm": {
+        "error": 0.004514601711962539,
+        "bytes": 26900,
+        "zlib_bytes": 14201
+      },
+      "uniform_mixed": {
+        "error": 0.007288744539993791,
+        "bytes": 26880,
+        "zlib_bytes": 14428
+      },
+      "uniform10": {
+        "error": 0.001792461972975748,
+        "bytes": 26880,
+        "zlib_bytes": 12676
+      },
+      "predict_copy": {
+        "error": 1.4168330503123288e-05,
+        "bytes": 26880,
+        "zlib_bytes": 20620
+      },
+      "predict_physics": {
+        "error": 7.904724747700646e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26137
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 2,
+      "signed_greedy": {
+        "error": 0.008123963532558391,
+        "bytes": 26900,
+        "zlib_bytes": 14223
+      },
+      "sensitivity_norm": {
+        "error": 0.008440557965801143,
+        "bytes": 26900,
+        "zlib_bytes": 13799
+      },
+      "uniform_mixed": {
+        "error": 0.011181715493555339,
+        "bytes": 26880,
+        "zlib_bytes": 14500
+      },
+      "uniform10": {
+        "error": 0.0016518518272913272,
+        "bytes": 26880,
+        "zlib_bytes": 11299
+      },
+      "predict_copy": {
+        "error": 1.3925880024921133e-05,
+        "bytes": 26880,
+        "zlib_bytes": 23324
+      },
+      "predict_physics": {
+        "error": 9.267895638656152e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26718
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 3,
+      "signed_greedy": {
+        "error": 0.007756170598610191,
+        "bytes": 26900,
+        "zlib_bytes": 12996
+      },
+      "sensitivity_norm": {
+        "error": 0.008572618726143085,
+        "bytes": 26900,
+        "zlib_bytes": 12728
+      },
+      "uniform_mixed": {
+        "error": 0.009942445668261508,
+        "bytes": 26880,
+        "zlib_bytes": 13082
+      },
+      "uniform10": {
+        "error": 0.0013498817365411278,
+        "bytes": 26880,
+        "zlib_bytes": 9080
+      },
+      "predict_copy": {
+        "error": 1.661333434897952e-05,
+        "bytes": 26880,
+        "zlib_bytes": 19800
+      },
+      "predict_physics": {
+        "error": 1.1928198938090173e-05,
+        "bytes": 26880,
+        "zlib_bytes": 26128
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 4,
+      "signed_greedy": {
+        "error": 0.004407405992277708,
+        "bytes": 26900,
+        "zlib_bytes": 14361
+      },
+      "sensitivity_norm": {
+        "error": 0.00579190080692586,
+        "bytes": 26900,
+        "zlib_bytes": 13953
+      },
+      "uniform_mixed": {
+        "error": 0.0067522133821690845,
+        "bytes": 26880,
+        "zlib_bytes": 14337
+      },
+      "uniform10": {
+        "error": 0.001151157948156557,
+        "bytes": 26880,
+        "zlib_bytes": 11075
+      },
+      "predict_copy": {
+        "error": 2.00476006034382e-05,
+        "bytes": 26880,
+        "zlib_bytes": 20874
+      },
+      "predict_physics": {
+        "error": 1.102983096706987e-05,
+        "bytes": 26880,
+        "zlib_bytes": 26666
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 5,
+      "signed_greedy": {
+        "error": 0.0071048463159356975,
+        "bytes": 26900,
+        "zlib_bytes": 14098
+      },
+      "sensitivity_norm": {
+        "error": 0.009655361811633975,
+        "bytes": 26900,
+        "zlib_bytes": 13597
+      },
+      "uniform_mixed": {
+        "error": 0.008560884181358315,
+        "bytes": 26880,
+        "zlib_bytes": 14136
+      },
+      "uniform10": {
+        "error": 0.0016942722138079073,
+        "bytes": 26880,
+        "zlib_bytes": 9674
+      },
+      "predict_copy": {
+        "error": 1.1394445224150712e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24124
+      },
+      "predict_physics": {
+        "error": 9.966083435668902e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26819
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 6,
+      "signed_greedy": {
+        "error": 0.0025948923197176375,
+        "bytes": 26900,
+        "zlib_bytes": 15260
+      },
+      "sensitivity_norm": {
+        "error": 0.003006780803234107,
+        "bytes": 26900,
+        "zlib_bytes": 15179
+      },
+      "uniform_mixed": {
+        "error": 0.005861192570320057,
+        "bytes": 26880,
+        "zlib_bytes": 15289
+      },
+      "uniform10": {
+        "error": 0.0009558484987059676,
+        "bytes": 26880,
+        "zlib_bytes": 14835
+      },
+      "predict_copy": {
+        "error": 1.7720508381757478e-05,
+        "bytes": 26880,
+        "zlib_bytes": 20365
+      },
+      "predict_physics": {
+        "error": 9.164884489315772e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26426
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 7,
+      "signed_greedy": {
+        "error": 0.006903188282707051,
+        "bytes": 26900,
+        "zlib_bytes": 13596
+      },
+      "sensitivity_norm": {
+        "error": 0.007175954367053185,
+        "bytes": 26900,
+        "zlib_bytes": 13649
+      },
+      "uniform_mixed": {
+        "error": 0.00982616897718332,
+        "bytes": 26880,
+        "zlib_bytes": 14323
+      },
+      "uniform10": {
+        "error": 0.0016913309246694346,
+        "bytes": 26880,
+        "zlib_bytes": 11814
+      },
+      "predict_copy": {
+        "error": 1.718672346830403e-05,
+        "bytes": 26880,
+        "zlib_bytes": 20498
+      },
+      "predict_physics": {
+        "error": 8.051805050937861e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26307
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 8,
+      "signed_greedy": {
+        "error": 0.01061488675404041,
+        "bytes": 26900,
+        "zlib_bytes": 12891
+      },
+      "sensitivity_norm": {
+        "error": 0.011712204533812292,
+        "bytes": 26900,
+        "zlib_bytes": 12512
+      },
+      "uniform_mixed": {
+        "error": 0.015703252532089377,
+        "bytes": 26880,
+        "zlib_bytes": 13362
+      },
+      "uniform10": {
+        "error": 0.0038160263141702924,
+        "bytes": 26880,
+        "zlib_bytes": 8167
+      },
+      "predict_copy": {
+        "error": 1.5516245731645435e-05,
+        "bytes": 26880,
+        "zlib_bytes": 22788
+      },
+      "predict_physics": {
+        "error": 1.3276531298228399e-05,
+        "bytes": 26880,
+        "zlib_bytes": 26595
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 9,
+      "signed_greedy": {
+        "error": 0.003149271101593993,
+        "bytes": 26900,
+        "zlib_bytes": 14631
+      },
+      "sensitivity_norm": {
+        "error": 0.004892369937511954,
+        "bytes": 26900,
+        "zlib_bytes": 14287
+      },
+      "uniform_mixed": {
+        "error": 0.004767179310324793,
+        "bytes": 26880,
+        "zlib_bytes": 14621
+      },
+      "uniform10": {
+        "error": 0.0009386893892484185,
+        "bytes": 26880,
+        "zlib_bytes": 12635
+      },
+      "predict_copy": {
+        "error": 1.5189166241028689e-05,
+        "bytes": 26880,
+        "zlib_bytes": 22791
+      },
+      "predict_physics": {
+        "error": 1.1004142592672843e-05,
+        "bytes": 26880,
+        "zlib_bytes": 26509
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 10,
+      "signed_greedy": {
+        "error": 0.005006732239576969,
+        "bytes": 26900,
+        "zlib_bytes": 13866
+      },
+      "sensitivity_norm": {
+        "error": 0.006917047523475477,
+        "bytes": 26900,
+        "zlib_bytes": 13668
+      },
+      "uniform_mixed": {
+        "error": 0.0064024601782334736,
+        "bytes": 26880,
+        "zlib_bytes": 13893
+      },
+      "uniform10": {
+        "error": 0.0013214479374342425,
+        "bytes": 26880,
+        "zlib_bytes": 11040
+      },
+      "predict_copy": {
+        "error": 1.1924944125501294e-05,
+        "bytes": 26880,
+        "zlib_bytes": 21597
+      },
+      "predict_physics": {
+        "error": 9.186947464236716e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26271
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 11,
+      "signed_greedy": {
+        "error": 0.001272800420273394,
+        "bytes": 26900,
+        "zlib_bytes": 11436
+      },
+      "sensitivity_norm": {
+        "error": 0.0025116509500177687,
+        "bytes": 26900,
+        "zlib_bytes": 11776
+      },
+      "uniform_mixed": {
+        "error": 0.0020868321309905975,
+        "bytes": 26880,
+        "zlib_bytes": 11767
+      },
+      "uniform10": {
+        "error": 0.0006127326596141608,
+        "bytes": 26880,
+        "zlib_bytes": 9779
+      },
+      "predict_copy": {
+        "error": 1.4018685864702274e-05,
+        "bytes": 26880,
+        "zlib_bytes": 16730
+      },
+      "predict_physics": {
+        "error": 4.880125153300621e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24235
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 12,
+      "signed_greedy": {
+        "error": 0.020886763409604443,
+        "bytes": 26900,
+        "zlib_bytes": 10245
+      },
+      "sensitivity_norm": {
+        "error": 0.028260667046372177,
+        "bytes": 26900,
+        "zlib_bytes": 9710
+      },
+      "uniform_mixed": {
+        "error": 0.02285116101017886,
+        "bytes": 26880,
+        "zlib_bytes": 11184
+      },
+      "uniform10": {
+        "error": 0.008491814526070115,
+        "bytes": 26880,
+        "zlib_bytes": 5275
+      },
+      "predict_copy": {
+        "error": 1.4805985263133834e-05,
+        "bytes": 26880,
+        "zlib_bytes": 21045
+      },
+      "predict_physics": {
+        "error": 1.2614358214556948e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25521
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 13,
+      "signed_greedy": {
+        "error": 0.0014951383691926934,
+        "bytes": 26900,
+        "zlib_bytes": 18104
+      },
+      "sensitivity_norm": {
+        "error": 0.0024340883944334347,
+        "bytes": 26900,
+        "zlib_bytes": 17668
+      },
+      "uniform_mixed": {
+        "error": 0.002621708415871161,
+        "bytes": 26880,
+        "zlib_bytes": 17979
+      },
+      "uniform10": {
+        "error": 0.000972644628963651,
+        "bytes": 26880,
+        "zlib_bytes": 19649
+      },
+      "predict_copy": {
+        "error": 1.6261938908581e-05,
+        "bytes": 26880,
+        "zlib_bytes": 21295
+      },
+      "predict_physics": {
+        "error": 6.360647359658831e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26741
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 14,
+      "signed_greedy": {
+        "error": 0.0014625601754013774,
+        "bytes": 26900,
+        "zlib_bytes": 14759
+      },
+      "sensitivity_norm": {
+        "error": 0.0013268531804698724,
+        "bytes": 26900,
+        "zlib_bytes": 14462
+      },
+      "uniform_mixed": {
+        "error": 0.0030976585488576873,
+        "bytes": 26880,
+        "zlib_bytes": 14590
+      },
+      "uniform10": {
+        "error": 0.0006964510661605698,
+        "bytes": 26880,
+        "zlib_bytes": 15366
+      },
+      "predict_copy": {
+        "error": 2.2379663477460638e-05,
+        "bytes": 26880,
+        "zlib_bytes": 18271
+      },
+      "predict_physics": {
+        "error": 6.217562013212458e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24745
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 15,
+      "signed_greedy": {
+        "error": 0.002621001998174962,
+        "bytes": 26900,
+        "zlib_bytes": 11506
+      },
+      "sensitivity_norm": {
+        "error": 0.004013860954918776,
+        "bytes": 26900,
+        "zlib_bytes": 11283
+      },
+      "uniform_mixed": {
+        "error": 0.003946714822682711,
+        "bytes": 26880,
+        "zlib_bytes": 11490
+      },
+      "uniform10": {
+        "error": 0.0014244201424959161,
+        "bytes": 26880,
+        "zlib_bytes": 9750
+      },
+      "predict_copy": {
+        "error": 1.4927960826388722e-05,
+        "bytes": 26880,
+        "zlib_bytes": 16352
+      },
+      "predict_physics": {
+        "error": 8.916934645019964e-06,
+        "bytes": 26880,
+        "zlib_bytes": 23681
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 16,
+      "signed_greedy": {
+        "error": 0.002764458851915016,
+        "bytes": 26900,
+        "zlib_bytes": 16368
+      },
+      "sensitivity_norm": {
+        "error": 0.0035381250214594757,
+        "bytes": 26900,
+        "zlib_bytes": 16010
+      },
+      "uniform_mixed": {
+        "error": 0.003781180503386793,
+        "bytes": 26880,
+        "zlib_bytes": 16447
+      },
+      "uniform10": {
+        "error": 0.0008837433467589879,
+        "bytes": 26880,
+        "zlib_bytes": 16465
+      },
+      "predict_copy": {
+        "error": 1.1495101334583385e-05,
+        "bytes": 26880,
+        "zlib_bytes": 22695
+      },
+      "predict_physics": {
+        "error": 8.26412433856776e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26809
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 17,
+      "signed_greedy": {
+        "error": 0.002683231177433173,
+        "bytes": 26900,
+        "zlib_bytes": 14817
+      },
+      "sensitivity_norm": {
+        "error": 0.004480239698444483,
+        "bytes": 26900,
+        "zlib_bytes": 14385
+      },
+      "uniform_mixed": {
+        "error": 0.0037536690505762696,
+        "bytes": 26880,
+        "zlib_bytes": 14877
+      },
+      "uniform10": {
+        "error": 0.0009819437863514055,
+        "bytes": 26880,
+        "zlib_bytes": 12860
+      },
+      "predict_copy": {
+        "error": 1.3031245062126629e-05,
+        "bytes": 26880,
+        "zlib_bytes": 22346
+      },
+      "predict_physics": {
+        "error": 7.947044827714454e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26660
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 18,
+      "signed_greedy": {
+        "error": 0.0040405547466575,
+        "bytes": 26900,
+        "zlib_bytes": 14309
+      },
+      "sensitivity_norm": {
+        "error": 0.005559252677763391,
+        "bytes": 26900,
+        "zlib_bytes": 14291
+      },
+      "uniform_mixed": {
+        "error": 0.0054445001822730835,
+        "bytes": 26880,
+        "zlib_bytes": 14674
+      },
+      "uniform10": {
+        "error": 0.000917278561905275,
+        "bytes": 26880,
+        "zlib_bytes": 13845
+      },
+      "predict_copy": {
+        "error": 1.2332845939907233e-05,
+        "bytes": 26880,
+        "zlib_bytes": 21170
+      },
+      "predict_physics": {
+        "error": 6.901749657444177e-06,
+        "bytes": 26880,
+        "zlib_bytes": 25887
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 19,
+      "signed_greedy": {
+        "error": 0.007306019286086976,
+        "bytes": 26900,
+        "zlib_bytes": 13729
+      },
+      "sensitivity_norm": {
+        "error": 0.007768252552728194,
+        "bytes": 26900,
+        "zlib_bytes": 13433
+      },
+      "uniform_mixed": {
+        "error": 0.00929218695031605,
+        "bytes": 26880,
+        "zlib_bytes": 13796
+      },
+      "uniform10": {
+        "error": 0.0016445786721240039,
+        "bytes": 26880,
+        "zlib_bytes": 10367
+      },
+      "predict_copy": {
+        "error": 1.8919249357134604e-05,
+        "bytes": 26880,
+        "zlib_bytes": 19523
+      },
+      "predict_physics": {
+        "error": 8.033262280101596e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26320
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 20,
+      "signed_greedy": {
+        "error": 0.004732197934561399,
+        "bytes": 26900,
+        "zlib_bytes": 15431
+      },
+      "sensitivity_norm": {
+        "error": 0.005688952713559985,
+        "bytes": 26900,
+        "zlib_bytes": 14739
+      },
+      "uniform_mixed": {
+        "error": 0.006229533830359441,
+        "bytes": 26880,
+        "zlib_bytes": 15447
+      },
+      "uniform10": {
+        "error": 0.000980576984566725,
+        "bytes": 26880,
+        "zlib_bytes": 13916
+      },
+      "predict_copy": {
+        "error": 1.0793474793426756e-05,
+        "bytes": 26880,
+        "zlib_bytes": 22681
+      },
+      "predict_physics": {
+        "error": 6.444388338087917e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26705
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 21,
+      "signed_greedy": {
+        "error": 0.005668188817930379,
+        "bytes": 26900,
+        "zlib_bytes": 14111
+      },
+      "sensitivity_norm": {
+        "error": 0.006163830913511068,
+        "bytes": 26900,
+        "zlib_bytes": 13772
+      },
+      "uniform_mixed": {
+        "error": 0.0075981627236106275,
+        "bytes": 26880,
+        "zlib_bytes": 14282
+      },
+      "uniform10": {
+        "error": 0.001429074135322334,
+        "bytes": 26880,
+        "zlib_bytes": 10660
+      },
+      "predict_copy": {
+        "error": 1.4252366386654455e-05,
+        "bytes": 26880,
+        "zlib_bytes": 22051
+      },
+      "predict_physics": {
+        "error": 9.55330162657716e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26755
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 22,
+      "signed_greedy": {
+        "error": 0.015815559116064092,
+        "bytes": 26900,
+        "zlib_bytes": 12609
+      },
+      "sensitivity_norm": {
+        "error": 0.017911624433632173,
+        "bytes": 26900,
+        "zlib_bytes": 12075
+      },
+      "uniform_mixed": {
+        "error": 0.02105623519602382,
+        "bytes": 26880,
+        "zlib_bytes": 12899
+      },
+      "uniform10": {
+        "error": 0.0034229081791867597,
+        "bytes": 26880,
+        "zlib_bytes": 8281
+      },
+      "predict_copy": {
+        "error": 1.8303922479252952e-05,
+        "bytes": 26880,
+        "zlib_bytes": 22003
+      },
+      "predict_physics": {
+        "error": 1.6338580569746793e-05,
+        "bytes": 26880,
+        "zlib_bytes": 26282
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "localized",
+      "case": 23,
+      "signed_greedy": {
+        "error": 0.005267774952766297,
+        "bytes": 26900,
+        "zlib_bytes": 14867
+      },
+      "sensitivity_norm": {
+        "error": 0.007408291928483606,
+        "bytes": 26900,
+        "zlib_bytes": 14874
+      },
+      "uniform_mixed": {
+        "error": 0.008113497527952304,
+        "bytes": 26880,
+        "zlib_bytes": 14802
+      },
+      "uniform10": {
+        "error": 0.0017294093761534102,
+        "bytes": 26880,
+        "zlib_bytes": 13572
+      },
+      "predict_copy": {
+        "error": 2.765226487836425e-05,
+        "bytes": 26880,
+        "zlib_bytes": 20480
+      },
+      "predict_physics": {
+        "error": 1.246729571144277e-05,
+        "bytes": 26880,
+        "zlib_bytes": 26237
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 0,
+      "signed_greedy": {
+        "error": 0.0018879052960272004,
+        "bytes": 26900,
+        "zlib_bytes": 17490
+      },
+      "sensitivity_norm": {
+        "error": 0.0026239293595544306,
+        "bytes": 26900,
+        "zlib_bytes": 17230
+      },
+      "uniform_mixed": {
+        "error": 0.0032462217802307356,
+        "bytes": 26880,
+        "zlib_bytes": 17318
+      },
+      "uniform10": {
+        "error": 0.0005731491521493,
+        "bytes": 26880,
+        "zlib_bytes": 17405
+      },
+      "predict_copy": {
+        "error": 2.091024688084537e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25223
+      },
+      "predict_physics": {
+        "error": 5.1737497249655105e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26881
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 1,
+      "signed_greedy": {
+        "error": 0.0029583316005304216,
+        "bytes": 26900,
+        "zlib_bytes": 17095
+      },
+      "sensitivity_norm": {
+        "error": 0.004080222483048156,
+        "bytes": 26900,
+        "zlib_bytes": 16669
+      },
+      "uniform_mixed": {
+        "error": 0.004198215960818294,
+        "bytes": 26880,
+        "zlib_bytes": 16688
+      },
+      "uniform10": {
+        "error": 0.0009620983516826932,
+        "bytes": 26880,
+        "zlib_bytes": 15352
+      },
+      "predict_copy": {
+        "error": 2.872925014483866e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25640
+      },
+      "predict_physics": {
+        "error": 6.281492947143907e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26847
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 2,
+      "signed_greedy": {
+        "error": 0.0045824936706972364,
+        "bytes": 26900,
+        "zlib_bytes": 15457
+      },
+      "sensitivity_norm": {
+        "error": 0.005070602951919587,
+        "bytes": 26900,
+        "zlib_bytes": 14997
+      },
+      "uniform_mixed": {
+        "error": 0.006565006426530133,
+        "bytes": 26880,
+        "zlib_bytes": 15385
+      },
+      "uniform10": {
+        "error": 0.0011066863973090602,
+        "bytes": 26880,
+        "zlib_bytes": 13037
+      },
+      "predict_copy": {
+        "error": 1.3477503645329413e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25087
+      },
+      "predict_physics": {
+        "error": 6.110605567208521e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26804
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 3,
+      "signed_greedy": {
+        "error": 0.0035341954730754585,
+        "bytes": 26900,
+        "zlib_bytes": 17306
+      },
+      "sensitivity_norm": {
+        "error": 0.004008281490307528,
+        "bytes": 26900,
+        "zlib_bytes": 16993
+      },
+      "uniform_mixed": {
+        "error": 0.005461893824778894,
+        "bytes": 26880,
+        "zlib_bytes": 16884
+      },
+      "uniform10": {
+        "error": 0.0009351004039867271,
+        "bytes": 26880,
+        "zlib_bytes": 15738
+      },
+      "predict_copy": {
+        "error": 4.680853189061373e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25745
+      },
+      "predict_physics": {
+        "error": 8.045980275198185e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26857
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 4,
+      "signed_greedy": {
+        "error": 0.002954461540553178,
+        "bytes": 26900,
+        "zlib_bytes": 18932
+      },
+      "sensitivity_norm": {
+        "error": 0.003466256558295291,
+        "bytes": 26900,
+        "zlib_bytes": 18608
+      },
+      "uniform_mixed": {
+        "error": 0.0057652701607183035,
+        "bytes": 26880,
+        "zlib_bytes": 18448
+      },
+      "uniform10": {
+        "error": 0.0009051450570052489,
+        "bytes": 26880,
+        "zlib_bytes": 19112
+      },
+      "predict_copy": {
+        "error": 2.5299432304645172e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25194
+      },
+      "predict_physics": {
+        "error": 6.745967184519924e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26762
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 5,
+      "signed_greedy": {
+        "error": 0.0014982372601378983,
+        "bytes": 26900,
+        "zlib_bytes": 18595
+      },
+      "sensitivity_norm": {
+        "error": 0.0029366959979108616,
+        "bytes": 26900,
+        "zlib_bytes": 18652
+      },
+      "uniform_mixed": {
+        "error": 0.002459729818013137,
+        "bytes": 26880,
+        "zlib_bytes": 18882
+      },
+      "uniform10": {
+        "error": 0.0005747641697873801,
+        "bytes": 26880,
+        "zlib_bytes": 20547
+      },
+      "predict_copy": {
+        "error": 1.4542265984763051e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24925
+      },
+      "predict_physics": {
+        "error": 5.8297830269279e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26871
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 6,
+      "signed_greedy": {
+        "error": 0.005703578727963407,
+        "bytes": 26900,
+        "zlib_bytes": 16214
+      },
+      "sensitivity_norm": {
+        "error": 0.006114836787997739,
+        "bytes": 26900,
+        "zlib_bytes": 15790
+      },
+      "uniform_mixed": {
+        "error": 0.008265564368629585,
+        "bytes": 26880,
+        "zlib_bytes": 15870
+      },
+      "uniform10": {
+        "error": 0.0018619311292754131,
+        "bytes": 26880,
+        "zlib_bytes": 13336
+      },
+      "predict_copy": {
+        "error": 2.39620782840488e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25816
+      },
+      "predict_physics": {
+        "error": 7.999201428194105e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26850
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 7,
+      "signed_greedy": {
+        "error": 0.0004072581847082659,
+        "bytes": 26900,
+        "zlib_bytes": 22335
+      },
+      "sensitivity_norm": {
+        "error": 0.0005568026268861893,
+        "bytes": 26900,
+        "zlib_bytes": 21001
+      },
+      "uniform_mixed": {
+        "error": 0.0009947048702670382,
+        "bytes": 26880,
+        "zlib_bytes": 23089
+      },
+      "uniform10": {
+        "error": 0.00028562839212395376,
+        "bytes": 26880,
+        "zlib_bytes": 25191
+      },
+      "predict_copy": {
+        "error": 9.858079334753263e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24669
+      },
+      "predict_physics": {
+        "error": 2.4700303867007465e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26880
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 8,
+      "signed_greedy": {
+        "error": 0.0017113872733029224,
+        "bytes": 26900,
+        "zlib_bytes": 17329
+      },
+      "sensitivity_norm": {
+        "error": 0.00261167077132681,
+        "bytes": 26900,
+        "zlib_bytes": 16892
+      },
+      "uniform_mixed": {
+        "error": 0.002702835456572348,
+        "bytes": 26880,
+        "zlib_bytes": 16763
+      },
+      "uniform10": {
+        "error": 0.00039680911641617713,
+        "bytes": 26880,
+        "zlib_bytes": 14455
+      },
+      "predict_copy": {
+        "error": 2.3129852963641126e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25035
+      },
+      "predict_physics": {
+        "error": 2.6235331883136166e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26871
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 9,
+      "signed_greedy": {
+        "error": 0.0005590968734620492,
+        "bytes": 26900,
+        "zlib_bytes": 20995
+      },
+      "sensitivity_norm": {
+        "error": 0.001105133000218154,
+        "bytes": 26900,
+        "zlib_bytes": 19791
+      },
+      "uniform_mixed": {
+        "error": 0.001075796693083318,
+        "bytes": 26880,
+        "zlib_bytes": 21476
+      },
+      "uniform10": {
+        "error": 0.000375403018037415,
+        "bytes": 26880,
+        "zlib_bytes": 24110
+      },
+      "predict_copy": {
+        "error": 2.463000284299255e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24420
+      },
+      "predict_physics": {
+        "error": 2.812589573890768e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26828
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 10,
+      "signed_greedy": {
+        "error": 0.0011998195391012064,
+        "bytes": 26900,
+        "zlib_bytes": 19535
+      },
+      "sensitivity_norm": {
+        "error": 0.0017623695990424465,
+        "bytes": 26900,
+        "zlib_bytes": 19396
+      },
+      "uniform_mixed": {
+        "error": 0.0020215491907245,
+        "bytes": 26880,
+        "zlib_bytes": 19280
+      },
+      "uniform10": {
+        "error": 0.0005444150791437845,
+        "bytes": 26880,
+        "zlib_bytes": 20540
+      },
+      "predict_copy": {
+        "error": 2.4188600147521248e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25196
+      },
+      "predict_physics": {
+        "error": 3.819363991335208e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26848
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 11,
+      "signed_greedy": {
+        "error": 0.0007939653985012631,
+        "bytes": 26900,
+        "zlib_bytes": 18605
+      },
+      "sensitivity_norm": {
+        "error": 0.0011256882853674613,
+        "bytes": 26900,
+        "zlib_bytes": 18342
+      },
+      "uniform_mixed": {
+        "error": 0.0018349773845499917,
+        "bytes": 26880,
+        "zlib_bytes": 18745
+      },
+      "uniform10": {
+        "error": 0.00033085226310439257,
+        "bytes": 26880,
+        "zlib_bytes": 20706
+      },
+      "predict_copy": {
+        "error": 9.204016603822948e-06,
+        "bytes": 26880,
+        "zlib_bytes": 24932
+      },
+      "predict_physics": {
+        "error": 3.1019354321563764e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26884
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 12,
+      "signed_greedy": {
+        "error": 0.0008917458501509779,
+        "bytes": 26900,
+        "zlib_bytes": 20743
+      },
+      "sensitivity_norm": {
+        "error": 0.0016060288153171669,
+        "bytes": 26900,
+        "zlib_bytes": 20067
+      },
+      "uniform_mixed": {
+        "error": 0.0015402027600376629,
+        "bytes": 26880,
+        "zlib_bytes": 20552
+      },
+      "uniform10": {
+        "error": 0.000455327082821818,
+        "bytes": 26880,
+        "zlib_bytes": 21916
+      },
+      "predict_copy": {
+        "error": 1.9918383856601705e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25432
+      },
+      "predict_physics": {
+        "error": 3.113892411309083e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26896
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 13,
+      "signed_greedy": {
+        "error": 0.000978402330025501,
+        "bytes": 26900,
+        "zlib_bytes": 21247
+      },
+      "sensitivity_norm": {
+        "error": 0.0015278226912613907,
+        "bytes": 26900,
+        "zlib_bytes": 21073
+      },
+      "uniform_mixed": {
+        "error": 0.0015850129920327906,
+        "bytes": 26880,
+        "zlib_bytes": 21110
+      },
+      "uniform10": {
+        "error": 0.00046177319552030054,
+        "bytes": 26880,
+        "zlib_bytes": 22758
+      },
+      "predict_copy": {
+        "error": 2.8038464947921396e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24416
+      },
+      "predict_physics": {
+        "error": 2.980634561919626e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26879
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 14,
+      "signed_greedy": {
+        "error": 0.0024425853415178237,
+        "bytes": 26900,
+        "zlib_bytes": 17187
+      },
+      "sensitivity_norm": {
+        "error": 0.0032123098343056697,
+        "bytes": 26900,
+        "zlib_bytes": 16890
+      },
+      "uniform_mixed": {
+        "error": 0.004122875399683913,
+        "bytes": 26880,
+        "zlib_bytes": 17020
+      },
+      "uniform10": {
+        "error": 0.0008452045593077437,
+        "bytes": 26880,
+        "zlib_bytes": 16236
+      },
+      "predict_copy": {
+        "error": 1.2453143996233151e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24911
+      },
+      "predict_physics": {
+        "error": 6.04532380999e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26891
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 15,
+      "signed_greedy": {
+        "error": 0.002637503511279114,
+        "bytes": 26900,
+        "zlib_bytes": 17209
+      },
+      "sensitivity_norm": {
+        "error": 0.0029108321702469736,
+        "bytes": 26900,
+        "zlib_bytes": 16639
+      },
+      "uniform_mixed": {
+        "error": 0.003949596829885153,
+        "bytes": 26880,
+        "zlib_bytes": 16829
+      },
+      "uniform10": {
+        "error": 0.0008189422571825699,
+        "bytes": 26880,
+        "zlib_bytes": 15547
+      },
+      "predict_copy": {
+        "error": 2.5365997205889365e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25522
+      },
+      "predict_physics": {
+        "error": 5.440723919771015e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26848
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 16,
+      "signed_greedy": {
+        "error": 0.0037447810054036207,
+        "bytes": 26900,
+        "zlib_bytes": 17891
+      },
+      "sensitivity_norm": {
+        "error": 0.004501678881053555,
+        "bytes": 26900,
+        "zlib_bytes": 17481
+      },
+      "uniform_mixed": {
+        "error": 0.004712042661509093,
+        "bytes": 26880,
+        "zlib_bytes": 17873
+      },
+      "uniform10": {
+        "error": 0.0009070439675453377,
+        "bytes": 26880,
+        "zlib_bytes": 18860
+      },
+      "predict_copy": {
+        "error": 2.0551585674885394e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24749
+      },
+      "predict_physics": {
+        "error": 7.076877658087096e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26818
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 17,
+      "signed_greedy": {
+        "error": 0.0004916691581049701,
+        "bytes": 26900,
+        "zlib_bytes": 21940
+      },
+      "sensitivity_norm": {
+        "error": 0.000765855500963132,
+        "bytes": 26900,
+        "zlib_bytes": 20728
+      },
+      "uniform_mixed": {
+        "error": 0.0009224223401999039,
+        "bytes": 26880,
+        "zlib_bytes": 22034
+      },
+      "uniform10": {
+        "error": 0.00023708372831637457,
+        "bytes": 26880,
+        "zlib_bytes": 24227
+      },
+      "predict_copy": {
+        "error": 2.1129286163356026e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24002
+      },
+      "predict_physics": {
+        "error": 2.289003667748959e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26881
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 18,
+      "signed_greedy": {
+        "error": 0.0017591598039634554,
+        "bytes": 26900,
+        "zlib_bytes": 17976
+      },
+      "sensitivity_norm": {
+        "error": 0.0026099442819516026,
+        "bytes": 26900,
+        "zlib_bytes": 17602
+      },
+      "uniform_mixed": {
+        "error": 0.002800333837904619,
+        "bytes": 26880,
+        "zlib_bytes": 17854
+      },
+      "uniform10": {
+        "error": 0.0005440500088105647,
+        "bytes": 26880,
+        "zlib_bytes": 17757
+      },
+      "predict_copy": {
+        "error": 1.929189058275747e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25070
+      },
+      "predict_physics": {
+        "error": 4.256329185564518e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26890
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 19,
+      "signed_greedy": {
+        "error": 0.0018319121869981153,
+        "bytes": 26900,
+        "zlib_bytes": 17571
+      },
+      "sensitivity_norm": {
+        "error": 0.0022346114725394365,
+        "bytes": 26900,
+        "zlib_bytes": 17290
+      },
+      "uniform_mixed": {
+        "error": 0.0025362933209909446,
+        "bytes": 26880,
+        "zlib_bytes": 17555
+      },
+      "uniform10": {
+        "error": 0.00044906370726152125,
+        "bytes": 26880,
+        "zlib_bytes": 17691
+      },
+      "predict_copy": {
+        "error": 1.6152685404193807e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24905
+      },
+      "predict_physics": {
+        "error": 3.3260318239394116e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26889
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 20,
+      "signed_greedy": {
+        "error": 0.00358741360251168,
+        "bytes": 26900,
+        "zlib_bytes": 17788
+      },
+      "sensitivity_norm": {
+        "error": 0.00629136902768109,
+        "bytes": 26900,
+        "zlib_bytes": 17460
+      },
+      "uniform_mixed": {
+        "error": 0.005467881963045126,
+        "bytes": 26880,
+        "zlib_bytes": 17350
+      },
+      "uniform10": {
+        "error": 0.0009042681689302988,
+        "bytes": 26880,
+        "zlib_bytes": 16128
+      },
+      "predict_copy": {
+        "error": 2.6860580091092573e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25618
+      },
+      "predict_physics": {
+        "error": 5.561548780313298e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26863
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 21,
+      "signed_greedy": {
+        "error": 0.0032220871748111202,
+        "bytes": 26900,
+        "zlib_bytes": 19156
+      },
+      "sensitivity_norm": {
+        "error": 0.004591995087485297,
+        "bytes": 26900,
+        "zlib_bytes": 18740
+      },
+      "uniform_mixed": {
+        "error": 0.004647855292160136,
+        "bytes": 26880,
+        "zlib_bytes": 18337
+      },
+      "uniform10": {
+        "error": 0.0012045747681870545,
+        "bytes": 26880,
+        "zlib_bytes": 17722
+      },
+      "predict_copy": {
+        "error": 3.8190769631838e-05,
+        "bytes": 26880,
+        "zlib_bytes": 26089
+      },
+      "predict_physics": {
+        "error": 7.948000729232415e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26883
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 22,
+      "signed_greedy": {
+        "error": 0.0029709438399207807,
+        "bytes": 26900,
+        "zlib_bytes": 18913
+      },
+      "sensitivity_norm": {
+        "error": 0.003988335090543875,
+        "bytes": 26900,
+        "zlib_bytes": 18592
+      },
+      "uniform_mixed": {
+        "error": 0.004017254805161572,
+        "bytes": 26880,
+        "zlib_bytes": 18707
+      },
+      "uniform10": {
+        "error": 0.0006411309436400852,
+        "bytes": 26880,
+        "zlib_bytes": 19855
+      },
+      "predict_copy": {
+        "error": 1.5382895025415472e-05,
+        "bytes": 26880,
+        "zlib_bytes": 24825
+      },
+      "predict_physics": {
+        "error": 5.9504928708118716e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26852
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    },
+    {
+      "family": "multiscale",
+      "case": 23,
+      "signed_greedy": {
+        "error": 0.0019043798527107311,
+        "bytes": 26900,
+        "zlib_bytes": 19064
+      },
+      "sensitivity_norm": {
+        "error": 0.0026741932892088427,
+        "bytes": 26900,
+        "zlib_bytes": 18510
+      },
+      "uniform_mixed": {
+        "error": 0.0029560500527617364,
+        "bytes": 26880,
+        "zlib_bytes": 18500
+      },
+      "uniform10": {
+        "error": 0.0006969292609364407,
+        "bytes": 26880,
+        "zlib_bytes": 19398
+      },
+      "predict_copy": {
+        "error": 1.711328705324981e-05,
+        "bytes": 26880,
+        "zlib_bytes": 25135
+      },
+      "predict_physics": {
+        "error": 5.929403860409196e-06,
+        "bytes": 26880,
+        "zlib_bytes": 26803
+      },
+      "exact_replay": {
+        "error": 0.0,
+        "initial_state_bytes": 1024
+      }
+    }
+  ]
+}

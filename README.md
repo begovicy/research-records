@@ -1,6 +1,6 @@
 # BEGOVIC / Research Records
 
-Reproducible records of exploratory investigations, including negative findings. These are not released technologies, peer-reviewed papers, or claims of original inventions. Both candidates failed their predeclared advancement gates. This repository is prepared separately from the earlier portfolio.
+Reproducible records of exploratory investigations, including negative findings. These are not released technologies, peer-reviewed papers, or claims of original inventions. No candidate has met the applicable advancement gate. This repository is prepared separately from the earlier portfolio.
 
 ## R001 — Decision-preserving observation refresh
 
@@ -15,6 +15,23 @@ A post-hoc robustness extension now compares 768 periodic schedules (64 permutat
 ![Measured results](docs/phase-robustness.png)
 
 [Protocol](R002/protocol.md) · [Decision](R002/decision.md) · [Independent scoring audit](R002/audit.json) · [Phase protocol](R002/phase_protocol.md) · [Phase results](R002/phase_audit.json) · [Animation](docs/phase-robustness.gif) · [MP4](docs/phase-robustness.mp4)
+
+## R003 and R004 ? Scientific checkpoint compression
+R003's signed-error interaction selection reduced error against limited mixed-bit baselines, but failed its gate. R004 uses 72 fresh cases and stronger equal/sub-budget baselines, with 432 serialized-stream roundtrips. Uniform 10-bit and predictive coding outperform the candidate across all three model families. Neither is a claimed original technology. The forward diffusion model is synthetic and deterministic; no practical memory or speed improvement is established.
+
+[Original experiment and decision](R003-adjoint-precision/decision.md) ? [R004 protocol](R004-predictive-compression-audit/protocol.md) ? [R004 decision](R004-predictive-compression-audit/decision.md) ? [Raw results](R004-predictive-compression-audit/results.json)
+
+![Median gradient errors, measured on synthetic diffusion model](docs/r004-comparison.png)
+
+[GIF](docs/r004-comparison.gif) ? [MP4](docs/r004-comparison.mp4)
+
+### Reproduce R003/R004
+Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1 before running:
+
+    python R003-adjoint-precision/experiment.py
+    python R003-adjoint-precision/audit.py
+    python R004-predictive-compression-audit/experiment.py
+    python tools_render_r004.py
 
 ## Reproduce
 

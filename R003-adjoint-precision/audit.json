@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "checks": [
+    {
+      "family": "smooth",
+      "relative_frobenius_error": 3.937121573169709e-15
+    },
+    {
+      "family": "localized",
+      "relative_frobenius_error": 7.35741094220594e-15
+    },
+    {
+      "family": "multiscale",
+      "relative_frobenius_error": 5.723795529678255e-15
+    }
+  ],
+  "description": "independent dense forward-sensitivity recurrence, three new cases; does not validate statistical generalization"
+}
