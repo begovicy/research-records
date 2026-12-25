@@ -79,6 +79,16 @@ Two ETT transformer time series, 23,540 forecast origins and eight local methods
 
 Fetch the original data using the experiment's sources.json and run experiment.py followed by audit.py, as documented. Not a deployed safety or energy-efficiency technology.
 
+## R012 ? Energy-limited household peak reduction
+
+Six CoSSMic household grid-import time series; 1,631 held-out days, 9,786 policy-day records and 234,864 hourly checks. The conservative reserve policy failed its primary mean-peak improvement gate. Descriptively, it used less discharge energy and lowered P95 peaks compared with the median-scenario reference across all six households. This does not establish actual grid savings, battery degradation improvements or novelty. The modeled discharge-only resource is replenished separately each day. [Protocol](R012-peak-reserve/protocol.md) ? [Decision](R012-peak-reserve/decision.md) ? [Raw results](R012-peak-reserve/results.json) ? [Audit](R012-peak-reserve/audit.json).
+
+![R012 measured trade-off](docs/r012-tradeoff.png)
+
+[GIF](docs/r012-tradeoff.gif) ? [MP4](docs/r012-tradeoff.mp4)
+
+Download the source specified in R012-peak-reserve/sources.json, then run python R012-peak-reserve/experiment.py and python R012-peak-reserve/audit.py. Source and per-hour trajectory files are not tracked.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.

@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "hourly_trajectory_checks": 234864,
+  "daily_policy_records": 9786,
+  "offline_bisection_checks": 1631,
+  "max_offline_error_kw": 3.552713678800501e-15,
+  "scope": "independent source row eligibility, alignment, physical constraints, bisection lower bound and summary metrics; not independent implementation of causal controller",
+  "trajectory_sha256": "be58ca852fa3173b58e0d0348c3a96f043203fbde5b198d1a980275ee543b220"
+}

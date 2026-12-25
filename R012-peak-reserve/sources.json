@@ -1,0 +1,14 @@
+{
+  "url": "https://data.open-power-system-data.org/household_data/2020-04-15/household_data_60min_singleindex.csv",
+  "sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "bytes": 15654559,
+  "rows": 38454,
+  "import_columns": [
+    "DE_KN_residential1_grid_import",
+    "DE_KN_residential2_grid_import",
+    "DE_KN_residential3_grid_import",
+    "DE_KN_residential4_grid_import",
+    "DE_KN_residential5_grid_import",
+    "DE_KN_residential6_grid_import"
+  ]
+}

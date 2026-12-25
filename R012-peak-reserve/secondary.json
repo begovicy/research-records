@@ -1,0 +1,47 @@
+{
+  "scope": "descriptive post-result comparison; not the preregistered gate",
+  "rows": [
+    {
+      "household": 1,
+      "mean_peak_reduction": -0.03726402645957072,
+      "p95_reduction_vs_median": 0.09080148300542845,
+      "discharge_reduction_vs_median": 0.36295358651543463,
+      "p95_vs_best_causal": -0.09084786322927463
+    },
+    {
+      "household": 2,
+      "mean_peak_reduction": -0.004230128271235145,
+      "p95_reduction_vs_median": 0.05780876552562042,
+      "discharge_reduction_vs_median": 0.23384621413036333,
+      "p95_vs_best_causal": -0.11663942092653379
+    },
+    {
+      "household": 3,
+      "mean_peak_reduction": -0.010567068594081297,
+      "p95_reduction_vs_median": 0.14423443065939523,
+      "discharge_reduction_vs_median": 0.25478708786213233,
+      "p95_vs_best_causal": -0.16888496307630585
+    },
+    {
+      "household": 4,
+      "mean_peak_reduction": -0.014247582299615091,
+      "p95_reduction_vs_median": 0.1776494087367454,
+      "discharge_reduction_vs_median": 0.26186520613924436,
+      "p95_vs_best_causal": 0.1776494087367454
+    },
+    {
+      "household": 5,
+      "mean_peak_reduction": 0.008136011297417145,
+      "p95_reduction_vs_median": 0.12697462248335878,
+      "discharge_reduction_vs_median": 0.23954031261595443,
+      "p95_vs_best_causal": -0.157441031047304
+    },
+    {
+      "household": 6,
+      "mean_peak_reduction": 0.010235871885306502,
+      "p95_reduction_vs_median": 0.09724256030189637,
+      "discharge_reduction_vs_median": 0.18718593503456127,
+      "p95_vs_best_causal": 0.01676043635093416
+    }
+  ]
+}
