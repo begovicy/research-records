@@ -1,0 +1,3 @@
+# R006 source acquisition ? blocked before experiment
+
+NIST and SuiteSparse download paths returned HTTP 403 in R005. The public sTiles catalog https://esmail-abdulfattah.github.io/sTiles/suits/index.html was fetched successfully. Its linked download host returned HTTP 404 for bcsstk08, 09, 10, 11 and 14 on 2026-12-25. No matrices were obtained. No numerical test was executed and no result or novelty claim is made. The catalog dimensions and stored entry counts agree with the selected benchmark list, but metadata is not matrix data. Do not keep retrying the failed downloads. Seek a separate publicly available dataset and predeclare a protocol before evaluating it.

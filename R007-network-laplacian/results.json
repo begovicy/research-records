@@ -1,0 +1,1386 @@
+{
+  "seed": 2026122507,
+  "scipy": "1.16.3",
+  "numpy": "2.4.6",
+  "cases": 6,
+  "timed_batches": 72,
+  "rhs_solutions": 216,
+  "median_speedup": 0.4903222350785663,
+  "gate_pass": false,
+  "rows": [
+    {
+      "name": "email-Eu-core",
+      "nodes": 1005,
+      "unique_nonloop_edges": 16064,
+      "mu": 0.01,
+      "nnz": 33133,
+      "stats": {
+        "cg64": {
+          "median_ms": 82.3954,
+          "all_pass": true,
+          "max_residual": 1.8582802321110703e-11,
+          "max_forward_error": 2.0977354108069774e-10,
+          "fallbacks": 0
+        },
+        "jacobi64": {
+          "median_ms": 13.8898,
+          "all_pass": true,
+          "max_residual": 1.056850036053693e-11,
+          "max_forward_error": 5.0741170804084186e-11,
+          "fallbacks": 0
+        },
+        "lu64": {
+          "median_ms": 91.77,
+          "all_pass": true,
+          "max_residual": 1.222268956069482e-15,
+          "max_forward_error": 1.914984169431471e-13,
+          "fallbacks": 0
+        },
+        "mixed": {
+          "median_ms": 21.7831,
+          "all_pass": true,
+          "max_residual": 1.3285601165754613e-13,
+          "max_forward_error": 1.6715238717450965e-10,
+          "fallbacks": 0
+        }
+      },
+      "best_baseline": "jacobi64",
+      "speedup": 0.637641107096786,
+      "raw": {
+        "cg64": [
+          {
+            "ms": 77.9751,
+            "iterations": [
+              225,
+              227,
+              224
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8582802321110703e-11,
+            "forward_error": 2.0977354108069774e-10,
+            "pass": true
+          },
+          {
+            "ms": 85.7412,
+            "iterations": [
+              225,
+              227,
+              224
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8582802321110703e-11,
+            "forward_error": 2.0977354108069774e-10,
+            "pass": true
+          },
+          {
+            "ms": 82.3954,
+            "iterations": [
+              225,
+              227,
+              224
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8582802321110703e-11,
+            "forward_error": 2.0977354108069774e-10,
+            "pass": true
+          }
+        ],
+        "jacobi64": [
+          {
+            "ms": 13.5894,
+            "iterations": [
+              35,
+              35,
+              35
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.056850036053693e-11,
+            "forward_error": 5.0741170804084186e-11,
+            "pass": true
+          },
+          {
+            "ms": 13.8898,
+            "iterations": [
+              35,
+              35,
+              35
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.056850036053693e-11,
+            "forward_error": 5.0741170804084186e-11,
+            "pass": true
+          },
+          {
+            "ms": 13.9073,
+            "iterations": [
+              35,
+              35,
+              35
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.056850036053693e-11,
+            "forward_error": 5.0741170804084186e-11,
+            "pass": true
+          }
+        ],
+        "lu64": [
+          {
+            "ms": 91.6017,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.222268956069482e-15,
+            "forward_error": 1.914984169431471e-13,
+            "pass": true
+          },
+          {
+            "ms": 91.77,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.222268956069482e-15,
+            "forward_error": 1.914984169431471e-13,
+            "pass": true
+          },
+          {
+            "ms": 98.139,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.222268956069482e-15,
+            "forward_error": 1.914984169431471e-13,
+            "pass": true
+          }
+        ],
+        "mixed": [
+          {
+            "ms": 21.3471,
+            "iterations": [
+              53,
+              52,
+              54
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.3285601165754613e-13,
+            "forward_error": 1.6715238717450965e-10,
+            "pass": true
+          },
+          {
+            "ms": 21.7831,
+            "iterations": [
+              53,
+              52,
+              54
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.3285601165754613e-13,
+            "forward_error": 1.6715238717450965e-10,
+            "pass": true
+          },
+          {
+            "ms": 22.268,
+            "iterations": [
+              53,
+              52,
+              54
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.3285601165754613e-13,
+            "forward_error": 1.6715238717450965e-10,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "email-Eu-core",
+      "nodes": 1005,
+      "unique_nonloop_edges": 16064,
+      "mu": 0.0001,
+      "nnz": 33133,
+      "stats": {
+        "cg64": {
+          "median_ms": 94.5464,
+          "all_pass": true,
+          "max_residual": 1.9787457051611113e-11,
+          "max_forward_error": 1.679521551388918e-10,
+          "fallbacks": 0
+        },
+        "jacobi64": {
+          "median_ms": 15.5755,
+          "all_pass": true,
+          "max_residual": 1.80543691045714e-11,
+          "max_forward_error": 1.0114800233076195e-10,
+          "fallbacks": 0
+        },
+        "lu64": {
+          "median_ms": 91.0995,
+          "all_pass": true,
+          "max_residual": 1.1892801189133357e-15,
+          "max_forward_error": 1.1816915714745838e-11,
+          "fallbacks": 0
+        },
+        "mixed": {
+          "median_ms": 25.5885,
+          "all_pass": true,
+          "max_residual": 1.1652147310600732e-11,
+          "max_forward_error": 2.3596689344543405e-07,
+          "fallbacks": 0
+        }
+      },
+      "best_baseline": "jacobi64",
+      "speedup": 0.6086914043417941,
+      "raw": {
+        "cg64": [
+          {
+            "ms": 93.0106,
+            "iterations": [
+              258,
+              260,
+              258
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9787457051611113e-11,
+            "forward_error": 1.679521551388918e-10,
+            "pass": true
+          },
+          {
+            "ms": 96.5276,
+            "iterations": [
+              258,
+              260,
+              258
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9787457051611113e-11,
+            "forward_error": 1.679521551388918e-10,
+            "pass": true
+          },
+          {
+            "ms": 94.5464,
+            "iterations": [
+              258,
+              260,
+              258
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9787457051611113e-11,
+            "forward_error": 1.679521551388918e-10,
+            "pass": true
+          }
+        ],
+        "jacobi64": [
+          {
+            "ms": 14.6496,
+            "iterations": [
+              39,
+              39,
+              38
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.80543691045714e-11,
+            "forward_error": 1.0114800233076195e-10,
+            "pass": true
+          },
+          {
+            "ms": 15.5755,
+            "iterations": [
+              39,
+              39,
+              38
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.80543691045714e-11,
+            "forward_error": 1.0114800233076195e-10,
+            "pass": true
+          },
+          {
+            "ms": 17.6216,
+            "iterations": [
+              39,
+              39,
+              38
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.80543691045714e-11,
+            "forward_error": 1.0114800233076195e-10,
+            "pass": true
+          }
+        ],
+        "lu64": [
+          {
+            "ms": 91.0995,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.1892801189133357e-15,
+            "forward_error": 1.1816915714745838e-11,
+            "pass": true
+          },
+          {
+            "ms": 90.0051,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.1892801189133357e-15,
+            "forward_error": 1.1816915714745838e-11,
+            "pass": true
+          },
+          {
+            "ms": 91.4736,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.1892801189133357e-15,
+            "forward_error": 1.1816915714745838e-11,
+            "pass": true
+          }
+        ],
+        "mixed": [
+          {
+            "ms": 24.6731,
+            "iterations": [
+              63,
+              63,
+              62
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.1652147310600732e-11,
+            "forward_error": 2.3596689344543405e-07,
+            "pass": true
+          },
+          {
+            "ms": 25.6739,
+            "iterations": [
+              63,
+              63,
+              62
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.1652147310600732e-11,
+            "forward_error": 2.3596689344543405e-07,
+            "pass": true
+          },
+          {
+            "ms": 25.5885,
+            "iterations": [
+              63,
+              63,
+              62
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.1652147310600732e-11,
+            "forward_error": 2.3596689344543405e-07,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "facebook_combined",
+      "nodes": 4039,
+      "unique_nonloop_edges": 88234,
+      "mu": 0.01,
+      "nnz": 180507,
+      "stats": {
+        "cg64": {
+          "median_ms": 657.6135,
+          "all_pass": true,
+          "max_residual": 1.9879635218794613e-11,
+          "max_forward_error": 2.2658534787593073e-10,
+          "fallbacks": 0
+        },
+        "jacobi64": {
+          "median_ms": 191.819,
+          "all_pass": true,
+          "max_residual": 1.8123528621734034e-11,
+          "max_forward_error": 3.2543165003583366e-10,
+          "fallbacks": 0
+        },
+        "lu64": {
+          "median_ms": 196.1911,
+          "all_pass": true,
+          "max_residual": 9.621894347721488e-16,
+          "max_forward_error": 2.0440200157185517e-13,
+          "fallbacks": 0
+        },
+        "mixed": {
+          "median_ms": 363.2531,
+          "all_pass": true,
+          "max_residual": 7.367634611365048e-13,
+          "max_forward_error": 2.58214573714296e-10,
+          "fallbacks": 0
+        }
+      },
+      "best_baseline": "jacobi64",
+      "speedup": 0.5280588107850972,
+      "raw": {
+        "cg64": [
+          {
+            "ms": 645.6799,
+            "iterations": [
+              515,
+              517,
+              516
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9879635218794613e-11,
+            "forward_error": 2.2658534787593073e-10,
+            "pass": true
+          },
+          {
+            "ms": 657.6135,
+            "iterations": [
+              515,
+              517,
+              516
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9879635218794613e-11,
+            "forward_error": 2.2658534787593073e-10,
+            "pass": true
+          },
+          {
+            "ms": 667.2686,
+            "iterations": [
+              515,
+              517,
+              516
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9879635218794613e-11,
+            "forward_error": 2.2658534787593073e-10,
+            "pass": true
+          }
+        ],
+        "jacobi64": [
+          {
+            "ms": 192.9724,
+            "iterations": [
+              146,
+              145,
+              145
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8123528621734034e-11,
+            "forward_error": 3.2543165003583366e-10,
+            "pass": true
+          },
+          {
+            "ms": 185.4583,
+            "iterations": [
+              146,
+              145,
+              145
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8123528621734034e-11,
+            "forward_error": 3.2543165003583366e-10,
+            "pass": true
+          },
+          {
+            "ms": 191.819,
+            "iterations": [
+              146,
+              145,
+              145
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8123528621734034e-11,
+            "forward_error": 3.2543165003583366e-10,
+            "pass": true
+          }
+        ],
+        "lu64": [
+          {
+            "ms": 196.1911,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 9.621894347721488e-16,
+            "forward_error": 2.0440200157185517e-13,
+            "pass": true
+          },
+          {
+            "ms": 200.8011,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 9.621894347721488e-16,
+            "forward_error": 2.0440200157185517e-13,
+            "pass": true
+          },
+          {
+            "ms": 194.5481,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 9.621894347721488e-16,
+            "forward_error": 2.0440200157185517e-13,
+            "pass": true
+          }
+        ],
+        "mixed": [
+          {
+            "ms": 360.4562,
+            "iterations": [
+              306,
+              302,
+              306
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 7.367634611365048e-13,
+            "forward_error": 2.58214573714296e-10,
+            "pass": true
+          },
+          {
+            "ms": 363.2531,
+            "iterations": [
+              306,
+              302,
+              306
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 7.367634611365048e-13,
+            "forward_error": 2.58214573714296e-10,
+            "pass": true
+          },
+          {
+            "ms": 365.9812,
+            "iterations": [
+              306,
+              302,
+              306
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 7.367634611365048e-13,
+            "forward_error": 2.58214573714296e-10,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "facebook_combined",
+      "nodes": 4039,
+      "unique_nonloop_edges": 88234,
+      "mu": 0.0001,
+      "nnz": 180507,
+      "stats": {
+        "cg64": {
+          "median_ms": 715.191,
+          "all_pass": true,
+          "max_residual": 1.9723356286051353e-11,
+          "max_forward_error": 2.426458297003583e-10,
+          "fallbacks": 0
+        },
+        "jacobi64": {
+          "median_ms": 203.2329,
+          "all_pass": true,
+          "max_residual": 1.8838347767901824e-11,
+          "max_forward_error": 2.706590469446887e-10,
+          "fallbacks": 0
+        },
+        "lu64": {
+          "median_ms": 197.7435,
+          "all_pass": true,
+          "max_residual": 1.0879870084794561e-15,
+          "max_forward_error": 1.6070136229546998e-11,
+          "fallbacks": 0
+        },
+        "mixed": {
+          "median_ms": 436.9195,
+          "all_pass": true,
+          "max_residual": 6.611685572874588e-12,
+          "max_forward_error": 8.832963766361444e-08,
+          "fallbacks": 0
+        }
+      },
+      "best_baseline": "lu64",
+      "speedup": 0.4525856593720354,
+      "raw": {
+        "cg64": [
+          {
+            "ms": 715.191,
+            "iterations": [
+              572,
+              572,
+              574
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9723356286051353e-11,
+            "forward_error": 2.426458297003583e-10,
+            "pass": true
+          },
+          {
+            "ms": 727.2746,
+            "iterations": [
+              572,
+              572,
+              574
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9723356286051353e-11,
+            "forward_error": 2.426458297003583e-10,
+            "pass": true
+          },
+          {
+            "ms": 708.6565,
+            "iterations": [
+              572,
+              572,
+              574
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9723356286051353e-11,
+            "forward_error": 2.426458297003583e-10,
+            "pass": true
+          }
+        ],
+        "jacobi64": [
+          {
+            "ms": 203.2329,
+            "iterations": [
+              157,
+              156,
+              157
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8838347767901824e-11,
+            "forward_error": 2.706590469446887e-10,
+            "pass": true
+          },
+          {
+            "ms": 201.8244,
+            "iterations": [
+              157,
+              156,
+              157
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8838347767901824e-11,
+            "forward_error": 2.706590469446887e-10,
+            "pass": true
+          },
+          {
+            "ms": 205.5489,
+            "iterations": [
+              157,
+              156,
+              157
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.8838347767901824e-11,
+            "forward_error": 2.706590469446887e-10,
+            "pass": true
+          }
+        ],
+        "lu64": [
+          {
+            "ms": 198.0982,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.0879870084794561e-15,
+            "forward_error": 1.6070136229546998e-11,
+            "pass": true
+          },
+          {
+            "ms": 197.7435,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.0879870084794561e-15,
+            "forward_error": 1.6070136229546998e-11,
+            "pass": true
+          },
+          {
+            "ms": 194.3178,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 1.0879870084794561e-15,
+            "forward_error": 1.6070136229546998e-11,
+            "pass": true
+          }
+        ],
+        "mixed": [
+          {
+            "ms": 427.8917,
+            "iterations": [
+              379,
+              371,
+              352
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 6.611685572874588e-12,
+            "forward_error": 8.832963766361444e-08,
+            "pass": true
+          },
+          {
+            "ms": 436.9195,
+            "iterations": [
+              379,
+              371,
+              352
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 6.611685572874588e-12,
+            "forward_error": 8.832963766361444e-08,
+            "pass": true
+          },
+          {
+            "ms": 456.5148,
+            "iterations": [
+              379,
+              371,
+              352
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 6.611685572874588e-12,
+            "forward_error": 8.832963766361444e-08,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ca-GrQc",
+      "nodes": 5242,
+      "unique_nonloop_edges": 14484,
+      "mu": 0.01,
+      "nnz": 34210,
+      "stats": {
+        "cg64": {
+          "median_ms": 265.8163,
+          "all_pass": true,
+          "max_residual": 1.9283381301073435e-11,
+          "max_forward_error": 4.819177087245509e-10,
+          "fallbacks": 0
+        },
+        "jacobi64": {
+          "median_ms": 207.509,
+          "all_pass": true,
+          "max_residual": 1.9790985721979265e-11,
+          "max_forward_error": 2.516993621732236e-09,
+          "fallbacks": 0
+        },
+        "lu64": {
+          "median_ms": 90.7313,
+          "all_pass": true,
+          "max_residual": 6.890635141904236e-16,
+          "max_forward_error": 9.247391384784173e-15,
+          "fallbacks": 0
+        },
+        "mixed": {
+          "median_ms": 211.0599,
+          "all_pass": true,
+          "max_residual": 7.968132443300727e-13,
+          "max_forward_error": 1.6305205721066735e-10,
+          "fallbacks": 0
+        }
+      },
+      "best_baseline": "lu64",
+      "speedup": 0.42988412294329714,
+      "raw": {
+        "cg64": [
+          {
+            "ms": 264.4061,
+            "iterations": [
+              423,
+              419,
+              422
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9283381301073435e-11,
+            "forward_error": 4.819177087245509e-10,
+            "pass": true
+          },
+          {
+            "ms": 265.8163,
+            "iterations": [
+              423,
+              419,
+              422
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9283381301073435e-11,
+            "forward_error": 4.819177087245509e-10,
+            "pass": true
+          },
+          {
+            "ms": 267.6032,
+            "iterations": [
+              423,
+              419,
+              422
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9283381301073435e-11,
+            "forward_error": 4.819177087245509e-10,
+            "pass": true
+          }
+        ],
+        "jacobi64": [
+          {
+            "ms": 207.2802,
+            "iterations": [
+              313,
+              313,
+              312
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9790985721979265e-11,
+            "forward_error": 2.516993621732236e-09,
+            "pass": true
+          },
+          {
+            "ms": 207.509,
+            "iterations": [
+              313,
+              313,
+              312
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9790985721979265e-11,
+            "forward_error": 2.516993621732236e-09,
+            "pass": true
+          },
+          {
+            "ms": 215.67,
+            "iterations": [
+              313,
+              313,
+              312
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9790985721979265e-11,
+            "forward_error": 2.516993621732236e-09,
+            "pass": true
+          }
+        ],
+        "lu64": [
+          {
+            "ms": 87.6821,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 6.890635141904236e-16,
+            "forward_error": 9.247391384784173e-15,
+            "pass": true
+          },
+          {
+            "ms": 90.7313,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 6.890635141904236e-16,
+            "forward_error": 9.247391384784173e-15,
+            "pass": true
+          },
+          {
+            "ms": 91.8333,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 6.890635141904236e-16,
+            "forward_error": 9.247391384784173e-15,
+            "pass": true
+          }
+        ],
+        "mixed": [
+          {
+            "ms": 211.0599,
+            "iterations": [
+              404,
+              411,
+              405
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 7.968132443300727e-13,
+            "forward_error": 1.6305205721066735e-10,
+            "pass": true
+          },
+          {
+            "ms": 209.2317,
+            "iterations": [
+              404,
+              411,
+              405
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 7.968132443300727e-13,
+            "forward_error": 1.6305205721066735e-10,
+            "pass": true
+          },
+          {
+            "ms": 214.5198,
+            "iterations": [
+              404,
+              411,
+              405
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 7.968132443300727e-13,
+            "forward_error": 1.6305205721066735e-10,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "ca-GrQc",
+      "nodes": 5242,
+      "unique_nonloop_edges": 14484,
+      "mu": 0.0001,
+      "nnz": 34210,
+      "stats": {
+        "cg64": {
+          "median_ms": 345.1568,
+          "all_pass": true,
+          "max_residual": 1.9478435694801175e-11,
+          "max_forward_error": 5.279888230507265e-10,
+          "fallbacks": 0
+        },
+        "jacobi64": {
+          "median_ms": 474.2509,
+          "all_pass": true,
+          "max_residual": 1.916236027380479e-11,
+          "max_forward_error": 2.1486905521969025e-07,
+          "fallbacks": 0
+        },
+        "lu64": {
+          "median_ms": 89.1687,
+          "all_pass": true,
+          "max_residual": 6.795370249082966e-16,
+          "max_forward_error": 8.877753113004327e-13,
+          "fallbacks": 0
+        },
+        "mixed": {
+          "median_ms": 573.5347,
+          "all_pass": true,
+          "max_residual": 5.986425696270763e-12,
+          "max_forward_error": 4.784277509523666e-08,
+          "fallbacks": 0
+        }
+      },
+      "best_baseline": "lu64",
+      "speedup": 0.1554721972358429,
+      "raw": {
+        "cg64": [
+          {
+            "ms": 345.1568,
+            "iterations": [
+              549,
+              553,
+              547
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9478435694801175e-11,
+            "forward_error": 5.279888230507265e-10,
+            "pass": true
+          },
+          {
+            "ms": 345.7795,
+            "iterations": [
+              549,
+              553,
+              547
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9478435694801175e-11,
+            "forward_error": 5.279888230507265e-10,
+            "pass": true
+          },
+          {
+            "ms": 343.8478,
+            "iterations": [
+              549,
+              553,
+              547
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.9478435694801175e-11,
+            "forward_error": 5.279888230507265e-10,
+            "pass": true
+          }
+        ],
+        "jacobi64": [
+          {
+            "ms": 474.2509,
+            "iterations": [
+              722,
+              723,
+              722
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.916236027380479e-11,
+            "forward_error": 2.1486905521969025e-07,
+            "pass": true
+          },
+          {
+            "ms": 494.1139,
+            "iterations": [
+              722,
+              723,
+              722
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.916236027380479e-11,
+            "forward_error": 2.1486905521969025e-07,
+            "pass": true
+          },
+          {
+            "ms": 472.7949,
+            "iterations": [
+              722,
+              723,
+              722
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 1.916236027380479e-11,
+            "forward_error": 2.1486905521969025e-07,
+            "pass": true
+          }
+        ],
+        "lu64": [
+          {
+            "ms": 89.6451,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 6.795370249082966e-16,
+            "forward_error": 8.877753113004327e-13,
+            "pass": true
+          },
+          {
+            "ms": 89.1687,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 6.795370249082966e-16,
+            "forward_error": 8.877753113004327e-13,
+            "pass": true
+          },
+          {
+            "ms": 88.8305,
+            "iterations": [],
+            "fallbacks": 0,
+            "solver_info": [],
+            "residual": 6.795370249082966e-16,
+            "forward_error": 8.877753113004327e-13,
+            "pass": true
+          }
+        ],
+        "mixed": [
+          {
+            "ms": 573.5347,
+            "iterations": [
+              1132,
+              1139,
+              1126
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 5.986425696270763e-12,
+            "forward_error": 4.784277509523666e-08,
+            "pass": true
+          },
+          {
+            "ms": 566.5912,
+            "iterations": [
+              1132,
+              1139,
+              1126
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 5.986425696270763e-12,
+            "forward_error": 4.784277509523666e-08,
+            "pass": true
+          },
+          {
+            "ms": 575.9631,
+            "iterations": [
+              1132,
+              1139,
+              1126
+            ],
+            "fallbacks": 0,
+            "solver_info": [
+              0,
+              0,
+              0
+            ],
+            "residual": 5.986425696270763e-12,
+            "forward_error": 4.784277509523666e-08,
+            "pass": true
+          }
+        ]
+      }
+    }
+  ]
+}

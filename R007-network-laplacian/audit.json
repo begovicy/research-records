@@ -1,0 +1,5 @@
+{
+  "verified": true,
+  "timed_batch_records": 72,
+  "scope": "independent summary recomputation; each experiment solution was validated separately by edge flux accumulation"
+}

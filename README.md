@@ -40,6 +40,13 @@ Nine synthetic finite-difference systems, 180 timed solves. The condition-screen
 
 [GIF](docs/r005-speed.gif) ? [MP4](docs/r005-speed.mp4)
 
+## R006/R007 ? Source acquisition and real network topology
+R006 structural matrix acquisition failed; see [access record](R006-real-structural-validation/source-access.md). R007 instead uses three real public SNAP graphs to construct six shifted graph Laplacian systems. Manufactured RHS, 72 timed batches and 216 RHS solutions; the mixed-precision candidate passes accuracy checks but has a median speed ratio of 0.490 versus the best tested FP64 baseline. No novel method or physical accuracy claim. [Protocol](R007-network-laplacian/protocol.md) ? [Decision and reproduction](R007-network-laplacian/decision.md) ? [Results](R007-network-laplacian/results.json).
+
+![R007 measured CPU speed ratios](docs/r007-speed.png)
+
+[GIF](docs/r007-speed.gif) ? [MP4](docs/r007-speed.mp4)
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.
