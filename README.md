@@ -33,6 +33,13 @@ Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1 before running:
     python R004-predictive-compression-audit/experiment.py
     python tools_render_r004.py
 
+## R005 ? Mixed-precision CPU solver pilot
+Nine synthetic finite-difference systems, 180 timed solves. The condition-screened candidate passed manufactured-solution and backward-error checks but had a median speed ratio of 0.747 versus the fastest passing baseline. Gate failed. Actual CPU measurements, not real structural matrix data: both official download routes returned HTTP 403. See [protocol](R005-structural-solver-audit/protocol.md), [decision](R005-structural-solver-audit/decision.md), [raw results](R005-structural-solver-audit/results.json) and [audit](R005-structural-solver-audit/audit.json).
+
+![Measured CPU speed ratios](docs/r005-speed.png)
+
+[GIF](docs/r005-speed.gif) ? [MP4](docs/r005-speed.mp4)
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.

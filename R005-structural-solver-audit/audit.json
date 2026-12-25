@@ -1,0 +1,5 @@
+{
+  "aggregation_checks": 180,
+  "verified": true,
+  "scope": "recomputation of summary statistics and accuracy gates from recorded metrics; not independent solution recomputation"
+}
