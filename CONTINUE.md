@@ -21,3 +21,7 @@ R010 is complete: 8 cases / 16 local draws, independent audit matched, HOLD. Do 
 
 ## R014 checkpoint
 R014 passed its predeclared specialized implementation gate; see protocol, audit, decision and standalone CLI. No novel algorithm claim. Next validate with a separately sourced dataset and optimized native baseline, including longer horizons and repeat timings. Respect the shared research lock and do not overwrite recorded results.
+
+
+## R015 independent validation
+R014 passed its original restricted gate. R015 confirms numerical agreement on independent household data but fails its speed gate against a compiled Rust scalar baseline. Do not describe R014 as faster than optimized native code. See the R015 protocol, results, audit and decision. Future work should focus on a meaningful new capability or independently justified stronger performance question rather than repeatedly tuning this holdout. Keep original datasets and generated arrays local.

@@ -1,0 +1,1652 @@
+{
+  "cases": 36,
+  "timed_calls": 540,
+  "hour_checks": 164160,
+  "max_objective_error_kw": 1.501648130286526e-07,
+  "max_constraint_residual": 9.50350909079134e-14,
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "native_compiler": "rustc -O, edition 2021",
+  "summaries": {
+    "24": {
+      "cases": 12,
+      "median_speed_ratio": 0.10625468618257666,
+      "minimum_speed_ratio": 0.09803921568627451
+    },
+    "168": {
+      "cases": 12,
+      "median_speed_ratio": 0.11387639755516624,
+      "minimum_speed_ratio": 0.09465138490926457
+    },
+    "720": {
+      "cases": 12,
+      "median_speed_ratio": 0.15134151143739144,
+      "minimum_speed_ratio": 0.10445293121776447
+    }
+  },
+  "long_median_ratio": 0.1310918596610928,
+  "long_min_ratio": 0.09465138490926457,
+  "gate_pass": false,
+  "rows": [
+    {
+      "case": 0,
+      "start_hour": 2030,
+      "date": "2007-03-11T07:00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 3.6315,
+        "native": 3.6315001134059455,
+        "prefix": 3.6315001134059455
+      },
+      "max_objective_error_kw": 1.1340594552322614e-07,
+      "max_constraint_residual": 4.440892098500626e-16,
+      "timings_ms": {
+        "prefix": [
+          1.1943,
+          0.9412,
+          1.1712,
+          1.158,
+          1.1136
+        ],
+        "native": [
+          0.1904,
+          0.1785,
+          0.1838,
+          0.1806,
+          0.1612
+        ],
+        "highs": [
+          9.4625,
+          5.6215,
+          5.8274,
+          9.0143,
+          6.8526
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.158,
+        "native": 0.1806,
+        "highs": 6.8526
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.15595854922279795
+    },
+    {
+      "case": 1,
+      "start_hour": 2030,
+      "date": "2007-03-11T07:00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "highs": 2.1957455184344257,
+        "prefix": 2.1957456271096185,
+        "native": 2.1957456271096185
+      },
+      "max_objective_error_kw": 1.086751928447427e-07,
+      "max_constraint_residual": 2.9976021664879227e-15,
+      "timings_ms": {
+        "prefix": [
+          1.5996,
+          1.59,
+          1.628,
+          1.6216,
+          1.7629
+        ],
+        "native": [
+          0.1854,
+          0.1737,
+          0.1538,
+          0.168,
+          0.1732
+        ],
+        "highs": [
+          6.4454,
+          6.0317,
+          6.1842,
+          6.0779,
+          7.5431
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6216,
+        "native": 0.1732,
+        "highs": 6.1842
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10680809077454366
+    },
+    {
+      "case": 2,
+      "start_hour": 15397,
+      "date": "2008-09-18T06:00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 2.1278999999999995,
+        "native": 2.12790007693166,
+        "prefix": 2.12790007693166
+      },
+      "max_objective_error_kw": 7.693166059752343e-08,
+      "max_constraint_residual": 8.881784197001252e-16,
+      "timings_ms": {
+        "prefix": [
+          1.1085,
+          1.1612,
+          1.1019,
+          1.0666,
+          1.0758
+        ],
+        "native": [
+          0.1688,
+          0.1552,
+          0.0864,
+          0.1672,
+          0.1822
+        ],
+        "highs": [
+          5.8578,
+          5.4435,
+          5.7468,
+          5.97,
+          6.3155
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.1019,
+        "native": 0.1672,
+        "highs": 5.8578
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1517379072511117
+    },
+    {
+      "case": 3,
+      "start_hour": 15397,
+      "date": "2008-09-18T06:00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 1.1262885266929312,
+        "highs": 1.1262884488814937,
+        "prefix": 1.1262885266929312
+      },
+      "max_objective_error_kw": 7.781143751550701e-08,
+      "max_constraint_residual": 3.4416913763379853e-15,
+      "timings_ms": {
+        "prefix": [
+          2.171,
+          1.5423,
+          1.8003,
+          1.6729,
+          1.8881
+        ],
+        "native": [
+          0.1765,
+          0.0902,
+          0.1566,
+          0.181,
+          0.1775
+        ],
+        "highs": [
+          6.2474,
+          6.541,
+          6.3221,
+          5.7907,
+          6.2545
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.8003,
+        "native": 0.1765,
+        "highs": 6.2545
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.09803921568627451
+    },
+    {
+      "case": 4,
+      "start_hour": 19452,
+      "date": "2009-03-06T05:00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "native": 2.3756667544281935,
+        "highs": 2.375666666666667,
+        "prefix": 2.3756667544281935
+      },
+      "max_objective_error_kw": 8.776152649048186e-08,
+      "max_constraint_residual": 0.0,
+      "timings_ms": {
+        "prefix": [
+          1.1128,
+          0.7657,
+          1.2593,
+          0.9924,
+          0.9186
+        ],
+        "native": [
+          0.1775,
+          0.3211,
+          0.1719,
+          0.1569,
+          0.1745
+        ],
+        "highs": [
+          5.2033,
+          5.7241,
+          5.9978,
+          5.7483,
+          4.9441
+        ]
+      },
+      "median_ms": {
+        "prefix": 0.9924,
+        "native": 0.1745,
+        "highs": 5.7241
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.17583635630794034
+    },
+    {
+      "case": 5,
+      "start_hour": 19452,
+      "date": "2009-03-06T05:00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 1.2453031470662823,
+        "highs": 1.2453030697912104,
+        "prefix": 1.2453031470662823
+      },
+      "max_objective_error_kw": 7.727507189692062e-08,
+      "max_constraint_residual": 3.524958103184872e-15,
+      "timings_ms": {
+        "prefix": [
+          1.67,
+          1.616,
+          1.6693,
+          1.8482,
+          1.9471
+        ],
+        "native": [
+          0.4219,
+          0.2472,
+          0.1754,
+          0.1734,
+          0.1759
+        ],
+        "highs": [
+          6.5196,
+          6.384,
+          7.0208,
+          6.7014,
+          6.3121
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.67,
+        "native": 0.1759,
+        "highs": 6.5196
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10532934131736528
+    },
+    {
+      "case": 6,
+      "start_hour": 33286,
+      "date": "2010-10-03T15:00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 2.389533333333333,
+        "prefix": 2.389533405125955,
+        "native": 2.389533405125955
+      },
+      "max_objective_error_kw": 7.179262206946646e-08,
+      "max_constraint_residual": 4.440892098500626e-16,
+      "timings_ms": {
+        "prefix": [
+          1.1403,
+          1.1068,
+          1.1275,
+          1.1304,
+          1.0741
+        ],
+        "native": [
+          0.178,
+          0.1492,
+          0.1672,
+          0.154,
+          0.1989
+        ],
+        "highs": [
+          6.0217,
+          5.5761,
+          5.9474,
+          5.7356,
+          5.6973
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.1275,
+        "native": 0.1672,
+        "highs": 5.7356
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.14829268292682926
+    },
+    {
+      "case": 7,
+      "start_hour": 33286,
+      "date": "2010-10-03T15:00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 1.4354779449664743,
+        "highs": 1.4354778557635173,
+        "prefix": 1.4354779449664743
+      },
+      "max_objective_error_kw": 8.920295702097292e-08,
+      "max_constraint_residual": 3.552713678800501e-15,
+      "timings_ms": {
+        "prefix": [
+          1.899,
+          1.6716,
+          1.6288,
+          1.6698,
+          1.5421
+        ],
+        "native": [
+          0.1765,
+          0.1734,
+          0.1587,
+          0.1782,
+          0.2038
+        ],
+        "highs": [
+          6.4684,
+          6.3813,
+          6.2365,
+          6.389,
+          6.467
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6698,
+        "native": 0.1765,
+        "highs": 6.389
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10570128159060965
+    },
+    {
+      "case": 8,
+      "start_hour": 26651,
+      "date": "2009-12-31T04:00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "prefix": 2.4621500658026845,
+        "native": 2.4621500658026845,
+        "highs": 2.46215
+      },
+      "max_objective_error_kw": 6.580268463451944e-08,
+      "max_constraint_residual": 5.551115123125783e-16,
+      "timings_ms": {
+        "prefix": [
+          1.6374,
+          1.6259,
+          1.6231,
+          1.7241,
+          1.6288
+        ],
+        "native": [
+          0.1696,
+          0.1668,
+          0.1754,
+          0.1888,
+          0.1539
+        ],
+        "highs": [
+          5.6864,
+          7.2389,
+          5.7813,
+          6.0923,
+          5.7622
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6288,
+        "native": 0.1696,
+        "highs": 5.7813
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10412573673870335
+    },
+    {
+      "case": 9,
+      "start_hour": 26651,
+      "date": "2009-12-31T04:00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 1.6334347197236132,
+        "prefix": 1.6334347197236132,
+        "highs": 1.633434647669539
+      },
+      "max_objective_error_kw": 7.205407426269517e-08,
+      "max_constraint_residual": 6.439293542825908e-15,
+      "timings_ms": {
+        "prefix": [
+          1.6544,
+          1.643,
+          1.6222,
+          1.8307,
+          1.6733
+        ],
+        "native": [
+          0.1827,
+          0.1794,
+          0.1727,
+          0.1741,
+          0.1697
+        ],
+        "highs": [
+          7.0899,
+          6.5866,
+          5.5912,
+          6.3269,
+          6.5244
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6544,
+        "native": 0.1741,
+        "highs": 6.5244
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10523452611218569
+    },
+    {
+      "case": 10,
+      "start_hour": 21047,
+      "date": "2009-05-11T16:00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "native": 2.1672000736436825,
+        "prefix": 2.1672000736436825,
+        "highs": 2.1671999999999993
+      },
+      "max_objective_error_kw": 7.364368315165848e-08,
+      "max_constraint_residual": 2.220446049250313e-16,
+      "timings_ms": {
+        "prefix": [
+          0.9465,
+          0.9586,
+          1.0438,
+          0.5692,
+          1.3237
+        ],
+        "native": [
+          0.1725,
+          0.1682,
+          0.1532,
+          0.1939,
+          0.1677
+        ],
+        "highs": [
+          5.2767,
+          5.7595,
+          5.0986,
+          5.2514,
+          5.4188
+        ]
+      },
+      "median_ms": {
+        "prefix": 0.9586,
+        "native": 0.1682,
+        "highs": 5.2767
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1754642186522011
+    },
+    {
+      "case": 11,
+      "start_hour": 21047,
+      "date": "2009-05-11T16:00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "highs": 1.25953522123245,
+        "native": 1.2595352961323243,
+        "prefix": 1.2595352961323243
+      },
+      "max_objective_error_kw": 7.489987430275846e-08,
+      "max_constraint_residual": 4.440892098500626e-15,
+      "timings_ms": {
+        "prefix": [
+          1.9327,
+          1.1936,
+          1.6443,
+          1.5321,
+          1.6751
+        ],
+        "native": [
+          0.1715,
+          0.1747,
+          0.1601,
+          0.1886,
+          0.1731
+        ],
+        "highs": [
+          5.5368,
+          6.0402,
+          6.5404,
+          6.3139,
+          6.587
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6443,
+        "native": 0.1731,
+        "highs": 6.3139
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10527276044517424
+    },
+    {
+      "case": 12,
+      "start_hour": 26399,
+      "date": "2009-12-20T16:00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "prefix": 4.187266793337344,
+        "highs": 4.187266666666668,
+        "native": 4.187266793337344
+      },
+      "max_objective_error_kw": 1.2667067661453757e-07,
+      "max_constraint_residual": 6.217248937900877e-15,
+      "timings_ms": {
+        "prefix": [
+          1.9812,
+          1.8598,
+          1.8482,
+          1.9461,
+          1.7498
+        ],
+        "native": [
+          0.2043,
+          0.2018,
+          0.2015,
+          0.203,
+          0.1966
+        ],
+        "highs": [
+          26.9685,
+          12.6604,
+          12.6996,
+          12.6276,
+          12.6773
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.8598,
+        "native": 0.2018,
+        "highs": 12.6773
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10850629099903217
+    },
+    {
+      "case": 13,
+      "start_hour": 26399,
+      "date": "2009-12-20T16:00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 2.957880559583137,
+        "prefix": 2.957880559583137,
+        "highs": 2.9578804549283912
+      },
+      "max_objective_error_kw": 1.046547457583813e-07,
+      "max_constraint_residual": 1.2878587085651816e-14,
+      "timings_ms": {
+        "prefix": [
+          1.7087,
+          1.6075,
+          1.7059,
+          1.9353,
+          1.8809
+        ],
+        "native": [
+          0.1082,
+          0.2065,
+          0.1996,
+          0.1988,
+          0.1783
+        ],
+        "highs": [
+          10.6489,
+          12.1127,
+          10.3818,
+          11.7376,
+          11.5494
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7087,
+        "native": 0.1988,
+        "highs": 11.5494
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.11634575993445309
+    },
+    {
+      "case": 14,
+      "start_hour": 6189,
+      "date": "2007-08-31T14:00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 2.2361000000000004,
+        "prefix": 2.236100076324045,
+        "native": 2.236100076324045
+      },
+      "max_objective_error_kw": 7.632404441793028e-08,
+      "max_constraint_residual": 3.552713678800501e-15,
+      "timings_ms": {
+        "prefix": [
+          1.2976,
+          1.3266,
+          1.2571,
+          1.2996,
+          1.304
+        ],
+        "native": [
+          0.2009,
+          0.1721,
+          0.2094,
+          0.1752,
+          0.2173
+        ],
+        "highs": [
+          12.1774,
+          12.1331,
+          11.6197,
+          12.0471,
+          12.479
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.2996,
+        "native": 0.2009,
+        "highs": 12.1331
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.15458602646968297
+    },
+    {
+      "case": 15,
+      "start_hour": 6189,
+      "date": "2007-08-31T14:00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "prefix": 1.1569507871951148,
+        "highs": 1.1569507019505525,
+        "native": 1.1569507871951148
+      },
+      "max_objective_error_kw": 8.524456229785926e-08,
+      "max_constraint_residual": 6.661338147750939e-15,
+      "timings_ms": {
+        "prefix": [
+          1.0095,
+          1.9272,
+          1.919,
+          1.6733,
+          1.8958
+        ],
+        "native": [
+          0.2002,
+          0.1986,
+          0.198,
+          0.2381,
+          0.1872
+        ],
+        "highs": [
+          14.6908,
+          15.8612,
+          16.0698,
+          16.6416,
+          15.2397
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.8958,
+        "native": 0.1986,
+        "highs": 15.8612
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10475788585293808
+    },
+    {
+      "case": 16,
+      "start_hour": 14374,
+      "date": "2008-08-06T15:00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 0.2445666666666666,
+        "native": 0.24456669815350235,
+        "prefix": 0.24456669815350235
+      },
+      "max_objective_error_kw": 3.148683574982769e-08,
+      "max_constraint_residual": 2.7755575615628914e-16,
+      "timings_ms": {
+        "prefix": [
+          1.4238,
+          1.4756,
+          1.4978,
+          1.9012,
+          1.4992
+        ],
+        "native": [
+          0.1177,
+          0.1937,
+          0.2099,
+          0.2,
+          0.202
+        ],
+        "highs": [
+          16.3468,
+          18.2108,
+          15.5904,
+          14.3311,
+          16.5372
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4978,
+        "native": 0.2,
+        "highs": 16.3468
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1335291761249833
+    },
+    {
+      "case": 17,
+      "start_hour": 14374,
+      "date": "2008-08-06T15:00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "prefix": 0.231413097150064,
+        "native": 0.231413097150064,
+        "highs": 0.23141306484765226
+      },
+      "max_objective_error_kw": 3.230241174545512e-08,
+      "max_constraint_residual": 9.327174449458298e-15,
+      "timings_ms": {
+        "prefix": [
+          2.0458,
+          1.9265,
+          2.0946,
+          1.99,
+          1.9176
+        ],
+        "native": [
+          0.2841,
+          0.2217,
+          0.2216,
+          0.2258,
+          0.1871
+        ],
+        "highs": [
+          27.6417,
+          27.0335,
+          24.7258,
+          25.478,
+          24.6545
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.99,
+        "native": 0.2217,
+        "highs": 25.478
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1114070351758794
+    },
+    {
+      "case": 18,
+      "start_hour": 28864,
+      "date": "2010-04-02T09:00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "prefix": 2.1991000830189797,
+        "native": 2.1991000830189797,
+        "highs": 2.1991000000000014
+      },
+      "max_objective_error_kw": 8.301897835849559e-08,
+      "max_constraint_residual": 7.105427357601002e-15,
+      "timings_ms": {
+        "prefix": [
+          1.1959,
+          1.1967,
+          1.183,
+          1.1514,
+          1.3583
+        ],
+        "native": [
+          0.2042,
+          0.2007,
+          0.1988,
+          0.1721,
+          0.2079
+        ],
+        "highs": [
+          11.8348,
+          11.7155,
+          11.9126,
+          11.2268,
+          11.5358
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.1959,
+        "native": 0.2007,
+        "highs": 11.7155
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.16782339660506732
+    },
+    {
+      "case": 19,
+      "start_hour": 28864,
+      "date": "2010-04-02T09:00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 1.2354974284985567,
+        "highs": 1.2354973613259657,
+        "prefix": 1.2354974284985567
+      },
+      "max_objective_error_kw": 6.717259104505047e-08,
+      "max_constraint_residual": 1.0658141036401503e-14,
+      "timings_ms": {
+        "prefix": [
+          1.9489,
+          2.5975,
+          1.6352,
+          1.7162,
+          1.9932
+        ],
+        "native": [
+          0.2049,
+          0.2006,
+          0.1152,
+          0.2115,
+          0.2116
+        ],
+        "highs": [
+          17.7914,
+          18.1324,
+          17.6283,
+          17.0382,
+          18.2693
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.9489,
+        "native": 0.2049,
+        "highs": 17.7914
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10513623069423778
+    },
+    {
+      "case": 20,
+      "start_hour": 25923,
+      "date": "2009-11-30T20:00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "native": 3.0561334362084716,
+        "prefix": 3.0561334362084716,
+        "highs": 3.056133333333333
+      },
+      "max_objective_error_kw": 1.0287513863005415e-07,
+      "max_constraint_residual": 3.9968028886505635e-15,
+      "timings_ms": {
+        "prefix": [
+          2.0082,
+          1.9877,
+          1.9655,
+          1.8697,
+          1.887
+        ],
+        "native": [
+          0.2047,
+          0.2211,
+          0.2002,
+          0.2018,
+          0.2041
+        ],
+        "highs": [
+          11.5892,
+          12.0682,
+          11.8416,
+          12.3084,
+          10.2238
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.9655,
+        "native": 0.2041,
+        "highs": 11.8416
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10384126176545408
+    },
+    {
+      "case": 21,
+      "start_hour": 25923,
+      "date": "2009-11-30T20:00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 1.9049709330181321,
+        "highs": 1.904970833333333,
+        "prefix": 1.9049709330181321
+      },
+      "max_objective_error_kw": 9.968479908195604e-08,
+      "max_constraint_residual": 7.327471962526033e-15,
+      "timings_ms": {
+        "prefix": [
+          2.094,
+          2.1176,
+          2.0977,
+          1.9246,
+          1.9394
+        ],
+        "native": [
+          0.216,
+          0.2311,
+          0.1123,
+          0.0908,
+          0.1982
+        ],
+        "highs": [
+          14.4022,
+          13.8485,
+          15.2362,
+          14.2575,
+          15.3138
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.094,
+        "native": 0.1982,
+        "highs": 14.4022
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.09465138490926457
+    },
+    {
+      "case": 22,
+      "start_hour": 22860,
+      "date": "2009-07-26T05:00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 1.9812333333333352,
+        "prefix": 1.9812333982973356,
+        "native": 1.9812333982973356
+      },
+      "max_objective_error_kw": 6.496400040134631e-08,
+      "max_constraint_residual": 3.1086244689504383e-15,
+      "timings_ms": {
+        "prefix": [
+          1.4598,
+          1.4435,
+          1.4128,
+          1.5715,
+          1.4163
+        ],
+        "native": [
+          0.2064,
+          0.203,
+          0.1848,
+          0.2025,
+          0.2268
+        ],
+        "highs": [
+          10.4906,
+          11.1929,
+          10.5024,
+          10.5917,
+          10.5676
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4435,
+        "native": 0.203,
+        "highs": 10.5676
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.14063041219258746
+    },
+    {
+      "case": 23,
+      "start_hour": 22860,
+      "date": "2009-07-26T05:00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 0.574857900826787,
+        "prefix": 0.574857900826787,
+        "highs": 0.5748578398863089
+      },
+      "max_objective_error_kw": 6.0940478108229e-08,
+      "max_constraint_residual": 1.251776460264864e-14,
+      "timings_ms": {
+        "prefix": [
+          1.7704,
+          1.5819,
+          1.8953,
+          1.6779,
+          1.1979
+        ],
+        "native": [
+          0.3359,
+          0.2093,
+          0.2037,
+          0.2126,
+          0.1041
+        ],
+        "highs": [
+          19.9182,
+          19.9303,
+          19.8884,
+          19.1004,
+          18.646
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6779,
+        "native": 0.2093,
+        "highs": 19.8884
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1247392574050897
+    },
+    {
+      "case": 24,
+      "start_hour": 15271,
+      "date": "2008-09-13T00:00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 3.9606833333333347,
+        "native": 3.960683462320274,
+        "prefix": 3.960683462320274
+      },
+      "max_objective_error_kw": 1.2898693935170513e-07,
+      "max_constraint_residual": 4.796163466380676e-14,
+      "timings_ms": {
+        "prefix": [
+          2.7008,
+          2.8513,
+          2.7124,
+          2.8913,
+          2.498
+        ],
+        "native": [
+          0.3425,
+          0.324,
+          0.4537,
+          0.3395,
+          0.327
+        ],
+        "highs": [
+          36.7092,
+          36.401,
+          40.5338,
+          40.9351,
+          38.9968
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.7124,
+        "native": 0.3395,
+        "highs": 38.9968
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1251659047338151
+    },
+    {
+      "case": 25,
+      "start_hour": 15271,
+      "date": "2008-09-13T00:00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "prefix": 2.133717902148769,
+        "native": 2.133717902148769,
+        "highs": 2.133717803190739
+      },
+      "max_objective_error_kw": 9.895802977055723e-08,
+      "max_constraint_residual": 5.284661597215745e-14,
+      "timings_ms": {
+        "prefix": [
+          2.3598,
+          2.7602,
+          2.7166,
+          2.2747,
+          1.9491
+        ],
+        "native": [
+          0.3419,
+          0.3656,
+          0.3534,
+          0.166,
+          0.3494
+        ],
+        "highs": [
+          46.4298,
+          47.8473,
+          47.5055,
+          47.0976,
+          47.6269
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.3598,
+        "native": 0.3494,
+        "highs": 47.5055
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1480633952029833
+    },
+    {
+      "case": 26,
+      "start_hour": 11277,
+      "date": "2008-03-30T14:00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "prefix": 4.671300150164811,
+        "native": 4.671300150164811,
+        "highs": 4.671299999999998
+      },
+      "max_objective_error_kw": 1.501648130286526e-07,
+      "max_constraint_residual": 2.220446049250313e-16,
+      "timings_ms": {
+        "prefix": [
+          1.801,
+          1.7932,
+          1.7741,
+          1.7997,
+          1.7843
+        ],
+        "native": [
+          0.4776,
+          0.3356,
+          0.307,
+          0.311,
+          0.3143
+        ],
+        "highs": [
+          37.1995,
+          37.0541,
+          36.7705,
+          38.0722,
+          36.8131
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7932,
+        "native": 0.3143,
+        "highs": 37.0541
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1752732545170645
+    },
+    {
+      "case": 27,
+      "start_hour": 11277,
+      "date": "2008-03-30T14:00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "prefix": 2.671300139133482,
+        "native": 2.671300139133482,
+        "highs": 2.671299999999998
+      },
+      "max_objective_error_kw": 1.3913348428928884e-07,
+      "max_constraint_residual": 9.50350909079134e-14,
+      "timings_ms": {
+        "prefix": [
+          1.5569,
+          3.4066,
+          2.1439,
+          1.9281,
+          1.8652
+        ],
+        "native": [
+          0.3128,
+          0.3872,
+          0.3138,
+          0.3178,
+          0.3303
+        ],
+        "highs": [
+          41.3738,
+          42.5303,
+          41.3668,
+          42.1857,
+          43.3795
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.9281,
+        "native": 0.3178,
+        "highs": 42.1857
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.16482547585706137
+    },
+    {
+      "case": 28,
+      "start_hour": 2454,
+      "date": "2007-03-28T23:00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "prefix": 4.1610667975167415,
+        "highs": 4.1610666666666685,
+        "native": 4.1610667975167415
+      },
+      "max_objective_error_kw": 1.3085007299906692e-07,
+      "max_constraint_residual": 5.329070518200751e-15,
+      "timings_ms": {
+        "prefix": [
+          1.7404,
+          1.8065,
+          1.6945,
+          1.8189,
+          1.3987
+        ],
+        "native": [
+          0.2691,
+          0.2842,
+          0.1852,
+          0.2758,
+          0.2674
+        ],
+        "highs": [
+          42.081,
+          40.235,
+          44.3332,
+          43.0469,
+          49.5773
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7404,
+        "native": 0.2691,
+        "highs": 43.0469
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1546196276717996
+    },
+    {
+      "case": 29,
+      "start_hour": 2454,
+      "date": "2007-03-28T23:00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 2.234891543223458,
+        "highs": 2.2348914040003116,
+        "prefix": 2.234891543223458
+      },
+      "max_objective_error_kw": 1.3922314634484678e-07,
+      "max_constraint_residual": 5.81756864903582e-14,
+      "timings_ms": {
+        "prefix": [
+          2.5399,
+          2.3205,
+          2.5071,
+          2.7258,
+          2.5865
+        ],
+        "native": [
+          0.313,
+          0.283,
+          0.2486,
+          0.2653,
+          0.1415
+        ],
+        "highs": [
+          47.6933,
+          43.4261,
+          45.3815,
+          46.0731,
+          43.4143
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5399,
+        "native": 0.2653,
+        "highs": 45.3815
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.10445293121776447
+    },
+    {
+      "case": 30,
+      "start_hour": 10410,
+      "date": "2008-02-23T11:00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 4.014166666666667,
+        "native": 4.014166795814791,
+        "prefix": 4.014166795814791
+      },
+      "max_objective_error_kw": 1.2914812419495547e-07,
+      "max_constraint_residual": 4.796163466380676e-14,
+      "timings_ms": {
+        "prefix": [
+          1.8055,
+          1.7927,
+          1.9039,
+          1.782,
+          1.7711
+        ],
+        "native": [
+          0.184,
+          0.3304,
+          0.2877,
+          0.3097,
+          0.313
+        ],
+        "highs": [
+          37.0358,
+          36.2237,
+          36.7871,
+          36.2283,
+          38.9845
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7927,
+        "native": 0.3097,
+        "highs": 36.7871
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.17275617783231995
+    },
+    {
+      "case": 31,
+      "start_hour": 10410,
+      "date": "2008-02-23T11:00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "highs": 2.014166666666667,
+        "native": 2.0141667788274678,
+        "prefix": 2.0141667788274678
+      },
+      "max_objective_error_kw": 1.1216080064713196e-07,
+      "max_constraint_residual": 5.906386491005833e-14,
+      "timings_ms": {
+        "prefix": [
+          1.6349,
+          1.6536,
+          1.5784,
+          1.8232,
+          1.5393
+        ],
+        "native": [
+          0.3137,
+          0.3182,
+          0.3054,
+          0.3201,
+          0.1477
+        ],
+        "highs": [
+          49.0729,
+          49.8701,
+          48.9268,
+          49.7177,
+          45.8966
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6349,
+        "native": 0.3137,
+        "highs": 49.0729
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1918771790323567
+    },
+    {
+      "case": 32,
+      "start_hour": 29132,
+      "date": "2010-04-13T13:00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "highs": 2.7739,
+        "prefix": 2.7739000829345413,
+        "native": 2.7739000829345413
+      },
+      "max_objective_error_kw": 8.293454145658075e-08,
+      "max_constraint_residual": 2.7533531010703882e-14,
+      "timings_ms": {
+        "prefix": [
+          1.9145,
+          1.4942,
+          1.7507,
+          2.0858,
+          1.7888
+        ],
+        "native": [
+          0.3084,
+          0.2966,
+          0.3023,
+          0.3121,
+          0.3068
+        ],
+        "highs": [
+          35.6741,
+          37.239,
+          37.256,
+          33.3656,
+          35.1259
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7888,
+        "native": 0.3068,
+        "highs": 35.6741
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.17151162790697677
+    },
+    {
+      "case": 33,
+      "start_hour": 29132,
+      "date": "2010-04-13T13:00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "native": 1.6246600916928475,
+        "prefix": 1.6246600916928475,
+        "highs": 1.6246600000000002
+      },
+      "max_objective_error_kw": 9.1692847314917e-08,
+      "max_constraint_residual": 2.930988785010413e-14,
+      "timings_ms": {
+        "prefix": [
+          2.772,
+          2.7157,
+          2.8429,
+          2.8542,
+          2.9309
+        ],
+        "native": [
+          0.327,
+          0.3085,
+          0.3263,
+          0.2845,
+          0.3206
+        ],
+        "highs": [
+          51.4819,
+          51.8613,
+          51.9626,
+          49.0758,
+          50.0634
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.8429,
+        "native": 0.3206,
+        "highs": 51.4819
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.11277216926377993
+    },
+    {
+      "case": 34,
+      "start_hour": 3254,
+      "date": "2007-05-01T07:00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "peaks_kw": {
+        "prefix": 3.719133447858893,
+        "native": 3.719133447858893,
+        "highs": 3.7191333333333345
+      },
+      "max_objective_error_kw": 1.1452555837010436e-07,
+      "max_constraint_residual": 5.3290705182007514e-14,
+      "timings_ms": {
+        "prefix": [
+          1.9925,
+          2.2254,
+          3.52,
+          2.371,
+          1.998
+        ],
+        "native": [
+          0.2916,
+          0.2918,
+          0.2968,
+          0.2813,
+          0.3008
+        ],
+        "highs": [
+          33.3788,
+          43.1309,
+          37.4543,
+          38.3247,
+          34.4709
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.2254,
+        "native": 0.2918,
+        "highs": 37.4543
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1311224948323897
+    },
+    {
+      "case": 35,
+      "start_hour": 3254,
+      "date": "2007-05-01T07:00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "peaks_kw": {
+        "prefix": 1.75787073248794,
+        "highs": 1.7578706303122105,
+        "native": 1.75787073248794
+      },
+      "max_objective_error_kw": 1.021757294328296e-07,
+      "max_constraint_residual": 2.930988785010413e-14,
+      "timings_ms": {
+        "prefix": [
+          2.45,
+          2.7163,
+          1.9782,
+          2.5953,
+          2.4237
+        ],
+        "native": [
+          0.3342,
+          0.3178,
+          0.3041,
+          0.329,
+          0.3211
+        ],
+        "highs": [
+          48.2274,
+          47.4606,
+          45.0643,
+          46.7913,
+          46.7851
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.45,
+        "native": 0.3211,
+        "highs": 46.7913
+      },
+      "fastest_reference": "native",
+      "speed_ratio": 0.1310612244897959
+    }
+  ]
+}

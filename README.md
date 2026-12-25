@@ -131,6 +131,16 @@ Follow the study's reproduction instructions; exact source and model digests are
 
 [GIF](docs/r014-storage-cap.gif) ? [MP4](docs/r014-storage-cap.mp4)
 
+## R015 ? Independent storage solver validation against a native reference
+
+36 offline cases on a separate measured household dataset (UCI), 540 timed calls, and 108 saved schedules independently audited. All objective and constraint checks passed. The R014 NumPy method did not retain its speed advantage against an optimized Rust scalar implementation: the pooled 168/720-hour median fastest-reference/NumPy ratio was 0.1311x. R015 fails its advancement gate. This is a restricted offline numerical comparison, not a new storage algorithm or operational energy claim. [Protocol](R015-native-storage-validation/protocol.md) ? [Decision](R015-native-storage-validation/decision.md) ? [Results](R015-native-storage-validation/results.json) ? [Audit](R015-native-storage-validation/audit.json).
+
+![R015 measured native-reference timing ratios](docs/r015-native.png)
+
+[GIF](docs/r015-native.gif) ? [MP4](docs/r015-native.mp4)
+
+See the R015 decision for source attribution, native compilation and reproducibility instructions. The original source and compiled binary are deliberately not tracked.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.

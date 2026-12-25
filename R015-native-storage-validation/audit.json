@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "saved_schedules_checked": 108,
+  "schedule_hours_checked": 32832,
+  "source_hours_checked": 5448,
+  "scope": "independent selected minute aggregation, source alignment, original constraint checks, objective agreement and timing aggregation; not independent timing repetition",
+  "schedule_sha256": "a700c5a0f285d90a08521219be0f75aa2d564b6ecf04a647c3921b97af0921ca"
+}
