@@ -41,3 +41,7 @@ R017 is complete and independently audited. None of the six methods met all prer
 
 ## R018 independent regional calibration
 R018 complete / HOLD. Five Australian regional demand series, 6,018 test days and 2,022,048 independently audited half-hour bounds. Candidate meets coverage eligibility, but normalized margin 17.13% larger than best eligible fixed-scale feedback. Preserve eligibility amendment and initial failed run; no new algorithm or operational claim. Avoid further tuning on this holdout. Check actual private work queue and current files before new work.
+
+
+## R018 fresh-copy reproduction
+Completed: exact parsed JSON match, independent audit of 2,022,048 bounds, 62.219 seconds. Do not repeat this completed job. The scientific decision remains HOLD. Next choose a distinct high-impact question; preserve all study records.

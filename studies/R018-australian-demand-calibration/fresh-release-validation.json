@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "verified": true,
+  "study": "R018",
+  "archive_commit": "cf8635a491390d4a5f632a3277bfb44dda1ec788",
+  "exact_parsed_json_match": true,
+  "independent_audit": true,
+  "half_hour_envelopes_checked": 2022048,
+  "elapsed_seconds": 62.219,
+  "scope": "fresh archive copy with exact source and existing Python environment; no new scientific data or production certification"
+}

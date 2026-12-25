@@ -20,7 +20,7 @@ Open scientific and engineering experiments, with reproducible code, explicit ev
   <img src="docs/r015-native.png" alt="R015 performance comparison with compiled native reference" width="49%">
 </p>
 
-**Evidence, not marketing:** R014 passed its restricted benchmark, but R015 found a substantially faster compiled baseline. R016 passed its modeled reserve gate; reduced charging reflects lower surplus terminal state of charge, not established real electricity savings. R017 tested the reserve planner with chronologically calibrated demand envelopes: none of six methods met all coverage requirements. None of these studies establishes a novel algorithm or production-ready controller.
+**Evidence, not marketing:** R014 passed its restricted benchmark, but R015 found a substantially faster compiled baseline. R016 passed its modeled reserve gate; reduced charging reflects lower surplus terminal state of charge, not established real electricity savings. R017 tested the reserve planner with chronologically calibrated demand envelopes: none of six methods met all coverage requirements. R018's regional-demand experiment also reproduced its archived numerical results exactly; [validation](studies/R018-australian-demand-calibration/fresh-release-validation.json). None of these studies establishes a novel algorithm or production-ready controller.
 
 ## Research programme
 
