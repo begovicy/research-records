@@ -47,6 +47,15 @@ R006 structural matrix acquisition failed; see [access record](R006-real-structu
 
 [GIF](docs/r007-speed.gif) ? [MP4](docs/r007-speed.mp4)
 
+## R008/R008b ? Exact vector retrieval diagnostic
+The initial eligibility gate failed (7,881 complete training windows instead of 8,192). R008b reduced the database to 7,680 before measuring retrieval. On 256 held-out Beijing pollutant windows, three quantization methods passed 5,898,240 interval checks and 1,536 top-k ranking checks. Block residual metadata did not beat the near-equal-budget 5-bit scalar reference: median exact rereads were 420 versus 126 (k=10), and 838.5 versus 390.5 (k=100). This is not a latency, memory or production ANN benchmark. [Initial decision](R008-certified-vector-retrieval/decision.md) ? [Amended protocol](R008b-certified-vector-retrieval/protocol.md) ? [Results](R008b-certified-vector-retrieval/results.json) ? [Decision](R008b-certified-vector-retrieval/decision.md).
+
+![R008b actual reread counts](docs/r008b-reads.png)
+
+[GIF](docs/r008b-reads.gif) ? [MP4](docs/r008b-reads.mp4)
+
+Reproduce: use the original R002/source.zip archive and run python R008b-certified-vector-retrieval/experiment.py with one BLAS thread. The archived code accepts the R002 path; only its data-path fallback differs from the original experiment.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.
