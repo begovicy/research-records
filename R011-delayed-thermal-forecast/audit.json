@@ -1,0 +1,7 @@
+{
+  "verified": true,
+  "forecast_origins": 23540,
+  "predictions_checked": 188320,
+  "scope": "independent source target alignment, baseline persistence/seasonal predictions and error aggregation; not independent implementation of online ridge or shrinkage",
+  "predictions_sha256": "4ebd1f9dd55775f26ff494d1c21c25b019e1e121aba172bd27121c296ef3a516"
+}

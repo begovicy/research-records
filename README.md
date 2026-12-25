@@ -70,6 +70,15 @@ Run python R009-forecast-uncertainty/experiment.py followed by python R009-forec
 
 See [CONTINUE.md](CONTINUE.md) for the public research handoff. Negative results and incomplete studies are retained rather than replaced with unsupported success claims.
 
+## R011 ? Causal delayed-feedback thermal forecasting
+Two ETT transformer time series, 23,540 forecast origins and eight local methods. The residual-shrinkage candidate lost to the best baseline in all four cases. Independent target/metric audit checked 188,320 predictions; exact results reproduced. [Protocol](R011-delayed-thermal-forecast/protocol.md) ? [Decision](R011-delayed-thermal-forecast/decision.md) ? [Results](R011-delayed-thermal-forecast/results.json) ? [Audit](R011-delayed-thermal-forecast/audit.json).
+
+![R011 measured MAE ratios](docs/r011-mae.png)
+
+[GIF](docs/r011-mae.gif) ? [MP4](docs/r011-mae.mp4)
+
+Fetch the original data using the experiment's sources.json and run experiment.py followed by audit.py, as documented. Not a deployed safety or energy-efficiency technology.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.
