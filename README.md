@@ -2,6 +2,20 @@
 
 Reproducible records of exploratory investigations, including negative findings. These are not released technologies, peer-reviewed papers, or claims of original inventions. No candidate has met the applicable advancement gate. This repository is prepared separately from the earlier portfolio.
 
+## Quick start ? verify the archived data-free experiments
+
+Use Python 3.11 and an isolated environment. No data downloads, external APIs or account credentials are needed after installing the pinned dependency.
+
+\`\`\`sh
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python verify_release.py
+\`\`\`
+
+The verifier reruns R003 and R004 in temporary copies, compares their full parsed JSON results against the archive, and runs the independent R003 audit. The original files remain unchanged. This is a reproduction check, not a scientific success gate: both studies have negative results. Exact numerical reproduction was tested on Windows with Python 3.11.9 and NumPy 2.4.6; other platforms have not been verified. Individual real-data studies require the downloads and optional dependencies documented in their own protocols. No claim of a fully installable production product.
+
 ## R001 — Decision-preserving observation refresh
 
 600 synthetic cases and 2,400 certificate checks. The proposed lookahead rule did not materially reduce cost compared with pairwise greedy selection. See [protocol](R001/protocol.md), [implementation](R001/experiment.py), [results](R001/results.json), and [decision](R001/decision.md).
