@@ -1,0 +1,52 @@
+{
+  "verified": true,
+  "rows_checked": 204315,
+  "intervals_checked": 1430205,
+  "groups": 144,
+  "scope": "independent target alignment, missing-pair eligibility, regime/season reconstruction and metric recomputation; not independent recreation of online algorithm",
+  "interval_file_sha256": "8fca4bac341c439b26918290080c429d8bfea8b700f22715a3348357f351aa94",
+  "methods": [
+    {
+      "method": "fixed",
+      "coverage": 0.9304701074321513,
+      "group_min": 0.7038961038961039,
+      "score": 86.10948388517731
+    },
+    {
+      "method": "rolling_raw",
+      "coverage": 0.9016322834838362,
+      "group_min": 0.7340225563909775,
+      "score": 82.947468369919
+    },
+    {
+      "method": "rolling_norm",
+      "coverage": 0.8998409318943787,
+      "group_min": 0.8412083656080558,
+      "score": 75.36614896132093
+    },
+    {
+      "method": "rolling_group",
+      "coverage": 0.9020434133568265,
+      "group_min": 0.8761904761904762,
+      "score": 75.56682577729842
+    },
+    {
+      "method": "aci_station",
+      "coverage": 0.9000024472016249,
+      "group_min": 0.8380716934487021,
+      "score": 74.92694777224884
+    },
+    {
+      "method": "aci_group",
+      "coverage": 0.9001345960893719,
+      "group_min": 0.8876190476190476,
+      "score": 76.18208900602482
+    },
+    {
+      "method": "shrink_aci",
+      "coverage": 0.9000318136211243,
+      "group_min": 0.8909853249475891,
+      "score": 75.27591430077875
+    }
+  ]
+}

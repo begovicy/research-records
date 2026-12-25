@@ -1,0 +1,146 @@
+{
+  "source_sha256": "d1b9261c54132f04c374f762f1e5e512af19f95c95fd6bfa1e8ac7e927e3b0b8",
+  "numpy": "2.4.6",
+  "sites": [
+    "Aotizhongxin",
+    "Changping",
+    "Dingling",
+    "Dongsi",
+    "Guanyuan",
+    "Gucheng",
+    "Huairou",
+    "Nongzhanguan",
+    "Shunyi",
+    "Tiantan",
+    "Wanliu",
+    "Wanshouxigong"
+  ],
+  "predictions": 204315,
+  "method_count": 7,
+  "evaluated_groups": 144,
+  "prefix_invariance": true,
+  "stats": {
+    "fixed": {
+      "coverage": 0.9304701074321513,
+      "mean_width": 49.899876171597775,
+      "mean_score": 86.10948388517731,
+      "group_p10": 0.8380524617435727,
+      "group_min": 0.7038961038961039,
+      "eligible": false,
+      "year_coverage": [
+        0.9323835058809715,
+        0.928555341212875
+      ],
+      "regime_coverage": [
+        0.9902678452985372,
+        0.9413839931508872,
+        0.8242618550551745
+      ]
+    },
+    "rolling_raw": {
+      "coverage": 0.9016322834838363,
+      "mean_width": 42.70778944277219,
+      "mean_score": 82.947468369919,
+      "group_p10": 0.7740883855908145,
+      "group_min": 0.7340225563909775,
+      "eligible": false,
+      "year_coverage": [
+        0.9033504902440457,
+        0.8999128484836615
+      ],
+      "regime_coverage": [
+        0.978521725497763,
+        0.8965695391609837,
+        0.7891813301521026
+      ]
+    },
+    "rolling_norm": {
+      "coverage": 0.8998409318943787,
+      "mean_width": 41.36114465252765,
+      "mean_score": 75.36614896132093,
+      "group_p10": 0.8606302334681101,
+      "group_min": 0.8412083656080558,
+      "eligible": true,
+      "year_coverage": [
+        0.9000626259858701,
+        0.8996190793274644
+      ],
+      "regime_coverage": [
+        0.9239517130763015,
+        0.8914327045139196,
+        0.8731919176856546
+      ]
+    },
+    "rolling_group": {
+      "coverage": 0.9020434133568265,
+      "mean_width": 45.34169519134941,
+      "mean_score": 75.56682577729842,
+      "group_p10": 0.8932179087645812,
+      "group_min": 0.8761904761904762,
+      "eligible": true,
+      "year_coverage": [
+        0.9016869874943735,
+        0.90240009400613
+      ],
+      "regime_coverage": [
+        0.9036191073431338,
+        0.9022672925338765,
+        0.8993252311362958
+      ]
+    },
+    "aci_station": {
+      "coverage": 0.9000024472016249,
+      "mean_width": 42.68540198181633,
+      "mean_score": 74.92694777224884,
+      "group_p10": 0.8613323032148698,
+      "group_min": 0.8380716934487021,
+      "eligible": true,
+      "year_coverage": [
+        0.899544004540384,
+        0.9004612175752293
+      ],
+      "regime_coverage": [
+        0.9216483158669094,
+        0.8913884214566173,
+        0.8774232031017
+      ]
+    },
+    "aci_group": {
+      "coverage": 0.9001345960893719,
+      "mean_width": 46.50362819806628,
+      "mean_score": 76.18208900602482,
+      "group_p10": 0.894746456641126,
+      "group_min": 0.8876190476190476,
+      "eligible": true,
+      "year_coverage": [
+        0.8998962757109028,
+        0.9003730868283703
+      ],
+      "regime_coverage": [
+        0.9000615043233922,
+        0.899920290496856,
+        0.9005181926632866
+      ]
+    },
+    "shrink_aci": {
+      "coverage": 0.9000318136211243,
+      "mean_width": 45.30868967550118,
+      "mean_score": 75.27591430077875,
+      "group_p10": 0.8945964947152025,
+      "group_min": 0.8909853249475891,
+      "eligible": true,
+      "year_coverage": [
+        0.8993776542654167,
+        0.9006864405949805
+      ],
+      "regime_coverage": [
+        0.8998082512270715,
+        0.899979334573259,
+        0.9004436325678496
+      ]
+    }
+  },
+  "best_eligible_baseline": "aci_station",
+  "score_reduction": -0.004657423515911141,
+  "gate_pass": false
+}

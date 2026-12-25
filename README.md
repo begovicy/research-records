@@ -56,6 +56,16 @@ The initial eligibility gate failed (7,881 complete training windows instead of 
 
 Reproduce: use the original R002/source.zip archive and run python R008b-certified-vector-retrieval/experiment.py with one BLAS thread. The archived code accepts the R002 path; only its data-path fallback differs from the original experiment.
 
+## R009 ? Causal uncertainty calibration on real environmental observations
+
+204,315 historical next-hour predictions, seven methods and 144 evaluation groups. Fixed intervals reached 93.05% pooled coverage but just 70.39% in the worst group. The proposed shrinkage variant reaches 89.10% in the worst group, but its mean interval score is 0.466% worse than the best eligible baseline. The gate failed. This is descriptive historical replay, not a coverage guarantee or new conformal algorithm. [Protocol](R009-forecast-uncertainty/protocol.md) ? [Decision](R009-forecast-uncertainty/decision.md) ? [Results](R009-forecast-uncertainty/results.json) ? [Audit](R009-forecast-uncertainty/audit.json).
+
+![R009 measured coverage and interval score](docs/r009-coverage.png)
+
+[GIF](docs/r009-coverage.gif) ? [MP4](docs/r009-coverage.mp4)
+
+Run python R009-forecast-uncertainty/experiment.py followed by python R009-forecast-uncertainty/audit.py using the original R002/source.zip. Regenerate interval arrays locally; raw source and interval arrays are not tracked.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.
