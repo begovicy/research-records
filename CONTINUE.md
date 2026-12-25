@@ -25,3 +25,7 @@ R014 passed its predeclared specialized implementation gate; see protocol, audit
 
 ## R015 independent validation
 R014 passed its original restricted gate. R015 confirms numerical agreement on independent household data but fails its speed gate against a compiled Rust scalar baseline. Do not describe R014 as faster than optimized native code. See the R015 protocol, results, audit and decision. Future work should focus on a meaningful new capability or independently justified stronger performance question rather than repeatedly tuning this holdout. Keep original datasets and generated arrays local.
+
+
+## R016 bounded reserve policy
+R016 completed and passed its restricted numerical and charge-reduction gate. The standalone standard-library CSV prototype, 8 unit tests, source-linked replay and audit are archived. It uses previously verified R015 windows with simulated envelopes; the charge reduction versus maximal-SOC greedy is explained by surplus final SOC, not physical efficiency. No novel algorithm, field saving or product safety claim. Continue with independent prediction envelopes and stronger equal-terminal-state/value-adjusted references, or a different consequential question. Do not tune the archived R016 comparisons after evaluation.

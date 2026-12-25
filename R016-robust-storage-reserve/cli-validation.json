@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "unit_tests": 8,
+  "environment": "existing isolated Python 3.11 venv; solver imports only standard library",
+  "cli_example": true,
+  "overwrite_refused": true,
+  "output_unchanged": true,
+  "example_cap_kw": 2.3143941022912218,
+  "example_output_sha256": "24e9097d4a633e4e9ff1d095f42d2af952bf3c5e47bf45bfc02c033abb27bbf6",
+  "standard_library_only_smoke_test": true
+}

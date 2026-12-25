@@ -141,6 +141,14 @@ Follow the study's reproduction instructions; exact source and model digests are
 
 See the R015 decision for source attribution, native compilation and reproducibility instructions. The original source and compiled binary are deliberately not tracked.
 
+## R016 ? Robust peak-cap reserve replay
+
+36 previously verified measured household windows with artificial demand envelopes; 216 scenarios, 432 causal schedules, 131,328 schedule-hour checks and 252 LP references. The restricted numerical gate passed: median modeled charging reduction 23.51% versus maximal-SOC greedy (180 non-upper traces). The reduction is explained by lower surplus terminal SOC, not physical efficiency; both policies meet the same minimum terminal SOC. No real forecast accuracy, cost savings, deployment or algorithmic novelty is established. [Runnable standard-library prototype](R016-robust-storage-reserve/README.md) ? [Protocol](R016-robust-storage-reserve/protocol.md) ? [Decision](R016-robust-storage-reserve/decision.md) ? [Results](R016-robust-storage-reserve/results.json) ? [Audit](R016-robust-storage-reserve/audit.json).
+
+![R016 measured modeled charging comparison](docs/r016-reserve.png)
+
+[GIF](docs/r016-reserve.gif) ? [MP4](docs/r016-reserve.mp4)
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.

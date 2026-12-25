@@ -1,0 +1,9 @@
+{
+  "scope": "post-hoc energy balance interpretation, not a new advancement gate",
+  "rows": 216,
+  "max_charge_difference_identity_error_kwh": 1.4210854715202004e-14,
+  "candidate_total_charge_kwh": 2448.9431106561715,
+  "oracle_total_charge_kwh": 2405.341047951482,
+  "candidate_excess_vs_clairvoyant_percent": 1.812718522465806,
+  "median_excess_vs_clairvoyant_kwh": 2.220446049250313e-16
+}

@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "schedules_checked": 432,
+  "hours_checked": 131328,
+  "max_independent_constraint_residual": 2.6645352591003757e-15,
+  "source_schedule_sha256": "a700c5a0f285d90a08521219be0f75aa2d564b6ecf04a647c3921b97af0921ca",
+  "trajectory_sha256": "87815dfef24de57427a21c1afa42897a51055dcf0089536ef10a840f0b6f84da",
+  "scope": "independent trace regeneration, reserve inequalities, causal policy action checks, dynamics and aggregation; LP optima retained from experiment, not independently rerun"
+}

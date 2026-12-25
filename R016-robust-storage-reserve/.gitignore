@@ -1,0 +1,5 @@
+trajectories.npz
+*-output.json
+cli-test.json
+stdlib-test.json
+__pycache__/
