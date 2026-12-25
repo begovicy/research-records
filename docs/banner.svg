@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="310" viewBox="0 0 1280 310" role="img" aria-labelledby="title desc">
+<title id="title">BEGOVIC Research</title><desc id="desc">Open experiments and reproducible evidence.</desc>
+<rect width="1280" height="310" rx="18" fill="#101925"/>
+<path d="M55 52H1225M55 259H1225" stroke="#31465a"/>
+<path d="M55 52H165" stroke="#78d6c5" stroke-width="3"/>
+<g fill="none" stroke="#274052" stroke-width="1.5"><circle cx="1084" cy="155" r="81"/><circle cx="1084" cy="155" r="61"/><ellipse cx="1084" cy="155" rx="111" ry="30" transform="rotate(-31 1084 155)"/><path d="M963 155h242M1084 65v180"/></g>
+<circle cx="1084" cy="155" r="5" fill="#78d6c5"/><circle cx="1174" cy="103" r="4" fill="#78d6c5"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="55" y="88" font-size="17" letter-spacing="4" fill="#9db2c5">OPEN SCIENCE / ENGINEERING</text><text x="51" y="164" font-size="62" font-weight="700" letter-spacing="4" fill="#f1f6fb">BEGOVIC</text><text x="55" y="207" font-size="28" fill="#78d6c5">Research Records</text><text x="55" y="284" font-size="14" letter-spacing="2" fill="#9db2c5">HYPOTHESES  /  REPRODUCIBLE CODE  /  EVIDENCE</text></g>
+</svg>

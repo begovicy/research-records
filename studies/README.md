@@ -1,0 +1,25 @@
+# Research catalogue
+
+17 historical records. R008b is an amendment of R008. Statuses describe predeclared study gates, not commercial or scientific certification.
+
+| Record | Research question | Outcome | Evidence |
+| :--- | :--- | :--- | :--- |
+| [R001](R001/) | Decision-preserving observation refresh | Negative result | [Protocol](R001/protocol.md) ? [Decision](R001/decision.md) ? [Results](R001/results.json) |
+| [R002](R002/) | Environmental episode monitoring | Negative result | [Protocol](R002/protocol.md) ? [Decision](R002/decision.md) ? [Results](R002/results.json) ? [Audit](R002/audit.json) |
+| [R003](R003-adjoint-precision/) | Adjoint precision | Negative result | [Protocol](R003-adjoint-precision/protocol.md) ? [Decision](R003-adjoint-precision/decision.md) ? [Results](R003-adjoint-precision/results.json) ? [Audit](R003-adjoint-precision/audit.json) |
+| [R004](R004-predictive-compression-audit/) | Predictive compression | Negative result | [Protocol](R004-predictive-compression-audit/protocol.md) ? [Decision](R004-predictive-compression-audit/decision.md) ? [Results](R004-predictive-compression-audit/results.json) |
+| [R005](R005-structural-solver-audit/) | Structural solver pilot | Negative result; synthetic fallback | [Protocol](R005-structural-solver-audit/protocol.md) ? [Decision](R005-structural-solver-audit/decision.md) ? [Results](R005-structural-solver-audit/results.json) ? [Audit](R005-structural-solver-audit/audit.json) |
+| [R006](R006-real-structural-validation/) | Structural data acquisition | Source access blocked | [Access](R006-real-structural-validation/source-access.md) |
+| [R007](R007-network-laplacian/) | Network Laplacian solvers | Negative result | [Protocol](R007-network-laplacian/protocol.md) ? [Decision](R007-network-laplacian/decision.md) ? [Results](R007-network-laplacian/results.json) ? [Audit](R007-network-laplacian/audit.json) |
+| [R008](R008-certified-vector-retrieval/) | Vector retrieval eligibility | Eligibility gate failed | [Protocol](R008-certified-vector-retrieval/protocol.md) ? [Decision](R008-certified-vector-retrieval/decision.md) |
+| [R008b](R008b-certified-vector-retrieval/) | Vector retrieval bounds | Negative result | [Protocol](R008b-certified-vector-retrieval/protocol.md) ? [Decision](R008b-certified-vector-retrieval/decision.md) ? [Results](R008b-certified-vector-retrieval/results.json) ? [Audit](R008b-certified-vector-retrieval/audit.json) |
+| [R009](R009-forecast-uncertainty/) | Forecast uncertainty | Negative result | [Protocol](R009-forecast-uncertainty/protocol.md) ? [Decision](R009-forecast-uncertainty/decision.md) ? [Results](R009-forecast-uncertainty/results.json) ? [Audit](R009-forecast-uncertainty/audit.json) |
+| [R010](R010-arithmetic-verification/) | Arithmetic consistency | Negative result | [Protocol](R010-arithmetic-verification/protocol.json) ? [Decision](R010-arithmetic-verification/decision.md) ? [Progress](R010-arithmetic-verification/progress.json) ? [Audit](R010-arithmetic-verification/audit.json) |
+| [R011](R011-delayed-thermal-forecast/) | Thermal forecasting | Negative result | [Protocol](R011-delayed-thermal-forecast/protocol.md) ? [Decision](R011-delayed-thermal-forecast/decision.md) ? [Results](R011-delayed-thermal-forecast/results.json) ? [Audit](R011-delayed-thermal-forecast/audit.json) |
+| [R012](R012-peak-reserve/) | Storage reserve trade-off | Negative primary result | [Protocol](R012-peak-reserve/protocol.md) ? [Decision](R012-peak-reserve/decision.md) ? [Results](R012-peak-reserve/results.json) ? [Audit](R012-peak-reserve/audit.json) |
+| [R013](R013-missing-load-forecast/) | Missing sensor channels | Negative result | [Protocol](R013-missing-load-forecast/protocol.md) ? [Decision](R013-missing-load-forecast/decision.md) ? [Results](R013-missing-load-forecast/results.json) ? [Audit](R013-missing-load-forecast/audit.json) |
+| [R014](R014-storage-cap-certificate/) | Offline peak-cap solver | Restricted gate passed | [Protocol](R014-storage-cap-certificate/protocol.md) ? [Decision](R014-storage-cap-certificate/decision.md) ? [Results](R014-storage-cap-certificate/results.json) ? [Audit](R014-storage-cap-certificate/audit.json) ? [Run](R014-storage-cap-certificate/README.md) |
+| [R015](R015-native-storage-validation/) | Independent native reference | Speed gate failed; accuracy passed | [Protocol](R015-native-storage-validation/protocol.md) ? [Decision](R015-native-storage-validation/decision.md) ? [Results](R015-native-storage-validation/results.json) ? [Audit](R015-native-storage-validation/audit.json) |
+| [R016](R016-robust-storage-reserve/) | Robust reserve replay | Restricted gate passed | [Protocol](R016-robust-storage-reserve/protocol.md) ? [Decision](R016-robust-storage-reserve/decision.md) ? [Results](R016-robust-storage-reserve/results.json) ? [Audit](R016-robust-storage-reserve/audit.json) ? [Run](R016-robust-storage-reserve/README.md) |
+
+[Detailed evidence and figures](../docs/RESEARCH.md) ? [Back to project](../README.md)

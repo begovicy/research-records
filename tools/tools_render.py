@@ -2,8 +2,8 @@
 from pathlib import Path
 import json,subprocess,tempfile
 from PIL import Image,ImageDraw,ImageFont
-ROOT=Path(__file__).parent
-r=json.loads((ROOT/"R002/phase_audit.json").read_text(encoding="utf-8"))["cases"]
+ROOT=Path(__file__).resolve().parent.parent
+r=json.loads((ROOT/"studies/R002/phase_audit.json").read_text(encoding="utf-8"))["cases"]
 def font(n,b=False):
     for p in (Path("C:/Windows/Fonts/"+("segoeuib.ttf" if b else "segoeui.ttf")),Path("/usr/share/fonts/truetype/dejavu/"+("DejaVuSans-Bold.ttf" if b else "DejaVuSans.ttf"))):
         if p.exists():return ImageFont.truetype(str(p),n)

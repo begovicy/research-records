@@ -29,3 +29,7 @@ R014 passed its original restricted gate. R015 confirms numerical agreement on i
 
 ## R016 bounded reserve policy
 R016 completed and passed its restricted numerical and charge-reduction gate. The standalone standard-library CSV prototype, 8 unit tests, source-linked replay and audit are archived. It uses previously verified R015 windows with simulated envelopes; the charge reduction versus maximal-SOC greedy is explained by surplus final SOC, not physical efficiency. No novel algorithm, field saving or product safety claim. Continue with independent prediction envelopes and stronger equal-terminal-state/value-adjusted references, or a different consequential question. Do not tune the archived R016 comparisons after evaluation.
+
+
+## Repository layout
+All study directories now live directly under studies/. Keep sibling study paths intact. Store new scientific records in studies/Rxxx-...; put render scripts in tools/ and figures in docs/. Update the compact root README, studies/README.md catalogue, docs/RESEARCH.md evidence and this handoff as appropriate. The local private workspace remains separate. Historical experimental protocols and results are retained without rewriting.

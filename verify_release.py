@@ -10,6 +10,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
+STUDY_ROOT = ROOT / "studies"
 STUDIES = ("R003-adjoint-precision", "R004-predictive-compression-audit")
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -29,10 +30,10 @@ def main():
             target = work / name
             target.mkdir()
             for f in ("experiment.py", "results.json"):
-                shutil.copy2(ROOT / name / f, target / f)
-        shutil.copy2(ROOT / STUDIES[0] / "audit.py", work / STUDIES[0] / "audit.py")
+                shutil.copy2(STUDY_ROOT / name / f, target / f)
+        shutil.copy2(STUDY_ROOT / STUDIES[0] / "audit.py", work / STUDIES[0] / "audit.py")
         for name in STUDIES:
-            saved = ROOT / name / "results.json"
+            saved = STUDY_ROOT / name / "results.json"
             before = hashlib.sha256(saved.read_bytes()).hexdigest()
             expected = json.loads(saved.read_text(encoding="utf-8"))
             subprocess.run([sys.executable, str(work / name / "experiment.py")],

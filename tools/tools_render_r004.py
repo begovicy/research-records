@@ -2,8 +2,8 @@
 import json, math, subprocess, tempfile
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-ROOT=Path(__file__).resolve().parent
-r=json.loads((ROOT/"R004-predictive-compression-audit/results.json").read_text())
+ROOT=Path(__file__).resolve().parent.parent
+r=json.loads((ROOT/"studies/R004-predictive-compression-audit/results.json").read_text())
 out=ROOT/"docs"
 out.mkdir(exist_ok=True)
 W,H=1200,750

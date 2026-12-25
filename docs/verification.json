@@ -1,0 +1,59 @@
+{
+  "layout_checks": {
+    "study_directories": 17,
+    "root_entries": 9,
+    "scientific_files_preserved": 120,
+    "python_syntax_checked": 45,
+    "json_files_checked": 41,
+    "local_document_links_checked": 203,
+    "broken_links": []
+  },
+  "execution_checks": {
+    "data_free_verifier": {
+      "verified": true,
+      "numpy": "2.4.6",
+      "studies": [
+        {
+          "study": "R003-adjoint-precision",
+          "exact_json_match": true,
+          "scientific_gate": false
+        },
+        {
+          "study": "R004-predictive-compression-audit",
+          "exact_json_match": true,
+          "scientific_gate": false
+        }
+      ],
+      "r003_independent_audit": true,
+      "scope": "Two synthetic, data-free studies; not the full suite or a scientific advancement gate."
+    },
+    "r014_real_load_cases": 72,
+    "r014_prototype_pass": true,
+    "r016_unit_tests": 8,
+    "r016_cli_pass": true,
+    "r016_exact_reproduction": true,
+    "r016_recomputed_lp_count": 252,
+    "r016_audit": {
+      "verified": true,
+      "schedules_checked": 432,
+      "hours_checked": 131328,
+      "max_independent_constraint_residual": 2.6645352591003757e-15,
+      "source_schedule_sha256": "a700c5a0f285d90a08521219be0f75aa2d564b6ecf04a647c3921b97af0921ca",
+      "trajectory_sha256": "87815dfef24de57427a21c1afa42897a51055dcf0089536ef10a840f0b6f84da",
+      "scope": "independent trace regeneration, reserve inequalities, causal policy action checks, dynamics and aggregation; LP optima retained from experiment, not independently rerun"
+    },
+    "r016_render": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1200,
+          "height": 750,
+          "nb_frames": "36"
+        }
+      ]
+    },
+    "scope": "Relocated repository checks using existing source inputs and isolated copies; no independent field data or production certification."
+  },
+  "banner_svg_parsed": true,
+  "note": "Validation of the restructured archive on Windows; link counts were recorded before adding this report and reusable layout checker. All historical study data and code were preserved; one study README was updated for navigation."
+}

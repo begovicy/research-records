@@ -2,8 +2,8 @@
 import json,subprocess,tempfile
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
-ROOT=Path(__file__).resolve().parent
-rows=json.loads((ROOT/"R011-delayed-thermal-forecast/results.json").read_text())["rows"]
+ROOT=Path(__file__).resolve().parent.parent
+rows=json.loads((ROOT/"studies/R011-delayed-thermal-forecast/results.json").read_text())["rows"]
 out=ROOT/"docs";out.mkdir(exist_ok=True)
 def font(n,b=False):
     try:return ImageFont.truetype("arialbd.ttf" if b else "arial.ttf",n)
