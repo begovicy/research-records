@@ -1,0 +1,135 @@
+{
+  "study": "R010",
+  "verification": "independent recursive-descent rational arithmetic parser; no model inference",
+  "verified_draws": 16,
+  "source_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "protocol_sha256": "6effd6b9aa59b861942a759e12ff2bacb03b8d5ea68e9f5efbfe2f73bdef71da",
+  "raw_output_sha256": {
+    "0806-0.json": "320a7414eacd0af7de56db638fd010453aec2270e3526dc38a5cb34e8c4ffc47",
+    "0806-1.json": "1807174ff2117d9a77f3e31cc533b2ba19dc25464dbf249688a46ac0cc62e802",
+    "0183-0.json": "b09a04a87ec9a0b6db7c872f0ccb248ba9de74aac53604389a1e36aea116125e",
+    "0183-1.json": "c3847094f7c11d6f9030b03631bd795dcbf75b9318871214252d9b9a30f8af85",
+    "0529-0.json": "dfa1030d94f371ad35f3b39ebb2fd5cbaeaac0e9f1f3f253837c6d0a264167dc",
+    "0529-1.json": "5465f9ad0ab260efd0ac3f011b5dc7439b8952211d5efe49cb860ad3cd21df48",
+    "0349-0.json": "afa4644ac6f7be30c57ab558669049948eafd27f200af066085f9f289a2d7cc2",
+    "0349-1.json": "768599543ed49bd12afcad7ab0ef12590c71e25073fd7928f584697c727b8049",
+    "0628-0.json": "ea8a68cbcdd20a51e950cc06bc9a081b3c7682b661d3e02bc8e23858ec00b0a2",
+    "0628-1.json": "0c2df60617957b0bb00b528f8d715f2011aac881be8d234eecb1f5e3037d9b81",
+    "0346-0.json": "700194bb80ac0963a946a51ae1127b861f3dc6cf1758c8d0db46ee18b227704a",
+    "0346-1.json": "a7a43856aa7ac7d648b0b0557eeffea8a91e83e55871bce102d6a770cc50f993",
+    "1307-0.json": "56e6a4ed7e2d76906b5ef71eedbeac3cdc9793c1673e01a2136cdfcb48bdce78",
+    "1307-1.json": "5e5a699f60b39e94828deadff53aa57e821df46b45fd3990dafe814e305679f9",
+    "0162-0.json": "5533392d5a43e8c5d5b0fbc19691bb4911e742d7221c0c7ba9b6287f079aed59",
+    "0162-1.json": "7f61ba69313ea7174ba71e033500ce4c9c8629ec229ae1bfae007538f55ddc5b"
+  },
+  "methods": {
+    "first_draw": {
+      "correct": 4,
+      "wrong": 3,
+      "abstain": 1
+    },
+    "first_parseable": {
+      "correct": 4,
+      "wrong": 3,
+      "abstain": 1
+    },
+    "agreement": {
+      "correct": 2,
+      "wrong": 1,
+      "abstain": 5
+    },
+    "arithmetic": {
+      "correct": 4,
+      "wrong": 2,
+      "abstain": 2
+    }
+  },
+  "case_outcomes": [
+    {
+      "case_id": 806,
+      "arithmetic_consistent_draws": 0,
+      "outcomes": {
+        "first_draw": "wrong",
+        "first_parseable": "wrong",
+        "agreement": "abstain",
+        "arithmetic": "abstain"
+      }
+    },
+    {
+      "case_id": 183,
+      "arithmetic_consistent_draws": 1,
+      "outcomes": {
+        "first_draw": "correct",
+        "first_parseable": "correct",
+        "agreement": "abstain",
+        "arithmetic": "correct"
+      }
+    },
+    {
+      "case_id": 529,
+      "arithmetic_consistent_draws": 2,
+      "outcomes": {
+        "first_draw": "correct",
+        "first_parseable": "correct",
+        "agreement": "correct",
+        "arithmetic": "correct"
+      }
+    },
+    {
+      "case_id": 349,
+      "arithmetic_consistent_draws": 2,
+      "outcomes": {
+        "first_draw": "wrong",
+        "first_parseable": "wrong",
+        "agreement": "abstain",
+        "arithmetic": "wrong"
+      }
+    },
+    {
+      "case_id": 628,
+      "arithmetic_consistent_draws": 1,
+      "outcomes": {
+        "first_draw": "correct",
+        "first_parseable": "correct",
+        "agreement": "abstain",
+        "arithmetic": "correct"
+      }
+    },
+    {
+      "case_id": 346,
+      "arithmetic_consistent_draws": 2,
+      "outcomes": {
+        "first_draw": "correct",
+        "first_parseable": "correct",
+        "agreement": "correct",
+        "arithmetic": "correct"
+      }
+    },
+    {
+      "case_id": 1307,
+      "arithmetic_consistent_draws": 0,
+      "outcomes": {
+        "first_draw": "abstain",
+        "first_parseable": "abstain",
+        "agreement": "abstain",
+        "arithmetic": "abstain"
+      }
+    },
+    {
+      "case_id": 162,
+      "arithmetic_consistent_draws": 2,
+      "outcomes": {
+        "first_draw": "wrong",
+        "first_parseable": "wrong",
+        "agreement": "wrong",
+        "arithmetic": "wrong"
+      }
+    }
+  ],
+  "consistent_draws_correct": 6,
+  "consistent_draws_wrong": 4,
+  "unparseable_numeric_answers": 3,
+  "matches_primary": true,
+  "decision": "HOLD",
+  "limitations": "8 randomly preselected test cases; no generalization or novelty claim; arithmetic validity does not prove semantic correctness; same dataset and saved outputs, not independent generation."
+}

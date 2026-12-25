@@ -13,3 +13,7 @@ Each subsequent study must update its own records and the README; incomplete wor
 
 ## Research continuation
 R011 finished with a negative result; see its protocol, decision, results, and audit. R010 source acquisition is incomplete as an experiment; no result claimed. Keep third-party raw data out of releases. Review all future changes, retain negative evidence, and distinguish local experimental evidence from validated inventions.
+
+
+## R010 completion
+R010 is complete: 8 cases / 16 local draws, independent audit matched, HOLD. Do not rerun into existing historical records. No original technology validated. Use a larger, separately preregistered and fresh benchmark only if justified by stronger baselines and available resources.

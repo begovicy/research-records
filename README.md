@@ -113,6 +113,16 @@ Two real ETT sites, four site/horizon cases, 64 artificial availability patterns
 
 Use the ETT source files described in R011-delayed-thermal-forecast/sources.json. Run R013-missing-load-forecast/experiment.py, audit.py, then tools_render_r013.py. Regenerate local prediction arrays; source data are not redistributed.
 
+## R010 ? Local arithmetic-consistency selection pilot
+
+Eight seeded GSM8K questions, two local model draws each. Independent arithmetic and outcome audit checked all 16 recorded responses. The arithmetic-consistency selector obtained 4 correct, 2 wrong and 2 abstentions; first draw obtained 4 correct, 3 wrong and 1 abstention. Four of ten arithmetically consistent draws were semantically wrong. Advancement gate failed. No novelty or general reliability claim. [Protocol](R010-arithmetic-verification/protocol.json) ? [Decision](R010-arithmetic-verification/decision.md) ? [Metrics](R010-arithmetic-verification/progress.json) ? [Audit](R010-arithmetic-verification/audit.json).
+
+![R010 observed selector outcomes](docs/r010-selection.png)
+
+[GIF](docs/r010-selection.gif) ? [MP4](docs/r010-selection.mp4)
+
+Follow the study's reproduction instructions; exact source and model digests are recorded. Source questions and model-generated raw text are excluded from the archive.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.

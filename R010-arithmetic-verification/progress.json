@@ -1,0 +1,44 @@
+{
+  "study": "R010",
+  "model": "qwen2.5-coder:7b",
+  "model_digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+  "planned_cases": 8,
+  "completed_cases": [
+    806,
+    183,
+    529,
+    349,
+    628,
+    346,
+    1307,
+    162
+  ],
+  "partial_cases": [],
+  "completed_draws": 16,
+  "consistent_draws_in_completed_cases": 10,
+  "methods": {
+    "first_draw": {
+      "correct": 4,
+      "wrong": 3,
+      "abstain": 1
+    },
+    "first_parseable": {
+      "correct": 4,
+      "wrong": 3,
+      "abstain": 1
+    },
+    "agreement": {
+      "correct": 2,
+      "wrong": 1,
+      "abstain": 5
+    },
+    "arithmetic": {
+      "correct": 4,
+      "wrong": 2,
+      "abstain": 2
+    }
+  },
+  "gate_pass": false,
+  "decision": "HOLD",
+  "scope": "Arithmetic consistency only; not proof of semantic reasoning. Small sample, known prior art."
+}

@@ -1,0 +1,5 @@
+test.jsonl
+draws/
+.run.lock
+*.tmp
+__pycache__/

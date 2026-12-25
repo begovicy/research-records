@@ -1,0 +1,39 @@
+{
+  "study": "R010",
+  "status": "bounded exploratory pilot",
+  "source_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "model": "qwen2.5-coder:7b",
+  "model_digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+  "ollama_version": "0.33.3",
+  "seed": 20261225,
+  "case_ids": [
+    806,
+    183,
+    529,
+    349,
+    628,
+    346,
+    1307,
+    162
+  ],
+  "draws": 2,
+  "temperature": 0.4,
+  "num_ctx": 4096,
+  "num_predict": 320,
+  "selection": "first arithmetic-consistent candidate; otherwise abstain",
+  "baselines": [
+    "first draw",
+    "first parseable numeric answer across two draws",
+    "two-draw agreement (otherwise abstain)"
+  ],
+  "gate": "At least 2 more correct answers than both unconditional baselines, coverage >= 6/8, no worse number of wrong accepted answers than agreement; otherwise HOLD. Report counts, not statistical generalization.",
+  "limits": "8 cases x 2 draws; 25-second HTTP timeout per draw; stop current batch on any request error, no retries within this run. Checkpoint each completed draw. No model download.",
+  "sources": [
+    "https://arxiv.org/abs/2110.14168",
+    "https://arxiv.org/abs/2211.12588",
+    "https://github.com/TIGER-AI-Lab/Program-of-Thoughts",
+    "https://arxiv.org/abs/2203.11171",
+    "https://patents.justia.com/patent/12670149"
+  ],
+  "scope": "Arithmetic consistency does not establish correct problem interpretation. Existing calculator/verifier and program-of-thought methods predate this pilot; no novelty claim."
+}
