@@ -1,0 +1,11 @@
+# Research continuity
+
+The goal is reproducible, useful open science, not a portfolio count or an unsupported claim of discovery.
+
+Before resuming, inspect this repository's latest commit, README, and newest study protocol, raw results, audit and decision. Read the private local handoff only within the authorized research workspace. Do not assume completion from conversational history. Preserve original protocols and negative findings; amendments must be recorded before evaluation.
+
+Use peer-reviewed research, preprints, public patent records, open-source implementations and accessible datasets relevant to each hypothesis. Compare strong baselines under predeclared budgets, independently validate results, document limits and produce reproducible plots and animations from actual measurements. Report publication and reproducibility status accurately. No unauthorized data, credentials, personal files, or third-party dataset redistribution. No paid services or bypassing access or usage limits.
+
+Current archive: R001?R009 and R008b; advancement gates were not met or source acquisition/eligibility failed. R010 local-model arithmetic-verification feasibility pilot is being prepared; no results are established.
+
+Each subsequent study must update its own records and the README; incomplete work must be marked explicitly. Publication is limited to checked research records. This archive does not assert a new discovery or production readiness.

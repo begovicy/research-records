@@ -66,6 +66,10 @@ Reproduce: use the original R002/source.zip archive and run python R008b-certifi
 
 Run python R009-forecast-uncertainty/experiment.py followed by python R009-forecast-uncertainty/audit.py using the original R002/source.zip. Regenerate interval arrays locally; raw source and interval arrays are not tracked.
 
+## Research continuity
+
+See [CONTINUE.md](CONTINUE.md) for the public research handoff. Negative results and incomplete studies are retained rather than replaced with unsupported success claims.
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.
