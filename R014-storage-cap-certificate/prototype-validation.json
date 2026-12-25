@@ -1,0 +1,10 @@
+{
+  "verified": true,
+  "real_load_cases": 72,
+  "edge_cases": 6,
+  "invalid_input_cases": 8,
+  "cli_smoke": true,
+  "refuses_overwrite": true,
+  "max_objective_error_kw": 8.121765437962836e-08,
+  "scope": "standalone offline prototype validation using saved schedules; no independent external dataset or physical battery"
+}

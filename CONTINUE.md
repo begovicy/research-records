@@ -17,3 +17,7 @@ R011 finished with a negative result; see its protocol, decision, results, and a
 
 ## R010 completion
 R010 is complete: 8 cases / 16 local draws, independent audit matched, HOLD. Do not rerun into existing historical records. No original technology validated. Use a larger, separately preregistered and fresh benchmark only if justified by stronger baselines and available resources.
+
+
+## R014 checkpoint
+R014 passed its predeclared specialized implementation gate; see protocol, audit, decision and standalone CLI. No novel algorithm claim. Next validate with a separately sourced dataset and optimized native baseline, including longer horizons and repeat timings. Respect the shared research lock and do not overwrite recorded results.

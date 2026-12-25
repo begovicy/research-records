@@ -1,0 +1,2987 @@
+{
+  "seed": 2026122514,
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "cases": 72,
+  "timed_solves": 648,
+  "schedule_hour_checks": 196992,
+  "max_objective_error_kw": 8.121765437962836e-08,
+  "max_constraint_residual": 1.4288570326925765e-13,
+  "summaries": {
+    "24": {
+      "cases": 24,
+      "median_ratio": 0.9870802247970623,
+      "minimum_ratio": 0.7095824411134904,
+      "max_objective_error_kw": 7.494887011016971e-08
+    },
+    "168": {
+      "cases": 24,
+      "median_ratio": 1.9891322446405537,
+      "minimum_ratio": 1.655307599517491,
+      "max_objective_error_kw": 7.710926985815547e-08
+    },
+    "720": {
+      "cases": 24,
+      "median_ratio": 4.32333903717565,
+      "minimum_ratio": 2.9608084223468842,
+      "max_objective_error_kw": 8.121765437962836e-08
+    }
+  },
+  "long_median_ratio": 2.6860409543884733,
+  "long_minimum_ratio": 1.655307599517491,
+  "gate_pass": true,
+  "rows": [
+    {
+      "case": 0,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 17501,
+      "utc": "2016-12-09T22:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.5289999999995416,
+      "peaks_kw": {
+        "scalar": 0.7731860983025058,
+        "prefix": 0.7731860983025058,
+        "highs": 0.7731860659855856
+      },
+      "objective_abs_error": 3.231692025096322e-08,
+      "max_constraint_residual": 1.3877787807814457e-15,
+      "timings_ms": {
+        "prefix": [
+          1.7257,
+          1.4614,
+          1.4579
+        ],
+        "scalar": [
+          3.1114,
+          1.4835,
+          1.4429
+        ],
+        "highs": [
+          6.5681,
+          6.5281,
+          6.3482
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4614,
+        "scalar": 1.4835,
+        "highs": 6.5281
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.01512248528808
+    },
+    {
+      "case": 1,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 17501,
+      "utc": "2016-12-09T22:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.5289999999995416,
+      "peaks_kw": {
+        "highs": 0.7052432612312599,
+        "scalar": 0.7052432943757604,
+        "prefix": 0.7052432943757604
+      },
+      "objective_abs_error": 3.3144500477533256e-08,
+      "max_constraint_residual": 1.304512053934559e-15,
+      "timings_ms": {
+        "prefix": [
+          1.4628,
+          1.455,
+          1.4908
+        ],
+        "scalar": [
+          1.4805,
+          1.4654,
+          1.6444
+        ],
+        "highs": [
+          6.5737,
+          6.7362,
+          8.9791
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4628,
+        "scalar": 1.4805,
+        "highs": 6.7362
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.0121000820344543
+    },
+    {
+      "case": 2,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 7820,
+      "utc": "2015-11-02T13:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.9600000000000364,
+      "peaks_kw": {
+        "scalar": 2.0100000741011854,
+        "prefix": 2.0100000741011854,
+        "highs": 2.010000000000036
+      },
+      "objective_abs_error": 7.410114921668765e-08,
+      "max_constraint_residual": 2.220446049250313e-16,
+      "timings_ms": {
+        "prefix": [
+          1.3473,
+          1.5003,
+          1.4615
+        ],
+        "scalar": [
+          1.3681,
+          1.3236,
+          1.3267
+        ],
+        "highs": [
+          5.5156,
+          5.4271,
+          5.7147
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4615,
+        "scalar": 1.3267,
+        "highs": 5.5156
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.9077659938419432
+    },
+    {
+      "case": 3,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 7820,
+      "utc": "2015-11-02T13:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.9600000000000364,
+      "peaks_kw": {
+        "scalar": 0.9194588418728933,
+        "highs": 0.9194587669240232,
+        "prefix": 0.9194588418728933
+      },
+      "objective_abs_error": 7.494887011016971e-08,
+      "max_constraint_residual": 4.3021142204224816e-15,
+      "timings_ms": {
+        "prefix": [
+          1.4582,
+          1.4751,
+          1.4871
+        ],
+        "scalar": [
+          1.4597,
+          1.3804,
+          1.4485
+        ],
+        "highs": [
+          6.0702,
+          6.3229,
+          6.4736
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4751,
+        "scalar": 1.4485,
+        "highs": 6.3229
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.9819673242492033
+    },
+    {
+      "case": 4,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 18415,
+      "utc": "2017-01-17T00:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.0450000000000728,
+      "peaks_kw": {
+        "scalar": 1.0450000535660242,
+        "highs": 1.0450000000000728,
+        "prefix": 1.0450000535660242
+      },
+      "objective_abs_error": 5.356595145222798e-08,
+      "max_constraint_residual": 3.1086244689504383e-15,
+      "timings_ms": {
+        "prefix": [
+          1.2655,
+          1.3099,
+          1.2266
+        ],
+        "scalar": [
+          2.6287,
+          2.5377,
+          2.3376
+        ],
+        "highs": [
+          11.1311,
+          11.9064,
+          11.5206
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.2655,
+        "scalar": 2.5377,
+        "highs": 11.5206
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.0052943500592653
+    },
+    {
+      "case": 5,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 18415,
+      "utc": "2017-01-17T00:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.0450000000000728,
+      "peaks_kw": {
+        "prefix": 0.6235961857401435,
+        "highs": 0.6235961405728885,
+        "scalar": 0.6235961857401435
+      },
+      "objective_abs_error": 4.516725504721819e-08,
+      "max_constraint_residual": 8.840150833577809e-15,
+      "timings_ms": {
+        "prefix": [
+          1.6715,
+          1.6223,
+          1.6437
+        ],
+        "scalar": [
+          3.5417,
+          3.1585,
+          3.4583
+        ],
+        "highs": [
+          18.9435,
+          18.2699,
+          18.0433
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6437,
+        "scalar": 3.4583,
+        "highs": 18.2699
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.103972744418081
+    },
+    {
+      "case": 6,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 5496,
+      "utc": "2015-07-28T17:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.455000000000041,
+      "peaks_kw": {
+        "prefix": 1.4550000546134543,
+        "scalar": 1.4550000546134543,
+        "highs": 1.455000000000041
+      },
+      "objective_abs_error": 5.461341334722647e-08,
+      "max_constraint_residual": 5.329070518200751e-15,
+      "timings_ms": {
+        "prefix": [
+          0.9948,
+          1.1712,
+          0.8196
+        ],
+        "scalar": [
+          1.6467,
+          1.5106,
+          1.7751
+        ],
+        "highs": [
+          9.5105,
+          9.3733,
+          9.8883
+        ]
+      },
+      "median_ms": {
+        "prefix": 0.9948,
+        "scalar": 1.6467,
+        "highs": 9.5105
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.655307599517491
+    },
+    {
+      "case": 7,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 5496,
+      "utc": "2015-07-28T17:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.455000000000041,
+      "peaks_kw": {
+        "prefix": 0.5230390255160006,
+        "highs": 0.5230389736854016,
+        "scalar": 0.5230390255160006
+      },
+      "objective_abs_error": 5.183059892388542e-08,
+      "max_constraint_residual": 1.0422218643668657e-14,
+      "timings_ms": {
+        "prefix": [
+          1.2725,
+          1.7115,
+          1.6987
+        ],
+        "scalar": [
+          3.6026,
+          3.3864,
+          3.4405
+        ],
+        "highs": [
+          22.5088,
+          22.3237,
+          22.5573
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6987,
+        "scalar": 3.4405,
+        "highs": 22.5088
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.0253723435568376
+    },
+    {
+      "case": 8,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 5464,
+      "utc": "2015-07-27T09:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 3.1800000000000637,
+      "peaks_kw": {
+        "prefix": 2.1800000802893438,
+        "highs": 2.1800000000000637,
+        "scalar": 2.1800000802893438
+      },
+      "objective_abs_error": 8.028928011327707e-08,
+      "max_constraint_residual": 4.796163466380676e-14,
+      "timings_ms": {
+        "prefix": [
+          1.3138,
+          1.3013,
+          1.1975
+        ],
+        "scalar": [
+          3.8514,
+          3.8529,
+          4.2159
+        ],
+        "highs": [
+          28.5297,
+          27.8937,
+          27.5377
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3013,
+        "scalar": 3.8529,
+        "highs": 27.8937
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.9608084223468842
+    },
+    {
+      "case": 9,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 5464,
+      "utc": "2015-07-27T09:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 3.1800000000000637,
+      "peaks_kw": {
+        "highs": 0.5613684263482687,
+        "scalar": 0.561368507565923,
+        "prefix": 0.561368507565923
+      },
+      "objective_abs_error": 8.121765437962836e-08,
+      "max_constraint_residual": 8.854028621385623e-15,
+      "timings_ms": {
+        "prefix": [
+          2.5694,
+          2.2716,
+          2.5472
+        ],
+        "scalar": [
+          11.9347,
+          11.268,
+          10.6576
+        ],
+        "highs": [
+          69.2079,
+          65.1239,
+          65.4861
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5472,
+        "scalar": 11.268,
+        "highs": 65.4861
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.423680904522613
+    },
+    {
+      "case": 10,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 12770,
+      "utc": "2016-05-26T19:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 3.144999999999527,
+      "peaks_kw": {
+        "scalar": 2.1450000648740817,
+        "prefix": 2.1450000648740817,
+        "highs": 2.144999999999527
+      },
+      "objective_abs_error": 6.487455461723357e-08,
+      "max_constraint_residual": 4.3520742565306136e-14,
+      "timings_ms": {
+        "prefix": [
+          1.4245,
+          1.7186,
+          1.6257
+        ],
+        "scalar": [
+          6.0294,
+          5.9492,
+          6.0319
+        ],
+        "highs": [
+          28.6555,
+          26.8974,
+          29.212
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6257,
+        "scalar": 6.0294,
+        "highs": 28.6555
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 3.7088023620594206
+    },
+    {
+      "case": 11,
+      "site": "DE_KN_residential1_grid_import",
+      "start": 12770,
+      "utc": "2016-05-26T19:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 3.144999999999527,
+      "peaks_kw": {
+        "highs": 0.9549114498864842,
+        "prefix": 0.9549115213921354,
+        "scalar": 0.9549115213921354
+      },
+      "objective_abs_error": 7.150565117797214e-08,
+      "max_constraint_residual": 2.1760371282653068e-14,
+      "timings_ms": {
+        "prefix": [
+          2.3361,
+          2.243,
+          2.569
+        ],
+        "scalar": [
+          10.7935,
+          11.4019,
+          11.7587
+        ],
+        "highs": [
+          38.2963,
+          38.4989,
+          41.8911
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.3361,
+        "scalar": 11.4019,
+        "highs": 38.4989
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.880741406617867
+    },
+    {
+      "case": 12,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 14882,
+      "utc": "2016-08-22T19:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.18000000000029104,
+      "peaks_kw": {
+        "prefix": 0.1310477957456037,
+        "scalar": 0.1310477957456037,
+        "highs": 0.13104777415852964
+      },
+      "objective_abs_error": 2.1587074072737522e-08,
+      "max_constraint_residual": 5.898059818321144e-16,
+      "timings_ms": {
+        "prefix": [
+          1.402,
+          1.3933,
+          0.8379
+        ],
+        "scalar": [
+          1.5319,
+          1.3786,
+          1.353
+        ],
+        "highs": [
+          5.4938,
+          5.5193,
+          5.2716
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3933,
+        "scalar": 1.3786,
+        "highs": 5.4938
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.9894495083614441
+    },
+    {
+      "case": 13,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 14882,
+      "utc": "2016-08-22T19:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.18000000000029104,
+      "peaks_kw": {
+        "prefix": 0.1310477957456037,
+        "scalar": 0.1310477957456037,
+        "highs": 0.13104777415852978
+      },
+      "objective_abs_error": 2.1587073933959644e-08,
+      "max_constraint_residual": 1.0755285551056204e-15,
+      "timings_ms": {
+        "prefix": [
+          1.3963,
+          1.2496,
+          1.5929
+        ],
+        "scalar": [
+          1.2099,
+          1.5338,
+          1.4167
+        ],
+        "highs": [
+          6.0523,
+          6.0769,
+          5.2845
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3963,
+        "scalar": 1.4167,
+        "highs": 6.0523
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.0146100408221728
+    },
+    {
+      "case": 14,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 7373,
+      "utc": "2015-10-14T22:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.9099999999999682,
+      "peaks_kw": {
+        "highs": 0.3830966590982917,
+        "prefix": 0.38309668037558164,
+        "scalar": 0.38309668037558164
+      },
+      "objective_abs_error": 2.1277289929955145e-08,
+      "max_constraint_residual": 3.3306690738754696e-16,
+      "timings_ms": {
+        "prefix": [
+          1.2914,
+          1.1475,
+          1.5394
+        ],
+        "scalar": [
+          1.4427,
+          1.6807,
+          1.4414
+        ],
+        "highs": [
+          5.3211,
+          5.5612,
+          5.8263
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.2914,
+        "scalar": 1.4427,
+        "highs": 5.5612
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.117159671674152
+    },
+    {
+      "case": 15,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 7373,
+      "utc": "2015-10-14T22:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.9099999999999682,
+      "peaks_kw": {
+        "prefix": 0.2625164188023904,
+        "highs": 0.26251639252545644,
+        "scalar": 0.2625164188023904
+      },
+      "objective_abs_error": 2.6276933962066096e-08,
+      "max_constraint_residual": 1.6601303665098044e-15,
+      "timings_ms": {
+        "prefix": [
+          1.4625,
+          1.2496,
+          1.3604
+        ],
+        "scalar": [
+          1.5503,
+          1.0579,
+          1.4385
+        ],
+        "highs": [
+          5.4678,
+          6.5135,
+          6.363
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3604,
+        "scalar": 1.4385,
+        "highs": 6.363
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.057409585416054
+    },
+    {
+      "case": 16,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 8329,
+      "utc": "2015-11-23T18:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.9800000000000182,
+      "peaks_kw": {
+        "scalar": 0.5543333557572658,
+        "prefix": 0.5543333557572658,
+        "highs": 0.5543333333333521
+      },
+      "objective_abs_error": 2.2423913725866385e-08,
+      "max_constraint_residual": 2.55351295663786e-15,
+      "timings_ms": {
+        "prefix": [
+          1.5601,
+          1.8324,
+          1.7875
+        ],
+        "scalar": [
+          3.1249,
+          3.2203,
+          3.2075
+        ],
+        "highs": [
+          10.0356,
+          10.6199,
+          11.421
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7875,
+        "scalar": 3.2075,
+        "highs": 10.6199
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.7944055944055943
+    },
+    {
+      "case": 17,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 8329,
+      "utc": "2015-11-23T18:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.9800000000000182,
+      "peaks_kw": {
+        "scalar": 0.26264156717326653,
+        "prefix": 0.26264156717326653,
+        "highs": 0.2626415406351353
+      },
+      "objective_abs_error": 2.6538131248088348e-08,
+      "max_constraint_residual": 7.244205235679146e-15,
+      "timings_ms": {
+        "prefix": [
+          1.7286,
+          1.7488,
+          1.669
+        ],
+        "scalar": [
+          3.4578,
+          3.5678,
+          3.3503
+        ],
+        "highs": [
+          21.6723,
+          20.4852,
+          21.2699
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7286,
+        "scalar": 3.4578,
+        "highs": 21.2699
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.0003471017007985
+    },
+    {
+      "case": 18,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 3664,
+      "utc": "2015-05-13T09:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.079999999999984,
+      "peaks_kw": {
+        "scalar": 0.2874626828663226,
+        "prefix": 0.2874626828663226,
+        "highs": 0.28746265723270403
+      },
+      "objective_abs_error": 2.5633618561116123e-08,
+      "max_constraint_residual": 1.7069679003611782e-15,
+      "timings_ms": {
+        "prefix": [
+          1.6785,
+          1.7759,
+          1.4239
+        ],
+        "scalar": [
+          3.4298,
+          3.6272,
+          3.253
+        ],
+        "highs": [
+          14.5689,
+          14.6902,
+          14.2722
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6785,
+        "scalar": 3.4298,
+        "highs": 14.5689
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.0433720583854633
+    },
+    {
+      "case": 19,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 3664,
+      "utc": "2015-05-13T09:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.079999999999984,
+      "peaks_kw": {
+        "scalar": 0.2157764895193465,
+        "prefix": 0.2157764895193465,
+        "highs": 0.2157764625067893
+      },
+      "objective_abs_error": 2.701255719106399e-08,
+      "max_constraint_residual": 8.43769498715119e-15,
+      "timings_ms": {
+        "prefix": [
+          1.7697,
+          1.7174,
+          2.3861
+        ],
+        "scalar": [
+          3.5763,
+          3.5848,
+          3.4803
+        ],
+        "highs": [
+          22.8173,
+          21.6186,
+          21.5521
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7697,
+        "scalar": 3.5763,
+        "highs": 21.6186
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.020850991693507
+    },
+    {
+      "case": 20,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 7323,
+      "utc": "2015-10-12T20:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.4429999999999836,
+      "peaks_kw": {
+        "prefix": 0.5266000343749138,
+        "highs": 0.5266000000000258,
+        "scalar": 0.5266000343749138
+      },
+      "objective_abs_error": 3.4374887936117204e-08,
+      "max_constraint_residual": 1.3322676295501878e-14,
+      "timings_ms": {
+        "prefix": [
+          2.2538,
+          2.542,
+          2.3559
+        ],
+        "scalar": [
+          10.7357,
+          11.7335,
+          11.3363
+        ],
+        "highs": [
+          43.9333,
+          42.6917,
+          44.3753
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.3559,
+        "scalar": 11.3363,
+        "highs": 43.9333
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.811876565219237
+    },
+    {
+      "case": 21,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 7323,
+      "utc": "2015-10-12T20:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.4429999999999836,
+      "peaks_kw": {
+        "prefix": 0.27379990502836715,
+        "highs": 0.27379987092332975,
+        "scalar": 0.27379990502836715
+      },
+      "objective_abs_error": 3.410503740530757e-08,
+      "max_constraint_residual": 1.7430501486614958e-14,
+      "timings_ms": {
+        "prefix": [
+          2.3052,
+          2.5812,
+          2.7084
+        ],
+        "scalar": [
+          11.0208,
+          12.0735,
+          11.4678
+        ],
+        "highs": [
+          153.5607,
+          158.5065,
+          154.3195
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5812,
+        "scalar": 11.4678,
+        "highs": 154.3195
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.4428172942817294
+    },
+    {
+      "case": 22,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 16107,
+      "utc": "2016-10-12T20:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.9050000000002,
+      "peaks_kw": {
+        "highs": 1.9050000000002,
+        "prefix": 1.9050000582491426,
+        "scalar": 1.9050000582491426
+      },
+      "objective_abs_error": 5.824894255823665e-08,
+      "max_constraint_residual": 2.0872192862952943e-14,
+      "timings_ms": {
+        "prefix": [
+          1.3244,
+          1.3955,
+          1.4477
+        ],
+        "scalar": [
+          6.0538,
+          5.9673,
+          6.5058
+        ],
+        "highs": [
+          26.2666,
+          27.8022,
+          28.2124
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3955,
+        "scalar": 6.0538,
+        "highs": 27.8022
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.338086707273379
+    },
+    {
+      "case": 23,
+      "site": "DE_KN_residential2_grid_import",
+      "start": 16107,
+      "utc": "2016-10-12T20:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.9050000000002,
+      "peaks_kw": {
+        "prefix": 0.7699728446309052,
+        "scalar": 0.7699728446309052,
+        "highs": 0.7699727801764729
+      },
+      "objective_abs_error": 6.44544323469276e-08,
+      "max_constraint_residual": 1.2878587085651816e-14,
+      "timings_ms": {
+        "prefix": [
+          2.1828,
+          2.8885,
+          2.5314
+        ],
+        "scalar": [
+          10.9463,
+          11.2471,
+          10.7606
+        ],
+        "highs": [
+          51.6405,
+          47.7702,
+          46.976
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5314,
+        "scalar": 10.9463,
+        "highs": 47.7702
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.324207948170972
+    },
+    {
+      "case": 24,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 14740,
+      "utc": "2016-08-16T21:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.3330000000000837,
+      "peaks_kw": {
+        "scalar": 0.5650013228747948,
+        "highs": 0.5650012919896843,
+        "prefix": 0.5650013228747948
+      },
+      "objective_abs_error": 3.088511046911435e-08,
+      "max_constraint_residual": 3.3306690738754696e-16,
+      "timings_ms": {
+        "prefix": [
+          1.5513,
+          1.4362,
+          1.6427
+        ],
+        "scalar": [
+          1.1372,
+          1.4508,
+          1.2188
+        ],
+        "highs": [
+          5.929,
+          5.7917,
+          6.0441
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.5513,
+        "scalar": 1.2188,
+        "highs": 5.929
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.7856636369496552
+    },
+    {
+      "case": 25,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 14740,
+      "utc": "2016-08-16T21:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.3330000000000837,
+      "peaks_kw": {
+        "scalar": 0.25141585881446854,
+        "prefix": 0.25141585881446854,
+        "highs": 0.25141582378062516
+      },
+      "objective_abs_error": 3.503384338188198e-08,
+      "max_constraint_residual": 1.1102230246251565e-15,
+      "timings_ms": {
+        "prefix": [
+          1.3681,
+          1.4496,
+          1.4488
+        ],
+        "scalar": [
+          1.4671,
+          1.4704,
+          1.4237
+        ],
+        "highs": [
+          6.5514,
+          5.9436,
+          6.316
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4488,
+        "scalar": 1.4671,
+        "highs": 6.316
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.0126311430149089
+    },
+    {
+      "case": 26,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 14032,
+      "utc": "2016-07-18T09:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.8840000000000146,
+      "peaks_kw": {
+        "prefix": 0.33839452001717174,
+        "scalar": 0.33839452001717174,
+        "highs": 0.3383944954128629
+      },
+      "objective_abs_error": 2.4604308868081404e-08,
+      "max_constraint_residual": 1.942890293094024e-16,
+      "timings_ms": {
+        "prefix": [
+          1.4848,
+          1.4651,
+          1.4472
+        ],
+        "scalar": [
+          1.4427,
+          1.4784,
+          1.433
+        ],
+        "highs": [
+          6.1216,
+          5.2392,
+          5.4258
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4651,
+        "scalar": 1.4427,
+        "highs": 5.4258
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.9847109412326803
+    },
+    {
+      "case": 27,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 14032,
+      "utc": "2016-07-18T09:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.8840000000000146,
+      "peaks_kw": {
+        "highs": 0.2573937881308975,
+        "scalar": 0.25739381352331586,
+        "prefix": 0.25739381352331586
+      },
+      "objective_abs_error": 2.5392418334657663e-08,
+      "max_constraint_residual": 1.2490009027033011e-15,
+      "timings_ms": {
+        "prefix": [
+          1.4866,
+          1.4386,
+          1.2692
+        ],
+        "scalar": [
+          1.7915,
+          1.4493,
+          1.465
+        ],
+        "highs": [
+          7.2906,
+          5.8654,
+          6.4193
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4386,
+        "scalar": 1.465,
+        "highs": 6.4193
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.0183511747532323
+    },
+    {
+      "case": 28,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 22201,
+      "utc": "2017-06-23T18:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.399000000000342,
+      "peaks_kw": {
+        "scalar": 1.3990000611230236,
+        "highs": 1.399000000000342,
+        "prefix": 1.3990000611230236
+      },
+      "objective_abs_error": 6.112268158275924e-08,
+      "max_constraint_residual": 6.661338147750939e-15,
+      "timings_ms": {
+        "prefix": [
+          1.0989,
+          1.0601,
+          1.0646
+        ],
+        "scalar": [
+          1.9165,
+          1.8803,
+          1.8626
+        ],
+        "highs": [
+          11.951,
+          10.1541,
+          10.5097
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.0646,
+        "scalar": 1.8803,
+        "highs": 10.5097
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.7662032688333646
+    },
+    {
+      "case": 29,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 22201,
+      "utc": "2017-06-23T18:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.399000000000342,
+      "peaks_kw": {
+        "scalar": 0.33774290842393817,
+        "prefix": 0.33774290842393817,
+        "highs": 0.3377428601650165
+      },
+      "objective_abs_error": 4.825892169213475e-08,
+      "max_constraint_residual": 2.4424906541753444e-15,
+      "timings_ms": {
+        "prefix": [
+          1.7217,
+          1.7662,
+          1.4995
+        ],
+        "scalar": [
+          3.0078,
+          3.4174,
+          3.4427
+        ],
+        "highs": [
+          18.2398,
+          18.7166,
+          19.1495
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7217,
+        "scalar": 3.4174,
+        "highs": 18.7166
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.9848986466864147
+    },
+    {
+      "case": 30,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 16343,
+      "utc": "2016-10-22T16:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 3.0100000000002183,
+      "peaks_kw": {
+        "scalar": 2.010000067129186,
+        "highs": 2.0100000000002183,
+        "prefix": 2.010000067129186
+      },
+      "objective_abs_error": 6.712896771787769e-08,
+      "max_constraint_residual": 1.1102230246251565e-16,
+      "timings_ms": {
+        "prefix": [
+          1.0997,
+          1.0529,
+          1.0825
+        ],
+        "scalar": [
+          1.9083,
+          1.8731,
+          1.9132
+        ],
+        "highs": [
+          11.2589,
+          10.8107,
+          10.7889
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.0825,
+        "scalar": 1.9083,
+        "highs": 10.8107
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.762863741339492
+    },
+    {
+      "case": 31,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 16343,
+      "utc": "2016-10-22T16:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 3.0100000000002183,
+      "peaks_kw": {
+        "scalar": 0.583600252493567,
+        "prefix": 0.583600252493567,
+        "highs": 0.5836001753842971
+      },
+      "objective_abs_error": 7.710926985815547e-08,
+      "max_constraint_residual": 9.048317650695026e-15,
+      "timings_ms": {
+        "prefix": [
+          1.6942,
+          1.5747,
+          2.13
+        ],
+        "scalar": [
+          3.4822,
+          2.9892,
+          3.5824
+        ],
+        "highs": [
+          19.0628,
+          17.5658,
+          18.0094
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6942,
+        "scalar": 3.4822,
+        "highs": 18.0094
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.0553653641836855
+    },
+    {
+      "case": 32,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 19733,
+      "utc": "2017-03-12T22:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.7750000000005457,
+      "peaks_kw": {
+        "prefix": 1.7750000726366841,
+        "scalar": 1.7750000726366841,
+        "highs": 1.7750000000005457
+      },
+      "objective_abs_error": 7.263613843733197e-08,
+      "max_constraint_residual": 5.3290705182007514e-14,
+      "timings_ms": {
+        "prefix": [
+          1.0668,
+          1.5171,
+          1.3875
+        ],
+        "scalar": [
+          4.791,
+          4.9649,
+          4.8658
+        ],
+        "highs": [
+          26.9359,
+          27.3462,
+          28.5435
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3875,
+        "scalar": 4.8658,
+        "highs": 27.3462
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 3.5068828828828833
+    },
+    {
+      "case": 33,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 19733,
+      "utc": "2017-03-12T22:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.7750000000005457,
+      "peaks_kw": {
+        "highs": 0.4984406321761434,
+        "prefix": 0.49844069051814865,
+        "scalar": 0.49844069051814865
+      },
+      "objective_abs_error": 5.8342005282430165e-08,
+      "max_constraint_residual": 1.9095836023552692e-14,
+      "timings_ms": {
+        "prefix": [
+          2.4595,
+          2.2459,
+          2.3966
+        ],
+        "scalar": [
+          11.0093,
+          11.2328,
+          10.9814
+        ],
+        "highs": [
+          87.504,
+          90.6769,
+          89.1742
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.3966,
+        "scalar": 11.0093,
+        "highs": 89.1742
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.593716097805224
+    },
+    {
+      "case": 34,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 16126,
+      "utc": "2016-10-13T15:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 3.0100000000002183,
+      "peaks_kw": {
+        "prefix": 2.010000067129186,
+        "scalar": 2.010000067129186,
+        "highs": 2.0100000000002183
+      },
+      "objective_abs_error": 6.712896771787769e-08,
+      "max_constraint_residual": 2.2648549702353193e-14,
+      "timings_ms": {
+        "prefix": [
+          1.7314,
+          1.6478,
+          1.5585
+        ],
+        "scalar": [
+          6.0411,
+          5.8608,
+          5.689
+        ],
+        "highs": [
+          31.0614,
+          30.9247,
+          29.8034
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.6478,
+        "scalar": 5.8608,
+        "highs": 30.9247
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 3.5567423230974637
+    },
+    {
+      "case": 35,
+      "site": "DE_KN_residential3_grid_import",
+      "start": 16126,
+      "utc": "2016-10-13T15:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 3.0100000000002183,
+      "peaks_kw": {
+        "prefix": 0.6679387315356266,
+        "highs": 0.6679386695180558,
+        "scalar": 0.6679387315356266
+      },
+      "objective_abs_error": 6.201757074553171e-08,
+      "max_constraint_residual": 7.438494264988549e-15,
+      "timings_ms": {
+        "prefix": [
+          2.7369,
+          1.905,
+          2.4042
+        ],
+        "scalar": [
+          11.2512,
+          11.2717,
+          11.4886
+        ],
+        "highs": [
+          71.1217,
+          69.4054,
+          75.5217
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.4042,
+        "scalar": 11.2717,
+        "highs": 71.1217
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.688337076782298
+    },
+    {
+      "case": 36,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 20966,
+      "utc": "2017-05-03T07:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.7400000000006912,
+      "peaks_kw": {
+        "highs": 0.1608508042152069,
+        "scalar": 0.16085082876961476,
+        "prefix": 0.16085082876961476
+      },
+      "objective_abs_error": 2.4554407868082606e-08,
+      "max_constraint_residual": 3.885780586188048e-16,
+      "timings_ms": {
+        "prefix": [
+          1.1772,
+          1.5385,
+          1.3822
+        ],
+        "scalar": [
+          1.676,
+          1.0455,
+          1.0457
+        ],
+        "highs": [
+          5.4769,
+          5.195,
+          5.5509
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3822,
+        "scalar": 1.0457,
+        "highs": 5.4769
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.7565475329185357
+    },
+    {
+      "case": 37,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 20966,
+      "utc": "2017-05-03T07:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.7400000000006912,
+      "peaks_kw": {
+        "highs": 0.16085080421520678,
+        "prefix": 0.16085082876961476,
+        "scalar": 0.16085082876961476
+      },
+      "objective_abs_error": 2.455440797910491e-08,
+      "max_constraint_residual": 1.5508427875232655e-15,
+      "timings_ms": {
+        "prefix": [
+          1.474,
+          1.1396,
+          1.4919
+        ],
+        "scalar": [
+          1.2809,
+          1.5841,
+          1.4502
+        ],
+        "highs": [
+          5.5788,
+          6.1207,
+          6.2894
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.474,
+        "scalar": 1.4502,
+        "highs": 6.1207
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.9838534599728629
+    },
+    {
+      "case": 38,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 18438,
+      "utc": "2017-01-17T23:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.9169999999994616,
+      "peaks_kw": {
+        "scalar": 2.150000066371329,
+        "highs": 2.149999999999927,
+        "prefix": 2.150000066371329
+      },
+      "objective_abs_error": 6.637140170795419e-08,
+      "max_constraint_residual": 1.4988010832439613e-15,
+      "timings_ms": {
+        "prefix": [
+          1.1493,
+          1.3575,
+          1.3921
+        ],
+        "scalar": [
+          1.3871,
+          1.2245,
+          1.3579
+        ],
+        "highs": [
+          5.4774,
+          5.1771,
+          4.8621
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3575,
+        "scalar": 1.3579,
+        "highs": 5.1771
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.0002946593001842
+    },
+    {
+      "case": 39,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 18438,
+      "utc": "2017-01-17T23:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.9169999999994616,
+      "peaks_kw": {
+        "highs": 1.6592762672037509,
+        "scalar": 1.6592763377295519,
+        "prefix": 1.6592763377295519
+      },
+      "objective_abs_error": 7.05258009769949e-08,
+      "max_constraint_residual": 9.880984919163893e-15,
+      "timings_ms": {
+        "prefix": [
+          1.4944,
+          1.3891,
+          1.7829
+        ],
+        "scalar": [
+          1.4746,
+          0.987,
+          1.0604
+        ],
+        "highs": [
+          5.7312,
+          5.9928,
+          5.3505
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4944,
+        "scalar": 1.0604,
+        "highs": 5.7312
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.7095824411134904
+    },
+    {
+      "case": 40,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 25040,
+      "utc": "2017-10-20T01:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.287999999999556,
+      "peaks_kw": {
+        "highs": 1.2879999999995562,
+        "prefix": 1.2880000526738888,
+        "scalar": 1.2880000526738888
+      },
+      "objective_abs_error": 5.2674332673419144e-08,
+      "max_constraint_residual": 4.440892098500626e-15,
+      "timings_ms": {
+        "prefix": [
+          0.988,
+          1.0845,
+          1.2936
+        ],
+        "scalar": [
+          2.4148,
+          2.3443,
+          2.3176
+        ],
+        "highs": [
+          10.5818,
+          9.7046,
+          9.9853
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.0845,
+        "scalar": 2.3443,
+        "highs": 9.9853
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.1616413093591516
+    },
+    {
+      "case": 41,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 25040,
+      "utc": "2017-10-20T01:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.287999999999556,
+      "peaks_kw": {
+        "prefix": 0.45617015622400764,
+        "scalar": 0.45617015622400764,
+        "highs": 0.4561701044979821
+      },
+      "objective_abs_error": 5.172602551839489e-08,
+      "max_constraint_residual": 2.220446049250313e-15,
+      "timings_ms": {
+        "prefix": [
+          1.437,
+          1.0877,
+          1.7249
+        ],
+        "scalar": [
+          3.58,
+          3.4365,
+          3.465
+        ],
+        "highs": [
+          15.9592,
+          16.361,
+          16.1097
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.437,
+        "scalar": 3.465,
+        "highs": 16.1097
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.4112734864300625
+    },
+    {
+      "case": 42,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 20873,
+      "utc": "2017-04-29T10:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.5599999999994907,
+      "peaks_kw": {
+        "prefix": 0.5600000326899334,
+        "scalar": 0.5600000326899334,
+        "highs": 0.5599999999994907
+      },
+      "objective_abs_error": 3.269044268616739e-08,
+      "max_constraint_residual": 1.1102230246251565e-15,
+      "timings_ms": {
+        "prefix": [
+          1.0439,
+          1.7938,
+          0.681
+        ],
+        "scalar": [
+          1.7343,
+          1.7286,
+          1.7332
+        ],
+        "highs": [
+          9.7903,
+          10.4605,
+          11.7953
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.0439,
+        "scalar": 1.7332,
+        "highs": 10.4605
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.6603122904492766
+    },
+    {
+      "case": 43,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 20873,
+      "utc": "2017-04-29T10:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.5599999999994907,
+      "peaks_kw": {
+        "scalar": 0.1873462896614142,
+        "highs": 0.18734624819967408,
+        "prefix": 0.1873462896614142
+      },
+      "objective_abs_error": 4.146174012453763e-08,
+      "max_constraint_residual": 7.93809462606987e-15,
+      "timings_ms": {
+        "prefix": [
+          1.7645,
+          1.7614,
+          1.7452
+        ],
+        "scalar": [
+          3.2528,
+          2.4356,
+          3.2803
+        ],
+        "highs": [
+          21.1893,
+          20.0259,
+          19.6423
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7614,
+        "scalar": 3.2528,
+        "highs": 20.0259
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.8467128420574543
+    },
+    {
+      "case": 44,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 26088,
+      "utc": "2017-12-02T17:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.6849999999994907,
+      "peaks_kw": {
+        "highs": 1.8120000000003829,
+        "scalar": 1.8120000555548508,
+        "prefix": 1.8120000555548508
+      },
+      "objective_abs_error": 5.555446791483121e-08,
+      "max_constraint_residual": 2.4868995751603507e-14,
+      "timings_ms": {
+        "prefix": [
+          2.4288,
+          2.3885,
+          2.6212
+        ],
+        "scalar": [
+          10.6018,
+          10.8323,
+          10.7845
+        ],
+        "highs": [
+          32.9974,
+          35.1198,
+          32.3676
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.4288,
+        "scalar": 10.7845,
+        "highs": 32.9974
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.440258563899868
+    },
+    {
+      "case": 45,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 26088,
+      "utc": "2017-12-02T17:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.6849999999994907,
+      "peaks_kw": {
+        "prefix": 0.9448269381185468,
+        "highs": 0.9448268731580288,
+        "scalar": 0.9448269381185468
+      },
+      "objective_abs_error": 6.496051796478497e-08,
+      "max_constraint_residual": 1.4288570326925765e-13,
+      "timings_ms": {
+        "prefix": [
+          2.2564,
+          2.5567,
+          2.9907
+        ],
+        "scalar": [
+          10.3213,
+          12.1037,
+          11.0633
+        ],
+        "highs": [
+          107.8984,
+          115.6725,
+          118.264
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5567,
+        "scalar": 11.0633,
+        "highs": 115.6725
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.3271795674111155
+    },
+    {
+      "case": 46,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 22834,
+      "utc": "2017-07-20T03:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.2489999999997963,
+      "peaks_kw": {
+        "prefix": 1.9347143342203637,
+        "scalar": 1.9347143342203637,
+        "highs": 1.934714285714316
+      },
+      "objective_abs_error": 4.850604762296484e-08,
+      "max_constraint_residual": 5.262457136723242e-14,
+      "timings_ms": {
+        "prefix": [
+          2.3934,
+          2.539,
+          2.2374
+        ],
+        "scalar": [
+          10.5773,
+          10.3454,
+          9.8766
+        ],
+        "highs": [
+          27.6937,
+          25.3587,
+          28.6831
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.3934,
+        "scalar": 10.3454,
+        "highs": 27.6937
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.322470126180328
+    },
+    {
+      "case": 47,
+      "site": "DE_KN_residential4_grid_import",
+      "start": 22834,
+      "utc": "2017-07-20T03:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.2489999999997963,
+      "peaks_kw": {
+        "highs": 1.0944999999999707,
+        "scalar": 1.0945000520952053,
+        "prefix": 1.0945000520952053
+      },
+      "objective_abs_error": 5.2095234570614934e-08,
+      "max_constraint_residual": 4.8183679268731794e-14,
+      "timings_ms": {
+        "prefix": [
+          2.4672,
+          2.5757,
+          2.6114
+        ],
+        "scalar": [
+          10.863,
+          10.6324,
+          11.5476
+        ],
+        "highs": [
+          33.8373,
+          31.2945,
+          31.2546
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5757,
+        "scalar": 10.863,
+        "highs": 31.2945
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.217494273401406
+    },
+    {
+      "case": 48,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 9684,
+      "utc": "2016-01-19T05:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.9350000000000591,
+      "peaks_kw": {
+        "highs": 0.46237916152898056,
+        "scalar": 0.4623791817155367,
+        "prefix": 0.4623791817155367
+      },
+      "objective_abs_error": 2.0186556148882318e-08,
+      "max_constraint_residual": 4.440892098500626e-16,
+      "timings_ms": {
+        "prefix": [
+          1.4554,
+          1.6681,
+          1.4567
+        ],
+        "scalar": [
+          1.4899,
+          1.4663,
+          1.4386
+        ],
+        "highs": [
+          5.3391,
+          5.6775,
+          5.2344
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4567,
+        "scalar": 1.4663,
+        "highs": 5.3391
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.0065902382096519
+    },
+    {
+      "case": 49,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 9684,
+      "utc": "2016-01-19T05:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.9350000000000591,
+      "peaks_kw": {
+        "scalar": 0.4378310802903643,
+        "highs": 0.43783105934553923,
+        "prefix": 0.4378310802903643
+      },
+      "objective_abs_error": 2.0944825096513853e-08,
+      "max_constraint_residual": 1.1102230246251565e-15,
+      "timings_ms": {
+        "prefix": [
+          1.3709,
+          1.4903,
+          1.4461
+        ],
+        "scalar": [
+          1.4943,
+          1.2894,
+          0.9091
+        ],
+        "highs": [
+          6.1394,
+          6.1365,
+          6.2763
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4461,
+        "scalar": 1.2894,
+        "highs": 6.1394
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.891639582324874
+    },
+    {
+      "case": 50,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 26774,
+      "utc": "2017-12-31T07:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.8989999999994325,
+      "peaks_kw": {
+        "scalar": 0.2525918488154796,
+        "prefix": 0.2525918488154796,
+        "highs": 0.2525918275200328
+      },
+      "objective_abs_error": 2.129544679485562e-08,
+      "max_constraint_residual": 1.1657341758564144e-15,
+      "timings_ms": {
+        "prefix": [
+          1.4747,
+          1.729,
+          1.4502
+        ],
+        "scalar": [
+          1.6182,
+          1.4481,
+          1.4058
+        ],
+        "highs": [
+          6.168,
+          5.9735,
+          6.1046
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4747,
+        "scalar": 1.4481,
+        "highs": 6.1046
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.981962433037228
+    },
+    {
+      "case": 51,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 26774,
+      "utc": "2017-12-31T07:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.8989999999994325,
+      "peaks_kw": {
+        "prefix": 0.2525918488154796,
+        "highs": 0.25259182752003284,
+        "scalar": 0.2525918488154796
+      },
+      "objective_abs_error": 2.129544673934447e-08,
+      "max_constraint_residual": 1.1934897514720433e-15,
+      "timings_ms": {
+        "prefix": [
+          1.5,
+          1.5563,
+          1.1801
+        ],
+        "scalar": [
+          1.469,
+          1.4361,
+          1.4788
+        ],
+        "highs": [
+          6.265,
+          6.4287,
+          5.4059
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.5,
+        "scalar": 1.469,
+        "highs": 6.265
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.9793333333333334
+    },
+    {
+      "case": 52,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 22379,
+      "utc": "2017-07-01T04:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.0399999999999636,
+      "peaks_kw": {
+        "highs": 0.39642350557246836,
+        "prefix": 0.3964235281327879,
+        "scalar": 0.3964235281327879
+      },
+      "objective_abs_error": 2.2560319556941266e-08,
+      "max_constraint_residual": 6.869504964868156e-16,
+      "timings_ms": {
+        "prefix": [
+          1.5626,
+          1.8609,
+          1.7924
+        ],
+        "scalar": [
+          2.9751,
+          3.2714,
+          2.7556
+        ],
+        "highs": [
+          13.7212,
+          13.7085,
+          13.3089
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7924,
+        "scalar": 2.9751,
+        "highs": 13.7085
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.6598415532247266
+    },
+    {
+      "case": 53,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 22379,
+      "utc": "2017-07-01T04:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.0399999999999636,
+      "peaks_kw": {
+        "highs": 0.3259855051755907,
+        "scalar": 0.32598552697693717,
+        "prefix": 0.32598552697693717
+      },
+      "objective_abs_error": 2.1801346450356363e-08,
+      "max_constraint_residual": 7.750744490664374e-15,
+      "timings_ms": {
+        "prefix": [
+          1.5768,
+          1.7507,
+          1.9163
+        ],
+        "scalar": [
+          3.4939,
+          3.4707,
+          3.5068
+        ],
+        "highs": [
+          20.8002,
+          21.2219,
+          21.5781
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7507,
+        "scalar": 3.4939,
+        "highs": 21.2219
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.99571599931456
+    },
+    {
+      "case": 54,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 23739,
+      "utc": "2017-08-26T20:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.2899999999999636,
+      "peaks_kw": {
+        "highs": 0.5400387596899421,
+        "prefix": 0.5400387859554241,
+        "scalar": 0.5400387859554241
+      },
+      "objective_abs_error": 2.6265482011567087e-08,
+      "max_constraint_residual": 1.6653345369377348e-15,
+      "timings_ms": {
+        "prefix": [
+          1.6648,
+          1.7475,
+          1.7182
+        ],
+        "scalar": [
+          3.4754,
+          3.6208,
+          3.4428
+        ],
+        "highs": [
+          11.4006,
+          11.7792,
+          11.1266
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7182,
+        "scalar": 3.4754,
+        "highs": 11.4006
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 2.0226981725061113
+    },
+    {
+      "case": 55,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 23739,
+      "utc": "2017-08-26T20:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.2899999999999636,
+      "peaks_kw": {
+        "highs": 0.24439874071014936,
+        "scalar": 0.244398766777042,
+        "prefix": 0.244398766777042
+      },
+      "objective_abs_error": 2.6066892644394102e-08,
+      "max_constraint_residual": 1.887379141862766e-15,
+      "timings_ms": {
+        "prefix": [
+          1.1838,
+          1.8454,
+          1.7528
+        ],
+        "scalar": [
+          2.7714,
+          3.3806,
+          3.1461
+        ],
+        "highs": [
+          23.2983,
+          23.4147,
+          22.7467
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7528,
+        "scalar": 3.1461,
+        "highs": 23.2983
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.7948995892286628
+    },
+    {
+      "case": 56,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 27936,
+      "utc": "2018-02-17T17:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.6000000000003638,
+      "peaks_kw": {
+        "scalar": 0.6283246121927087,
+        "prefix": 0.6283246121927087,
+        "highs": 0.6283245729302619
+      },
+      "objective_abs_error": 3.9262446849264165e-08,
+      "max_constraint_residual": 1.3322676295501878e-14,
+      "timings_ms": {
+        "prefix": [
+          2.5409,
+          2.4669,
+          2.5032
+        ],
+        "scalar": [
+          10.8267,
+          10.2302,
+          11.6259
+        ],
+        "highs": [
+          39.5636,
+          39.7907,
+          42.694
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5032,
+        "scalar": 10.8267,
+        "highs": 39.7907
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.325143815915628
+    },
+    {
+      "case": 57,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 27936,
+      "utc": "2018-02-17T17:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.6000000000003638,
+      "peaks_kw": {
+        "prefix": 0.3849786840005147,
+        "scalar": 0.3849786840005147,
+        "highs": 0.3849786464352139
+      },
+      "objective_abs_error": 3.756530081444609e-08,
+      "max_constraint_residual": 2.796374243274613e-15,
+      "timings_ms": {
+        "prefix": [
+          2.6877,
+          2.4795,
+          2.6894
+        ],
+        "scalar": [
+          10.0307,
+          11.9017,
+          10.8563
+        ],
+        "highs": [
+          93.8008,
+          102.2724,
+          98.2263
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.6877,
+        "scalar": 10.8563,
+        "highs": 98.2263
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.039252892807977
+    },
+    {
+      "case": 58,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 23044,
+      "utc": "2017-07-28T21:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.8299999999999272,
+      "peaks_kw": {
+        "highs": 0.8299999999999272,
+        "scalar": 0.8300000470307799,
+        "prefix": 0.8300000470307799
+      },
+      "objective_abs_error": 4.7030852656781974e-08,
+      "max_constraint_residual": 2.786659791809143e-14,
+      "timings_ms": {
+        "prefix": [
+          1.465,
+          1.0928,
+          2.1175
+        ],
+        "scalar": [
+          5.2296,
+          5.7705,
+          5.0995
+        ],
+        "highs": [
+          29.0172,
+          28.8663,
+          29.3288
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.465,
+        "scalar": 5.2296,
+        "highs": 29.0172
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 3.5696928327645048
+    },
+    {
+      "case": 59,
+      "site": "DE_KN_residential5_grid_import",
+      "start": 23044,
+      "utc": "2017-07-28T21:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.8299999999999272,
+      "peaks_kw": {
+        "highs": 0.2945611314852826,
+        "prefix": 0.29456117922341285,
+        "scalar": 0.29456117922341285
+      },
+      "objective_abs_error": 4.773813022662665e-08,
+      "max_constraint_residual": 5.745404152435185e-15,
+      "timings_ms": {
+        "prefix": [
+          1.9698,
+          2.5668,
+          2.5683
+        ],
+        "scalar": [
+          11.8887,
+          11.0901,
+          10.695
+        ],
+        "highs": [
+          65.1917,
+          64.7212,
+          65.494
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5668,
+        "scalar": 11.0901,
+        "highs": 65.1917
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.320593735390369
+    },
+    {
+      "case": 60,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 23699,
+      "utc": "2017-08-25T04:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.11499999999978172,
+      "peaks_kw": {
+        "highs": 0.026506769609471716,
+        "prefix": 0.026506791445224043,
+        "scalar": 0.026506791445224043
+      },
+      "objective_abs_error": 2.1835752327808988e-08,
+      "max_constraint_residual": 2.42861286636753e-16,
+      "timings_ms": {
+        "prefix": [
+          1.5384,
+          1.2932,
+          1.4436
+        ],
+        "scalar": [
+          1.0766,
+          1.2188,
+          0.8737
+        ],
+        "highs": [
+          5.5916,
+          5.7868,
+          5.7054
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.4436,
+        "scalar": 1.0766,
+        "highs": 5.7054
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.7457744527569964
+    },
+    {
+      "case": 61,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 23699,
+      "utc": "2017-08-25T04:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.11499999999978172,
+      "peaks_kw": {
+        "highs": 0.026506769609471688,
+        "prefix": 0.026506791445224043,
+        "scalar": 0.026506791445224043
+      },
+      "objective_abs_error": 2.1835752355564564e-08,
+      "max_constraint_residual": 8.135853102331225e-16,
+      "timings_ms": {
+        "prefix": [
+          1.234,
+          1.3363,
+          1.3066
+        ],
+        "scalar": [
+          1.3054,
+          1.2394,
+          1.3023
+        ],
+        "highs": [
+          6.7775,
+          5.6077,
+          5.2396
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3066,
+        "scalar": 1.3023,
+        "highs": 5.6077
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.9967090157661105
+    },
+    {
+      "case": 62,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 14879,
+      "utc": "2016-08-22T16:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.07000000000016371,
+      "peaks_kw": {
+        "scalar": 0.010855283471628781,
+        "highs": 0.01085525566564222,
+        "prefix": 0.010855283471628781
+      },
+      "objective_abs_error": 2.7805986561879603e-08,
+      "max_constraint_residual": 2.754957720285667e-16,
+      "timings_ms": {
+        "prefix": [
+          1.1761,
+          1.4112,
+          0.9996
+        ],
+        "scalar": [
+          1.2807,
+          1.251,
+          1.2624
+        ],
+        "highs": [
+          5.2247,
+          5.8304,
+          5.2183
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.1761,
+        "scalar": 1.2624,
+        "highs": 5.2247
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.0733781141059433
+    },
+    {
+      "case": 63,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 14879,
+      "utc": "2016-08-22T16:00:00+00:00",
+      "hours": 24,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.07000000000016371,
+      "peaks_kw": {
+        "scalar": 0.010855283471628781,
+        "prefix": 0.010855283471628781,
+        "highs": 0.010855255665642147
+      },
+      "objective_abs_error": 2.780598663473799e-08,
+      "max_constraint_residual": 8.958762551247723e-16,
+      "timings_ms": {
+        "prefix": [
+          1.2603,
+          1.3001,
+          1.3954
+        ],
+        "scalar": [
+          0.9314,
+          1.0974,
+          1.0888
+        ],
+        "highs": [
+          5.7182,
+          5.5424,
+          5.2771
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.3001,
+        "scalar": 1.0888,
+        "highs": 5.5424
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 0.8374740404584262
+    },
+    {
+      "case": 64,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 17439,
+      "utc": "2016-12-07T08:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 1.6149999999997817,
+      "peaks_kw": {
+        "highs": 0.7364285714286131,
+        "scalar": 0.7364286136643532,
+        "prefix": 0.7364286136643532
+      },
+      "objective_abs_error": 4.223574012751641e-08,
+      "max_constraint_residual": 1.5543122344752192e-15,
+      "timings_ms": {
+        "prefix": [
+          1.649,
+          1.7623,
+          1.3043
+        ],
+        "scalar": [
+          3.324,
+          2.9664,
+          3.0378
+        ],
+        "highs": [
+          11.6978,
+          12.6949,
+          11.6943
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.649,
+        "scalar": 3.0378,
+        "highs": 11.6978
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.8422073984232867
+    },
+    {
+      "case": 65,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 17439,
+      "utc": "2016-12-07T08:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 1.6149999999997817,
+      "peaks_kw": {
+        "prefix": 0.5530800781415595,
+        "highs": 0.5530800344368788,
+        "scalar": 0.5530800781415595
+      },
+      "objective_abs_error": 4.370468065229005e-08,
+      "max_constraint_residual": 1.995625886763719e-14,
+      "timings_ms": {
+        "prefix": [
+          1.7348,
+          1.7515,
+          1.8866
+        ],
+        "scalar": [
+          3.4559,
+          2.8068,
+          3.4831
+        ],
+        "highs": [
+          18.8923,
+          20.4516,
+          19.9952
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7515,
+        "scalar": 3.4559,
+        "highs": 19.9952
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.973108763916643
+    },
+    {
+      "case": 66,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 21716,
+      "utc": "2017-06-03T13:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 0.7079999999996289,
+      "peaks_kw": {
+        "scalar": 0.18512502458946056,
+        "highs": 0.1851250000000391,
+        "prefix": 0.18512502458946056
+      },
+      "objective_abs_error": 2.458942147121057e-08,
+      "max_constraint_residual": 9.43689570931383e-16,
+      "timings_ms": {
+        "prefix": [
+          1.7459,
+          2.3296,
+          1.7788
+        ],
+        "scalar": [
+          3.4737,
+          3.1328,
+          3.5091
+        ],
+        "highs": [
+          12.2524,
+          11.8626,
+          11.1577
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7788,
+        "scalar": 3.4737,
+        "highs": 11.8626
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.9528333708117833
+    },
+    {
+      "case": 67,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 21716,
+      "utc": "2017-06-03T13:00:00+00:00",
+      "hours": 168,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 0.7079999999996289,
+      "peaks_kw": {
+        "highs": 0.04354966284832623,
+        "scalar": 0.04354968315624816,
+        "prefix": 0.04354968315624816
+      },
+      "objective_abs_error": 2.030792192742048e-08,
+      "max_constraint_residual": 1.4918621893400541e-15,
+      "timings_ms": {
+        "prefix": [
+          2.042,
+          1.7636,
+          1.762
+        ],
+        "scalar": [
+          3.5155,
+          3.4833,
+          3.9804
+        ],
+        "highs": [
+          20.9057,
+          21.2393,
+          21.5337
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.7636,
+        "scalar": 3.5155,
+        "highs": 21.2393
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 1.9933658425946925
+    },
+    {
+      "case": 68,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 25624,
+      "utc": "2017-11-13T09:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.100999999999658,
+      "peaks_kw": {
+        "scalar": 1.1010000488520033,
+        "prefix": 1.1010000488520033,
+        "highs": 1.100999999999658
+      },
+      "objective_abs_error": 4.885234528018145e-08,
+      "max_constraint_residual": 2.5757174171303632e-14,
+      "timings_ms": {
+        "prefix": [
+          1.8066,
+          1.8352,
+          2.0694
+        ],
+        "scalar": [
+          7.9576,
+          7.8937,
+          7.3926
+        ],
+        "highs": [
+          35.8329,
+          36.6493,
+          35.9803
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.8352,
+        "scalar": 7.8937,
+        "highs": 35.9803
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.301275065387968
+    },
+    {
+      "case": 69,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 25624,
+      "utc": "2017-11-13T09:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.100999999999658,
+      "peaks_kw": {
+        "prefix": 0.6113984955460995,
+        "highs": 0.6113984405135876,
+        "scalar": 0.6113984955460995
+      },
+      "objective_abs_error": 5.503251188088143e-08,
+      "max_constraint_residual": 7.993605777301127e-15,
+      "timings_ms": {
+        "prefix": [
+          2.7346,
+          2.8013,
+          2.6862
+        ],
+        "scalar": [
+          10.1223,
+          11.0236,
+          10.5803
+        ],
+        "highs": [
+          96.1811,
+          85.7552,
+          90.0063
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.7346,
+        "scalar": 10.5803,
+        "highs": 90.0063
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 3.869048489724274
+    },
+    {
+      "case": 70,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 17753,
+      "utc": "2016-12-20T10:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 2.0,
+      "power_kw": 1.0,
+      "uncontrolled_kw": 2.0150000000003274,
+      "peaks_kw": {
+        "scalar": 1.0150000446960075,
+        "prefix": 1.0150000446960075,
+        "highs": 1.0150000000003274
+      },
+      "objective_abs_error": 4.4695680045947483e-08,
+      "max_constraint_residual": 2.4868995751603507e-14,
+      "timings_ms": {
+        "prefix": [
+          1.3725,
+          1.8587,
+          1.5971
+        ],
+        "scalar": [
+          6.0662,
+          5.7157,
+          6.0571
+        ],
+        "highs": [
+          36.5988,
+          35.1856,
+          36.2929
+        ]
+      },
+      "median_ms": {
+        "prefix": 1.5971,
+        "scalar": 6.0571,
+        "highs": 36.2929
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 3.7925615177509235
+    },
+    {
+      "case": 71,
+      "site": "DE_KN_residential6_grid_import",
+      "start": 17753,
+      "utc": "2016-12-20T10:00:00+00:00",
+      "hours": 720,
+      "capacity_kwh": 10.0,
+      "power_kw": 3.0,
+      "uncontrolled_kw": 2.0150000000003274,
+      "peaks_kw": {
+        "prefix": 0.6511633720918644,
+        "highs": 0.6511633315268532,
+        "scalar": 0.6511633720918644
+      },
+      "objective_abs_error": 4.056501112792432e-08,
+      "max_constraint_residual": 4.1494585545365226e-14,
+      "timings_ms": {
+        "prefix": [
+          2.578,
+          2.5585,
+          2.5601
+        ],
+        "scalar": [
+          12.0225,
+          11.1957,
+          11.3555
+        ],
+        "highs": [
+          122.8639,
+          112.6575,
+          110.3392
+        ]
+      },
+      "median_ms": {
+        "prefix": 2.5601,
+        "scalar": 11.3555,
+        "highs": 112.6575
+      },
+      "fastest_baseline": "scalar",
+      "speed_ratio": 4.435568923088942
+    }
+  ]
+}

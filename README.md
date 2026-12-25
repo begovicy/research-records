@@ -1,6 +1,6 @@
 # BEGOVIC / Research Records
 
-Reproducible records of exploratory investigations, including negative findings. These are not released technologies, peer-reviewed papers, or claims of original inventions. No candidate has met the applicable advancement gate. This repository is prepared separately from the earlier portfolio.
+Reproducible records of exploratory investigations, including negative findings. These are not released technologies, peer-reviewed papers, or claims of original inventions. R014 met its restricted-model implementation gate; independent validation and novelty remain unestablished. This repository is prepared separately from the earlier portfolio.
 
 ## Quick start ? verify the archived data-free experiments
 
@@ -122,6 +122,14 @@ Eight seeded GSM8K questions, two local model draws each. Independent arithmetic
 [GIF](docs/r010-selection.gif) ? [MP4](docs/r010-selection.mp4)
 
 Follow the study's reproduction instructions; exact source and model digests are recorded. Source questions and model-generated raw text are excluded from the archive.
+
+## R014 ? Offline storage peak-cap research prototype
+
+72 real-load scenarios; 648 timed solver calls. Vector prefix-envelope feasibility + bisection matched the LP objective within 8.13e-8 kW, with a 2.69x median speed ratio against the fastest tested scalar/HiGHS reference on 168/720-hour horizons. The 24-hour median did not improve. This restricted-model gate passed, warranting independent validation. Threshold optimization is established prior art; no novelty or production claim. [Study and CLI usage](R014-storage-cap-certificate/README.md) ? [Protocol](R014-storage-cap-certificate/protocol.md) ? [Decision](R014-storage-cap-certificate/decision.md) ? [Raw metrics](R014-storage-cap-certificate/results.json) ? [Audit](R014-storage-cap-certificate/audit.json).
+
+![Measured R014 speed ratios](docs/r014-storage-cap.png)
+
+[GIF](docs/r014-storage-cap.gif) ? [MP4](docs/r014-storage-cap.mp4)
 
 ## Reproduce
 

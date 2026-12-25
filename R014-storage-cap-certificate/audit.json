@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "cases": 72,
+  "saved_schedules": 216,
+  "saved_schedule_hours": 65664,
+  "timing_records": 648,
+  "max_objective_error_kw": 8.121765437962836e-08,
+  "max_independent_schedule_residual": 1.4299672557172016e-13,
+  "long_median_ratio": 2.6860409543884733,
+  "gate_pass": true,
+  "source_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "schedules_sha256": "d32dc55669f09168fcb0116018029b98a53eef7e796b2bfe2ec4265a1aa58c18",
+  "scope": "Source and seeded window alignment, saved schedule constraints, below-optimum cap infeasibility check via separate scalar recurrence, timing/decision aggregation; not independent timing rerun."
+}
