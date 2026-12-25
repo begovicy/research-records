@@ -1,6 +1,6 @@
 # Research catalogue
 
-17 historical records. R008b is an amendment of R008. Statuses describe predeclared study gates, not commercial or scientific certification.
+18 historical records. R008b is an amendment of R008. Statuses describe predeclared study gates, not commercial or scientific certification.
 
 | Record | Research question | Outcome | Evidence |
 | :--- | :--- | :--- | :--- |
@@ -21,5 +21,6 @@
 | [R014](R014-storage-cap-certificate/) | Offline peak-cap solver | Restricted gate passed | [Protocol](R014-storage-cap-certificate/protocol.md) ? [Decision](R014-storage-cap-certificate/decision.md) ? [Results](R014-storage-cap-certificate/results.json) ? [Audit](R014-storage-cap-certificate/audit.json) ? [Run](R014-storage-cap-certificate/README.md) |
 | [R015](R015-native-storage-validation/) | Independent native reference | Speed gate failed; accuracy passed | [Protocol](R015-native-storage-validation/protocol.md) ? [Decision](R015-native-storage-validation/decision.md) ? [Results](R015-native-storage-validation/results.json) ? [Audit](R015-native-storage-validation/audit.json) |
 | [R016](R016-robust-storage-reserve/) | Robust reserve replay | Restricted gate passed | [Protocol](R016-robust-storage-reserve/protocol.md) ? [Decision](R016-robust-storage-reserve/decision.md) ? [Results](R016-robust-storage-reserve/results.json) ? [Audit](R016-robust-storage-reserve/audit.json) ? [Run](R016-robust-storage-reserve/README.md) |
+| [R017](R017-day-ahead-envelope/) | Day-ahead demand envelopes | Coverage gate failed | [Protocol](R017-day-ahead-envelope/protocol.md) ? [Decision](R017-day-ahead-envelope/decision.md) ? [Results](R017-day-ahead-envelope/results.json) ? [Audit](R017-day-ahead-envelope/audit.json) |
 
 [Detailed evidence and figures](../docs/RESEARCH.md) ? [Back to project](../README.md)

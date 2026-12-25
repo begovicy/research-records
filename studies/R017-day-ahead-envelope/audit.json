@@ -1,0 +1,10 @@
+{
+  "verified": true,
+  "source_days_checked": 1019,
+  "envelopes_checked": 6114,
+  "hourly_comparisons": 146736,
+  "independent_lp_count": 42,
+  "max_lp_gap_kw": 1.7204969360307132e-07,
+  "envelopes_sha256": "a2b2ef67dc6e178b159689cfee5ccd8f528e03c94fdd55e40059fc00fd56fdc7",
+  "scope": "Independent complete-day source alignment, causal quantile reconstruction, all cap feasibility and lower-cap checks, independent LP spot checks and gate; not a field validation."
+}

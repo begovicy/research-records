@@ -149,6 +149,14 @@ See the R015 decision for source attribution, native compilation and reproducibi
 
 [GIF](r016-reserve.gif) ? [MP4](r016-reserve.mp4)
 
+## R017 ? Day-ahead demand-envelope calibration
+
+Six CoSSMic grid-import series, 1,019 holdout days, 6,114 forecast envelopes, 146,736 hourly comparisons, 42 independent LP spot checks. None of the six methods met all coverage and cap adequacy gates. Rolling scaled calibration reached 89.30% full-day coverage and 99.21% retrospective cap adequacy, with greater excess cap than rolling simple references. HOLD. [Protocol](../studies/R017-day-ahead-envelope/protocol.md) ? [Decision](../studies/R017-day-ahead-envelope/decision.md) ? [Results](../studies/R017-day-ahead-envelope/results.json) ? [Audit](../studies/R017-day-ahead-envelope/audit.json).
+
+![Measured joint-day coverage and cap excess](r017-envelope.png)
+
+[GIF](r017-envelope.gif) ? [MP4](r017-envelope.mp4)
+
 ## Reproduce
 
 Python 3.11 and NumPy 2.4.6. The source data archive is deliberately not tracked. Download the Beijing Multi-Site Air Quality dataset from UCI, DOI [10.24432/C5RK5G](https://doi.org/10.24432/C5RK5G), and put the original zip at studies/R002/source.zip. The experiment verifies its SHA-256 before loading. Dataset attribution and terms are in the R002 protocol. The project license covers our code and not third-party data.
